@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": [
+      {
+        "key": "country",
+        "name": "Country"
+      },
+      {
+        "key": "department",
+        "name": "Department"
+      },
+      {
+        "key": "jobTitle",
+        "name": "Title"
+      },
+      {
+        "key": "location",
+        "name": "Location"
+      },
+      {
+        "key": "manager",
+        "name": "Manager"
+      }
+    ],
+    "modified": "2026-12-01T11:06:27.932Z",
+    "modifiedBy": {
+      "id": "efbd60ff2e294c6e86ce5e0e639a7fac",
+      "name": "Emanuele Nistri",
+      "type": "IDENTITY"
+    }
+  },
+  "self": {
+    "id": "983c627c8a494f77bd2691bed63ab969",
+    "name": "PublicIdentitiesConfig",
+    "type": "PUBLIC_IDENTITIES_CONFIG"
+  },
+  "version": 1
+}

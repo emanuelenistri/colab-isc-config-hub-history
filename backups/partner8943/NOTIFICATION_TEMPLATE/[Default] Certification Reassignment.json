@@ -1,0 +1,30 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "body": "Dear $__recipient.name,<br/><br/>\n\t<p> #if($requesterName) $requesterName has #{else}You are #{end}assigned $certificationsCount #if($certificationsCount == 1)certification #{else}certifications #{end}#if($requesterName)to you#{end} for review</p>   <p>Reason for reassignment: $reason</p> <p> #if($__dateTool.toDate(\"yyyy-MM-dd'T'HH:mm:ss.SSSXXX\",$campaign.deadlineDate)) You have until $__dateTool.toDate(\"yyyy-MM-dd'T'HH:mm:ss.SSSXXX\",$campaign.deadlineDate) to review and either approve, change, or revoke access for these users. #{end}</p> <p>Click <a href=\"$identityNowUrl/ui/d/certifications-review\">here</a> to review the certifications.</p>\nThanks",
+    "created": null,
+    "description": "Notifies a reviewer when they have been reassigned an existing certification.",
+    "details": null,
+    "footer": null,
+    "from": "$__global.emailFromAddress",
+    "header": null,
+    "id": "[Default] Certification Reassignment",
+    "inboxTemplate": null,
+    "key": "certification_reassignment",
+    "locale": "en",
+    "medium": "EMAIL",
+    "modified": null,
+    "name": "Certification Reassignment",
+    "replyTo": "$__global.emailFromAddress",
+    "slackTemplate": null,
+    "subject": "New certification reassignment request",
+    "teamsTemplate": null
+  },
+  "self": {
+    "id": "[Default] Certification Reassignment",
+    "name": "Certification Reassignment",
+    "type": "NOTIFICATION_TEMPLATE"
+  },
+  "version": 1
+}
