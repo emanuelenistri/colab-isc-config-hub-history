@@ -1,0 +1,28 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "criteriaList": [
+      {
+        "children": [],
+        "criteriaProperty": "jobTitle",
+        "criteriaType": "IDENTITY_ATTRIBUTE",
+        "criteriaValue": "Administrador",
+        "criteriaValues": [],
+        "operation": "EQUALS"
+      }
+    ],
+    "description": "Filtro prueba",
+    "mode": "EXCLUSION",
+    "name": "Test CJP filtro",
+    "ownerRef": {
+      "id": "1dff61379fdc41fbac00c7f5ae992e23"
+    }
+  },
+  "self": {
+    "id": "14fce5e9-5bd4-5bc6-39d4-c0b4372bb4e7",
+    "name": "Test CJP filtro",
+    "type": "CAMPAIGN_FILTER"
+  },
+  "version": 2
+}

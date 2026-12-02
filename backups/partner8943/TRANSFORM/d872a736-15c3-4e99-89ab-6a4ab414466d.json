@@ -1,0 +1,19 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "value": "55"
+    },
+    "id": "d872a736-15c3-4e99-89ab-6a4ab414466d",
+    "internal": false,
+    "name": "SL-Transform-Test-Static",
+    "type": "static"
+  },
+  "self": {
+    "id": "d872a736-15c3-4e99-89ab-6a4ab414466d",
+    "name": "SL-Transform-Test-Static",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}
