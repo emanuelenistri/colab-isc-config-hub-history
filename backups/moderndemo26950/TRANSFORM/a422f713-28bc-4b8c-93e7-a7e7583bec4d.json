@@ -1,0 +1,50 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "values": [
+        " ",
+        {
+          "attributes": {
+            "attributeName": "LastName",
+            "sourceName": "SSFF-TEST_Auth_DF"
+          },
+          "type": "accountAttribute"
+        },
+        {
+          "attributes": {
+            "ignoreErrors": true,
+            "values": [
+              {
+                "attributes": {
+                  "attributeName": "FirstName",
+                  "sourceName": "SSFF-TEST_Auth_DF"
+                },
+                "type": "accountAttribute"
+              },
+              {
+                "attributes": {
+                  "attributeName": "PreferredName",
+                  "sourceName": "SSFF-TEST_Auth_DF"
+                },
+                "type": "accountAttribute"
+              }
+            ]
+          },
+          "type": "firstValid"
+        }
+      ]
+    },
+    "id": "a422f713-28bc-4b8c-93e7-a7e7583bec4d",
+    "internal": false,
+    "name": "SSFF-TEST displayName",
+    "type": "concat"
+  },
+  "self": {
+    "id": "a422f713-28bc-4b8c-93e7-a7e7583bec4d",
+    "name": "SSFF-TEST displayName",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

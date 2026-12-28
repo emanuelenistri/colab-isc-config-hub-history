@@ -1,0 +1,66 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessModelMetadata": {
+      "attributes": []
+    },
+    "accessProfiles": [
+      {
+        "id": "2eb180221323402bb57f2ad7eb866e04",
+        "name": "Dufry AD - IT Server Administration",
+        "type": "ACCESS_PROFILE"
+      },
+      {
+        "id": "4072905b831245c2a53a23ba387655c5",
+        "name": "Dufry M365 - Standard Employee",
+        "type": "ACCESS_PROFILE"
+      },
+      {
+        "id": "4082f758365440148f22868048a2c6a5",
+        "name": "Dufry ServiceNow - ITIL Fulfiller",
+        "type": "ACCESS_PROFILE"
+      }
+    ],
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:04:06.581972Z",
+    "description": "IT operations access: servers, ITIL fulfilment, standard Microsoft 365.",
+    "dimensionRefs": null,
+    "dimensional": false,
+    "dimensions": [],
+    "enabled": true,
+    "entitlements": [],
+    "id": "3c430d7903864e9ab87a1d27519b63ab",
+    "legacyMembershipInfo": null,
+    "membership": null,
+    "modified": "2026-11-20T21:04:06.581972Z",
+    "name": "Dufry IT Administrator",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "requestable": true,
+    "revocationRequestConfig": {
+      "approvalSchemes": []
+    },
+    "segmentRefs": [],
+    "segments": []
+  },
+  "self": {
+    "id": "3c430d7903864e9ab87a1d27519b63ab",
+    "name": "Dufry IT Administrator",
+    "type": "ROLE"
+  },
+  "version": 1
+}

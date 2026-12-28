@@ -1,0 +1,66 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessModelMetadata": {
+      "attributes": []
+    },
+    "accessProfiles": [
+      {
+        "id": "4d03be33e2164f36ae5af9f5b60f8b98",
+        "name": "Dufry AD - Finance Shared Drive",
+        "type": "ACCESS_PROFILE"
+      },
+      {
+        "id": "bdcbbcc64ee1403681798852c690bd50",
+        "name": "Dufry SAP FI - Accounts Payable",
+        "type": "ACCESS_PROFILE"
+      },
+      {
+        "id": "d6ca99db608c477fb85f8e607df43c78",
+        "name": "Dufry SAP FI - General Ledger",
+        "type": "ACCESS_PROFILE"
+      }
+    ],
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:04:13.783027Z",
+    "description": "Finance access: AP, GL, shared drive.",
+    "dimensionRefs": null,
+    "dimensional": false,
+    "dimensions": [],
+    "enabled": true,
+    "entitlements": [],
+    "id": "4dd92827076c46889554537c56d4ef9c",
+    "legacyMembershipInfo": null,
+    "membership": null,
+    "modified": "2026-11-20T21:04:13.783027Z",
+    "name": "Dufry Finance Accountant",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "requestable": true,
+    "revocationRequestConfig": {
+      "approvalSchemes": []
+    },
+    "segmentRefs": [],
+    "segments": []
+  },
+  "self": {
+    "id": "4dd92827076c46889554537c56d4ef9c",
+    "name": "Dufry Finance Accountant",
+    "type": "ROLE"
+  },
+  "version": 1
+}

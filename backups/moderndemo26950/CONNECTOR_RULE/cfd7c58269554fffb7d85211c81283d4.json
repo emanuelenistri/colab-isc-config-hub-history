@@ -1,0 +1,70 @@
+{
+  "jwsHeader": "eyJhbGciOiJFUzI1NiJ9",
+  "jwsSignature": "_VRVewHERQWsssGCFx7NVZ4iskBEhJLUAsLXfXbkScHmKcCZ9yTYm9pMYxhZ0H4HvLgniYbbjIQOnmk3Xnbglg",
+  "object": {
+    "attributes": {
+      "beaconBits": {
+        "mergedSourceRuleKeys": [
+          "Rule/DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters",
+          "Rule/DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters"
+        ],
+        "sourceFunctionalType": "WebServiceAfterOperationRule",
+        "sourceKeys": [
+          "gamma-ws"
+        ],
+        "sourceRuleKey": "Rule/DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters+Rule/DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters"
+      },
+      "sourceVersion": "1.0"
+    },
+    "created": "2026-11-20T18:42:38.013Z",
+    "description": "Migrated from IIQ Rule/DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters+Rule/DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters.",
+    "id": "cfd7c58269554fffb7d85211c81283d4",
+    "modified": "2026-11-20T18:42:38.013Z",
+    "name": "Rule-WebServiceAfterOperationRule-DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters",
+    "signature": {
+      "input": [
+        {
+          "description": "parsed response objects",
+          "name": "processedResponseObject",
+          "type": "java.util.List"
+        },
+        {
+          "description": "raw response",
+          "name": "rawResponseObject",
+          "type": "java.lang.String"
+        },
+        {
+          "description": "request endpoint",
+          "name": "requestEndPoint",
+          "type": "sailpoint.connector.webservices.EndPoint"
+        },
+        {
+          "description": "source",
+          "name": "application",
+          "type": "sailpoint.object.Application"
+        },
+        {
+          "description": "web services client",
+          "name": "restClient",
+          "type": "sailpoint.connector.webservices.WebServicesClient"
+        }
+      ],
+      "output": {
+        "description": "parsed data and optional connector state",
+        "name": "Map",
+        "type": "java.util.Map"
+      }
+    },
+    "sourceCode": {
+      "script": "import java.util.Map.Entry;\n\n// IIQ rule: DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters\n/*\n* DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters\n* \n* After rule que comprueba si alguno de los atributos entrantes contiene alguno de estos caracteres especiales, en caso afirmativo lo escapa y lo añade escapado al map.\n* los caracteres especiales que tiene en cuenta son: &, <, >, \" o '\n*\n*/\n\n\n\n\nlog.debug(\"--- INIT rule [DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters]\");\n\n/**\n * Escapa &, <, >, \" y ', evitando doble-escape si ya vienen escapados.\n * Orden IMPORTANTE: primero '&' y luego el resto.\n */\nprivate String escapeXml(String s) {\n    \n\ttry{\n\t\t\n\t\tif (s == null || s.isEmpty()) return s;\n\t\t// 1) Escapa '&' que NO sea inicio de entidad ya valida (&amp;, &lt;, &gt;, &quot;, &apos;, &#...; o &#x...;)\n\t\ts = s.replaceAll(\"&(?!([a-zA-Z][a-zA-Z0-9]+;)|(#([0-9]+|x[0-9A-Fa-f]+);))\", \"&amp;\");\n\n\t\t// 2) Escapa el resto de caracteres especiales\n\t\ts = s.replaceAll(\"<\", \"&lt;\");\n\t\ts = s.replaceAll(\">\", \"&gt;\");\n\t\ts = s.replaceAll(\"\\\"\", \"&quot;\");\n\t\ts = s.replaceAll(\"'\", \"&apos;\");\n\n\t\treturn s;\n\n\t}catch(Exception ex){\n         log.error(\"[DUFRY-Rule-TargetMapping-GammaWsTruncateLengthAndTrim] Se ha producido un error al escapar el atributo con valor \"+s);\n         log.error(\"[DUFRY-Rule-TargetMapping-GammaWsTruncateLengthAndTrim] \"+log.error(String.valueOf(ex), ex));\n\t}\n\n}\n\n\n\n/**\n * Devuelve true si la cadena contiene &, <, >, \" o '  \n * devuvelve false en caso contrario\n */\nprivate boolean isContainsSpecialCharacters(String valueToCheck) {\n\ttry{\n\t\tif (valueToCheck == null || valueToCheck.isEmpty()) {\n\t\t\treturn false;\n\t\t}\n\t\tfor (int i = 0; i < valueToCheck.length(); i++) {\n\t\t\tchar c = valueToCheck.charAt(i);\n\t\t\tif (c == '&' || c == '<' || c == '>' || c == '\"' || c == '\\'') {\n\t\t\t\treturn true;\n\t\t\t}\n\t\t}\n\t\treturn false;\n\t}catch(Exception ex){\n         log.error(\"[DUFRY-Rule-TargetMapping-GammaWsTruncateLengthAndTrim] Se ha producido un error al comprobar si el atributo con valor \"+valueToCheck+\" tiene algun caracter especial\");\n         log.error(\"[DUFRY-Rule-TargetMapping-GammaWsTruncateLengthAndTrim] \"+log.error(String.valueOf(ex), ex));\n\t}\n}\n\n\ntry{\n\n\t// La processedResponseObject obtiene todos los atributos entrantes, si alguno de ellos contiene alguno de estos caracteres especiales lo escapa: &, <, >, \" o ' y lo añade escapado al map\n\n\tif(processedResponseObject!=null){\n\t\tfor (Map hm : processedResponseObject) {\n\n\t\t\tSet entries = hm.entrySet();\n\n\t\t\tfor (Entry entry : entries) {\n\t\t\t\tlog.trace(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] *****************************\");\n\t\t\t\tlog.trace(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] - entry --> \"+entry);\n\t\t\t\t\n\t\t\t\tString key = entry.getKey();\n\t\t\t\tString value = entry.getValue();\n\t\t\t\tString valueEscaped=\"\";\n\t\t\t\t\n\t\t\t\t// comprobamos si el atributo contiene un caracter especial para escaparlo\n\t\t\t\tif(isContainsSpecialCharacters(value)){\n\t\t\t\t\t\n\t\t\t\t\tlog.debug(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] --------------------------------\");\n\t\t\t\t\tlog.debug(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] - el atributo \"+key+\" tiene caracteres especiales, value en el map antes de escapar --> \"+value);\n\t\t\t\t\t\n\t\t\t\t\tvalueEscaped=escapeXml(value); // en caso de tener un caracter especial, lo escapamos\n\t\t\t\t\tentry.setValue(valueEscaped);\n\t\t\t\t\t\n\t\t\t\t\tlog.debug(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] - valueEscaped --> \"+valueEscaped);\n\t\t\t\t\tlog.debug(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] - value en el map despues de escapar --> \"+entry.getValue());\n\t\t\t\t\t\n\t\t\t\t}\n\t\t\t}\t\t\t\t\t\t\t\n\t\t}\n\t}\n\t\n    \n}catch(Exception ex){\n\tlog.error(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] Se ha producido un error en la after Rule\");\n\tlog.error(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] \"+log.error(String.valueOf(ex), ex));\n}finally{\n\tlog.debug(\"--- END rule [DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] ---\");\n}\n\n// IIQ rule: DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters\n/*\n* DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters\n* \n* After rule que comprueba si alguno de los atributos entrantes contiene alguno de estos caracteres especiales, en caso afirmativo lo escapa y lo añade escapado al map.\n* los caracteres especiales que tiene en cuenta son: &, <, >, \" o '\n*\n*/\n\n\n\n\nlog.debug(\"--- INIT rule [DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters]\");\n\n/**\n * Escapa &, <, >, \" y ', evitando doble-escape si ya vienen escapados.\n * Orden IMPORTANTE: primero '&' y luego el resto.\n */\nprivate String escapeXml(String s) {\n    \n\ttry{\n\t\t\n\t\tif (s == null || s.isEmpty()) return s;\n\t\t// 1) Escapa '&' que NO sea inicio de entidad ya valida (&amp;, &lt;, &gt;, &quot;, &apos;, &#...; o &#x...;)\n\t\ts = s.replaceAll(\"&(?!([a-zA-Z][a-zA-Z0-9]+;)|(#([0-9]+|x[0-9A-Fa-f]+);))\", \"&amp;\");\n\n\t\t// 2) Escapa el resto de caracteres especiales\n\t\ts = s.replaceAll(\"<\", \"&lt;\");\n\t\ts = s.replaceAll(\">\", \"&gt;\");\n\t\ts = s.replaceAll(\"\\\"\", \"&quot;\");\n\t\ts = s.replaceAll(\"'\", \"&apos;\");\n\n\t\treturn s;\n\n\t}catch(Exception ex){\n         log.error(\"[DUFRY-Rule-TargetMapping-GammaWsTruncateLengthAndTrim] Se ha producido un error al escapar el atributo con valor \"+s);\n         log.error(\"[DUFRY-Rule-TargetMapping-GammaWsTruncateLengthAndTrim] \"+log.error(String.valueOf(ex), ex));\n\t}\n\n}\n\n\n\n/**\n * Devuelve true si la cadena contiene &, <, >, \" o '  \n * devuvelve false en caso contrario\n */\nprivate boolean isContainsSpecialCharacters(String valueToCheck) {\n\ttry{\n\t\tif (valueToCheck == null || valueToCheck.isEmpty()) {\n\t\t\treturn false;\n\t\t}\n\t\tfor (int i = 0; i < valueToCheck.length(); i++) {\n\t\t\tchar c = valueToCheck.charAt(i);\n\t\t\tif (c == '&' || c == '<' || c == '>' || c == '\"' || c == '\\'') {\n\t\t\t\treturn true;\n\t\t\t}\n\t\t}\n\t\treturn false;\n\t}catch(Exception ex){\n         log.error(\"[DUFRY-Rule-TargetMapping-GammaWsTruncateLengthAndTrim] Se ha producido un error al comprobar si el atributo con valor \"+valueToCheck+\" tiene algun caracter especial\");\n         log.error(\"[DUFRY-Rule-TargetMapping-GammaWsTruncateLengthAndTrim] \"+log.error(String.valueOf(ex), ex));\n\t}\n}\n\n\ntry{\n\n\t// La processedResponseObject obtiene todos los atributos entrantes, si alguno de ellos contiene alguno de estos caracteres especiales lo escapa: &, <, >, \" o ' y lo añade escapado al map\n\n\tif(processedResponseObject!=null){\n\t\tfor (Map hm : processedResponseObject) {\n\n\t\t\tSet entries = hm.entrySet();\n\n\t\t\tfor (Entry entry : entries) {\n\t\t\t\tlog.trace(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] *****************************\");\n\t\t\t\tlog.trace(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] - entry --> \"+entry);\n\t\t\t\t\n\t\t\t\tString key = entry.getKey();\n\t\t\t\tString value = entry.getValue();\n\t\t\t\tString valueEscaped=\"\";\n\t\t\t\t\n\t\t\t\t// comprobamos si el atributo contiene un caracter especial para escaparlo\n\t\t\t\tif(isContainsSpecialCharacters(value)){\n\t\t\t\t\t\n\t\t\t\t\tlog.debug(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] --------------------------------\");\n\t\t\t\t\tlog.debug(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] - el atributo \"+key+\" tiene caracteres especiales, value en el map antes de escapar --> \"+value);\n\t\t\t\t\t\n\t\t\t\t\tvalueEscaped=escapeXml(value); // en caso de tener un caracter especial, lo escapamos\n\t\t\t\t\tentry.setValue(valueEscaped);\n\t\t\t\t\t\n\t\t\t\t\tlog.debug(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] - valueEscaped --> \"+valueEscaped);\n\t\t\t\t\tlog.debug(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] - value en el map despues de escapar --> \"+entry.getValue());\n\t\t\t\t\t\n\t\t\t\t}\n\t\t\t}\t\t\t\t\t\t\t\n\t\t}\n\t}\n\t\n    \n}catch(Exception ex){\n\tlog.error(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] Se ha producido un error en la after Rule\");\n\tlog.error(\"[DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] \"+log.error(String.valueOf(ex), ex));\n}finally{\n\tlog.debug(\"--- END rule [DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters] ---\");\n}",
+      "version": "1.0"
+    },
+    "type": "WebServiceAfterOperationRule"
+  },
+  "self": {
+    "id": "cfd7c58269554fffb7d85211c81283d4",
+    "name": "Rule-WebServiceAfterOperationRule-DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters",
+    "type": "CONNECTOR_RULE"
+  },
+  "version": 1
+}

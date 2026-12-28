@@ -1,0 +1,47 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "allowedControls": [],
+    "approvalGuidance": null,
+    "compensatingControls": "Assign a manager",
+    "conflictingAccessCriteria": null,
+    "correctionAdvice": "Assign a manager",
+    "created": "2026-11-19T14:20:23Z",
+    "creatorId": "a4f714820a314f059aaf77cfc366c52b",
+    "creatorRef": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "SailPoint Support",
+      "type": "IDENTITY"
+    },
+    "description": "No Manager Assigned",
+    "externalPolicyReference": null,
+    "id": "b3b6a252-766c-47cc-be24-37c5a9057f35",
+    "level": null,
+    "modified": "2026-11-19T14:20:23Z",
+    "modifierId": null,
+    "name": "No Manager Assigned",
+    "ownerRef": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "policyQuery": "NOT _exists_:manager.id",
+    "preventSetting": null,
+    "scheduled": false,
+    "secondaryOwnerRefs": [],
+    "state": "ENFORCED",
+    "tags": [],
+    "type": "GENERAL",
+    "violationOwnerAssignmentConfig": {
+      "assignmentRule": null,
+      "ownerRef": null
+    }
+  },
+  "self": {
+    "id": "b3b6a252-766c-47cc-be24-37c5a9057f35",
+    "name": "No Manager Assigned",
+    "type": "SOD_POLICY"
+  },
+  "version": 1
+}

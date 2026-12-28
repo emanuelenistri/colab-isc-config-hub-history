@@ -1,0 +1,56 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:03:50.192069Z",
+    "description": "Edit and view the product catalog in Akeneo PIM.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "6590ff03ea3c3f8d974dbe78f8a07243",
+        "name": "PIM_Catalog_Viewer",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "b792d529c72e38af8238b01db527672a",
+        "name": "PIM_Product_Editor",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "786dcfe6d66c403688aad58b91d8d13c",
+    "modified": "2026-11-20T21:03:50.234527Z",
+    "name": "Dufry PIM - Catalog Editor",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "61b71361f41b4cf1a3ba1a834b5d5f1a",
+      "name": "Akeneo PIM_DF",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "786dcfe6d66c403688aad58b91d8d13c",
+    "name": "Dufry PIM - Catalog Editor",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

@@ -1,0 +1,151 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": "2026-12-21T14:44:37.925802448Z",
+    "description": "This form is to pull the required attributes for creating AD service accounts",
+    "formConditions": [],
+    "formElements": [
+      {
+        "config": {
+          "alignment": "LEFT",
+          "description": "",
+          "formElements": [
+            {
+              "config": {
+                "dataSource": {
+                  "config": {
+                    "options": [
+                      {
+                        "label": "Tier 1",
+                        "sublabel": "",
+                        "value": "Tier 1"
+                      },
+                      {
+                        "label": "Tier 2",
+                        "sublabel": "",
+                        "value": "Tier 2"
+                      },
+                      {
+                        "label": "Tier 3",
+                        "sublabel": "",
+                        "value": "Tier 3"
+                      }
+                    ]
+                  },
+                  "dataSourceType": "STATIC"
+                },
+                "forceSelect": true,
+                "helpText": "Select the tier of your account",
+                "label": "Account Tier",
+                "maximum": 1,
+                "placeholder": "",
+                "required": true
+              },
+              "elementType": "SELECT",
+              "id": "1059431669921",
+              "key": "accountTier",
+              "validations": [
+                {
+                  "validationType": "DATA_SOURCE"
+                },
+                {
+                  "validationType": "REQUIRED"
+                }
+              ]
+            },
+            {
+              "config": {
+                "default": "",
+                "description": "",
+                "helpText": "Please describe what this service account will be used for",
+                "label": "Business Use",
+                "placeholder": "",
+                "required": true,
+                "resize": true,
+                "rows": 2
+              },
+              "elementType": "TEXTAREA",
+              "id": "1568498941856",
+              "key": "businessUse",
+              "validations": [
+                {
+                  "validationType": "REQUIRED"
+                }
+              ]
+            },
+            {
+              "config": {
+                "default": "",
+                "description": "",
+                "helpText": "Provide the account name format required",
+                "label": "Account Name",
+                "placeholder": "",
+                "required": true
+              },
+              "elementType": "TEXT",
+              "id": "1450070749070",
+              "key": "accountName",
+              "validations": [
+                {
+                  "validationType": "REQUIRED"
+                }
+              ]
+            },
+            {
+              "config": {
+                "default": false,
+                "falseLabel": "No",
+                "helpText": "Confirm whether the account should be disabled initially",
+                "label": "Provision as Disabled?",
+                "trueLabel": "Yes"
+              },
+              "elementType": "TOGGLE",
+              "id": "29867130073",
+              "key": "disableAccount",
+              "validations": []
+            }
+          ],
+          "label": "Account Information",
+          "labelStyle": "h2",
+          "showLabel": true
+        },
+        "elementType": "SECTION",
+        "id": "1494959940746",
+        "validations": []
+      }
+    ],
+    "formInput": [],
+    "id": "abdf5a38-f0e9-4679-82bc-2a77c96d10c7",
+    "modified": "2026-12-21T14:44:37.925802448Z",
+    "name": "AD Service Account Creation Form",
+    "owner": {
+      "id": "4a7719d7a8b54553bb8decd3e0b75bac",
+      "name": "Jerry.Bennett",
+      "type": "IDENTITY"
+    },
+    "usedBy": [
+      {
+        "id": "15a8c12b-f6d3-4d2a-90f1-640a58e377e7",
+        "name": "",
+        "type": "SOURCE_SUBTYPE"
+      },
+      {
+        "id": "8562cdb1-ca2d-4baf-84a7-cb3b4ee962d5",
+        "name": "",
+        "type": "SOURCE_SUBTYPE"
+      },
+      {
+        "id": "b4342990-1ca8-4307-b0aa-b906004d0568",
+        "name": "",
+        "type": "SOURCE_SUBTYPE"
+      }
+    ]
+  },
+  "self": {
+    "id": "abdf5a38-f0e9-4679-82bc-2a77c96d10c7",
+    "name": "AD Service Account Creation Form",
+    "type": "FORM_DEFINITION"
+  },
+  "version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "connectionCount": 0,
+    "connections": null,
+    "created": null,
+    "description": "Inventory Department Manager",
+    "id": "d1889b52-6f37-4b3a-be61-0e8f3c52c89d",
+    "memberCount": 0,
+    "members": null,
+    "modified": null,
+    "name": "Inventory Department Manager",
+    "owner": {
+      "displayName": null,
+      "emailAddress": null,
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    }
+  },
+  "self": {
+    "id": "d1889b52-6f37-4b3a-be61-0e8f3c52c89d",
+    "name": "Inventory Department Manager",
+    "type": "GOVERNANCE_GROUP"
+  },
+  "version": 1
+}

@@ -1,0 +1,32 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "values": [
+        "@se-gcp.sailpointtechnologies.com",
+        {
+          "attributes": {
+            "input": {
+              "attributes": {
+                "name": "uid"
+              },
+              "type": "identityAttribute"
+            }
+          },
+          "type": "lower"
+        }
+      ]
+    },
+    "id": "2a5ef1d2-9575-4769-97f8-a515749830cd",
+    "internal": false,
+    "name": "FormatGCPEmail",
+    "type": "concat"
+  },
+  "self": {
+    "id": "2a5ef1d2-9575-4769-97f8-a515749830cd",
+    "name": "FormatGCPEmail",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

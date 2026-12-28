@@ -1,0 +1,39 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "input": {
+        "attributes": {
+          "attributeName": "Country",
+          "sourceName": "Nexus Prod_Auth_DF"
+        },
+        "type": "accountAttribute"
+      },
+      "table": {
+        "Brazil": "BRA",
+        "Canada": "CAN",
+        "France": "FRA",
+        "Germany": "DEU",
+        "Italy": "ITA",
+        "Mexico": "MEX",
+        "Portugal": "PRT",
+        "Spain": "ESP",
+        "Switzerland": "CHE",
+        "United Kingdom": "GBR",
+        "United States": "USA",
+        "default": ""
+      }
+    },
+    "id": "db45b81d-055f-4759-a789-d45425ceb64c",
+    "internal": false,
+    "name": "Nexus Prod country3Iso",
+    "type": "lookup"
+  },
+  "self": {
+    "id": "db45b81d-055f-4759-a789-d45425ceb64c",
+    "name": "Nexus Prod country3Iso",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

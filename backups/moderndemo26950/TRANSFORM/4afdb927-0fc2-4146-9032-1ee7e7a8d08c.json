@@ -1,0 +1,35 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "ignoreErrors": true,
+      "values": [
+        {
+          "attributes": {
+            "attributeName": "FirstName",
+            "sourceName": "Dufry Connect Prod_Auth_DF"
+          },
+          "type": "accountAttribute"
+        },
+        {
+          "attributes": {
+            "attributeName": "PreferredName",
+            "sourceName": "Dufry Connect Prod_Auth_DF"
+          },
+          "type": "accountAttribute"
+        }
+      ]
+    },
+    "id": "4afdb927-0fc2-4146-9032-1ee7e7a8d08c",
+    "internal": false,
+    "name": "Dufry Connect Prod firstname",
+    "type": "firstValid"
+  },
+  "self": {
+    "id": "4afdb927-0fc2-4146-9032-1ee7e7a8d08c",
+    "name": "Dufry Connect Prod firstname",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

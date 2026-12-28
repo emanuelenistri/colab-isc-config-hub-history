@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessActionConfiguration": {
+      "removeAllAccessEnabled": false
+    },
+    "accessProfileIds": [],
+    "accessProfileRefs": null,
+    "accountActionRefs": [],
+    "accountActions": [],
+    "created": "2026-11-20T18:47:49.236Z",
+    "description": null,
+    "emailNotificationOption": {
+      "emailAddressList": [],
+      "notifyAllAdmins": false,
+      "notifyManagers": false,
+      "notifySpecificUsers": false
+    },
+    "enabled": false,
+    "id": "7c8641125e8f4bc5b8cb80eb43e7ce0f",
+    "identityCount": 0,
+    "identityProfileRef": {
+      "id": "c59820db9d6a40d286099538400d072f",
+      "name": "SSFF-TEST",
+      "type": "IDENTITY_PROFILE"
+    },
+    "identityState": "ACTIVE",
+    "modified": "2026-11-20T18:47:49.236Z",
+    "name": "Manual Joiner Notification",
+    "priority": 100,
+    "technicalName": "manual_joiner_notification"
+  },
+  "self": {
+    "id": "7c8641125e8f4bc5b8cb80eb43e7ce0f",
+    "name": "Manual Joiner Notification",
+    "type": "LIFECYCLE_STATE"
+  },
+  "version": 1
+}

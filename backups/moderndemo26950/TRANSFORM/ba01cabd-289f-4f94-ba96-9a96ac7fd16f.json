@@ -1,0 +1,32 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "input": {
+        "attributes": {
+          "attributeName": "EmployeeStatus",
+          "sourceName": "Dufry Connect Prod_Auth_DF"
+        },
+        "type": "accountAttribute"
+      },
+      "table": {
+        "Active": "active",
+        "Leave of Absence": "leaveOfAbsence",
+        "Pre-Hire": "preHire",
+        "Terminated": "terminated",
+        "default": "active"
+      }
+    },
+    "id": "ba01cabd-289f-4f94-ba96-9a96ac7fd16f",
+    "internal": false,
+    "name": "Dufry Connect Prod lifecycle",
+    "type": "lookup"
+  },
+  "self": {
+    "id": "ba01cabd-289f-4f94-ba96-9a96ac7fd16f",
+    "name": "Dufry Connect Prod lifecycle",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

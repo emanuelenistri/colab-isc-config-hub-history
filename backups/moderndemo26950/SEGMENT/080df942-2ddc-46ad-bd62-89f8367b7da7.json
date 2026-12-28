@@ -1,0 +1,30 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "active": false,
+    "created": "2026-11-19T14:20:14.779301Z",
+    "description": "Sales Department",
+    "id": "080df942-2ddc-46ad-bd62-89f8367b7da7",
+    "modified": "2026-11-19T14:20:14.779306Z",
+    "name": "Sales Department",
+    "owner": null,
+    "visibilityCriteria": {
+      "expression": {
+        "attribute": "department",
+        "children": null,
+        "operator": "EQUALS",
+        "value": {
+          "type": "STRING",
+          "value": "Sales"
+        }
+      }
+    }
+  },
+  "self": {
+    "id": "080df942-2ddc-46ad-bd62-89f8367b7da7",
+    "name": "Sales Department",
+    "type": "SEGMENT"
+  },
+  "version": 1
+}

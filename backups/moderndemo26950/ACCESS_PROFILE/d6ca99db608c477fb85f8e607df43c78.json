@@ -1,0 +1,61 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:03:40.949135Z",
+    "description": "GL posting, display and period close in SAP FI.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "6a0f6542f39d332c89306df579318afc",
+        "name": "FI_GL_POSTING",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "71085ac9a10234eeb87ee6a095e7a566",
+        "name": "FI_GL_DISPLAY",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "e3c9c66197be30bcbfea4e66c7a95735",
+        "name": "FI_PERIOD_CLOSE",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "d6ca99db608c477fb85f8e607df43c78",
+    "modified": "2026-11-20T21:03:41.0112Z",
+    "name": "Dufry SAP FI - General Ledger",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "339b52615e36485489a9844b3e1cbbdd",
+      "name": "AVT-Application-SAP-FI-GAMMA_DF",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "d6ca99db608c477fb85f8e607df43c78",
+    "name": "Dufry SAP FI - General Ledger",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

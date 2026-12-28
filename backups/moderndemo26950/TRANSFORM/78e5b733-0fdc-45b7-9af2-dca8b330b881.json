@@ -1,0 +1,39 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "input": {
+        "attributes": {
+          "attributeName": "Country",
+          "sourceName": "SSFF-TEST_Auth_DF"
+        },
+        "type": "accountAttribute"
+      },
+      "table": {
+        "Brazil": "BR",
+        "Canada": "CA",
+        "France": "FR",
+        "Germany": "DE",
+        "Italy": "IT",
+        "Mexico": "MX",
+        "Portugal": "PT",
+        "Spain": "ES",
+        "Switzerland": "CH",
+        "United Kingdom": "GB",
+        "United States": "US",
+        "default": ""
+      }
+    },
+    "id": "78e5b733-0fdc-45b7-9af2-dca8b330b881",
+    "internal": false,
+    "name": "SSFF-TEST country2Iso",
+    "type": "lookup"
+  },
+  "self": {
+    "id": "78e5b733-0fdc-45b7-9af2-dca8b330b881",
+    "name": "SSFF-TEST country2Iso",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

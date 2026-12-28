@@ -1,0 +1,20 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "id": "2a65654e-cc24-43ce-91f3-b2f79c67dc16",
+    "name": "System Admin Accounts",
+    "passwordPolicy": {
+      "id": "c747744b30d04b0aa37f68e02513477e",
+      "name": "System Administrator",
+      "type": "PASSWORD_POLICY"
+    },
+    "sources": []
+  },
+  "self": {
+    "id": "2a65654e-cc24-43ce-91f3-b2f79c67dc16",
+    "name": "System Admin Accounts",
+    "type": "PASSWORD_SYNC_GROUP"
+  },
+  "version": 1
+}

@@ -1,0 +1,56 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:03:03.821516Z",
+    "description": "Store systems and supply chain WMS access for store and warehouse staff.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "2c403d35939a3396bbf38bafe080e198",
+        "name": "EXAMPLE\\GG-SUPPLYCHAIN-WMS",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "5b976452d9403b888b6b89f590182c1c",
+        "name": "EXAMPLE\\GG-STOREOPS-POS-USERS",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "6919733a0ebc41e394c0cc6b664e6cd6",
+    "modified": "2026-11-20T21:03:03.910467Z",
+    "name": "Dufry AD - Store Operations",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "a627bb6378694dddadd0a5b216f7608d",
+      "name": "Active Directory_DF",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "6919733a0ebc41e394c0cc6b664e6cd6",
+    "name": "Dufry AD - Store Operations",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

@@ -1,0 +1,30 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "active": false,
+    "created": "2026-11-19T14:20:14.775307Z",
+    "description": "Accounting Department",
+    "id": "6314279d-7444-4477-a46e-2af999003e47",
+    "modified": "2026-11-19T14:20:14.77531Z",
+    "name": "Accounting Department",
+    "owner": null,
+    "visibilityCriteria": {
+      "expression": {
+        "attribute": "department",
+        "children": null,
+        "operator": "EQUALS",
+        "value": {
+          "type": "STRING",
+          "value": "Accounting"
+        }
+      }
+    }
+  },
+  "self": {
+    "id": "6314279d-7444-4477-a46e-2af999003e47",
+    "name": "Accounting Department",
+    "type": "SEGMENT"
+  },
+  "version": 1
+}

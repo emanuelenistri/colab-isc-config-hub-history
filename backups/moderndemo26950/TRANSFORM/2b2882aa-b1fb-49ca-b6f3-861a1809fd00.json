@@ -1,0 +1,43 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "firstDate": {
+        "attributes": {
+          "name": "startDate"
+        },
+        "type": "identityAttribute"
+      },
+      "negativeCondition": {
+        "attributes": {
+          "firstDate": {
+            "attributes": {
+              "name": "endDate"
+            },
+            "type": "identityAttribute"
+          },
+          "negativeCondition": "inactive",
+          "operator": "gt",
+          "positiveCondition": "active",
+          "secondDate": "now"
+        },
+        "type": "dateCompare"
+      },
+      "operator": "gt",
+      "positiveCondition": "prehire",
+      "requiresPeriodicRefresh": "true",
+      "secondDate": "now"
+    },
+    "id": "2b2882aa-b1fb-49ca-b6f3-861a1809fd00",
+    "internal": false,
+    "name": "DetermineLifecycleState",
+    "type": "dateCompare"
+  },
+  "self": {
+    "id": "2b2882aa-b1fb-49ca-b6f3-861a1809fd00",
+    "name": "DetermineLifecycleState",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

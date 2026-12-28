@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessActionConfiguration": {
+      "removeAllAccessEnabled": false
+    },
+    "accessProfileIds": [],
+    "accessProfileRefs": null,
+    "accountActionRefs": [],
+    "accountActions": [],
+    "created": "2026-11-20T18:47:43.993Z",
+    "description": null,
+    "emailNotificationOption": {
+      "emailAddressList": [],
+      "notifyAllAdmins": false,
+      "notifyManagers": false,
+      "notifySpecificUsers": false
+    },
+    "enabled": false,
+    "id": "463c7a8e49344b91aab7c59bd4d009e1",
+    "identityCount": 0,
+    "identityProfileRef": {
+      "id": "ba334bd7cef2477585d398ea89a50a05",
+      "name": "Nexus Prod",
+      "type": "IDENTITY_PROFILE"
+    },
+    "identityState": "INACTIVE_LONG_TERM",
+    "modified": "2026-11-20T18:47:43.993Z",
+    "name": "Leaver",
+    "priority": 90,
+    "technicalName": "leaver"
+  },
+  "self": {
+    "id": "463c7a8e49344b91aab7c59bd4d009e1",
+    "name": "Leaver",
+    "type": "LIFECYCLE_STATE"
+  },
+  "version": 1
+}

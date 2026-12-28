@@ -1,0 +1,29 @@
+{
+  "jwsHeader": "eyJhbGciOiJFUzI1NiJ9",
+  "jwsSignature": "btAp3ATeZx3KD3b2_5BzpPCaVPf4pN0RI9OLWNVpiaJMwOG0gjeec-ZzN9BAN-PzD7lskNDd1PyyGXJ8ORPbZQ",
+  "object": {
+    "attributes": {
+      "sourceVersion": "2021-06-03 12:07:33"
+    },
+    "created": "2026-11-19T13:49:44.736Z",
+    "description": null,
+    "id": "5d215a2647fd4a479573dca3bc11250d",
+    "modified": "2026-11-19T13:49:44.736Z",
+    "name": "PrismProvisioning Rule Adapter",
+    "signature": {
+      "input": [],
+      "output": null
+    },
+    "sourceCode": {
+      "script": "import sailpoint.services.PRISMProvisioning;\n\n\nreturn PRISMProvisioning.provision( application, connection, plan );",
+      "version": "2021-06-03 12:07:33"
+    },
+    "type": "JDBCProvision"
+  },
+  "self": {
+    "id": "5d215a2647fd4a479573dca3bc11250d",
+    "name": "PrismProvisioning Rule Adapter",
+    "type": "CONNECTOR_RULE"
+  },
+  "version": 1
+}

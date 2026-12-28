@@ -1,0 +1,23 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "description": "Managed by Workflows",
+    "enabled": true,
+    "id": "d2ee1374-a66b-4184-a6a3-42fdfb982013",
+    "name": "SIEM Provisioning Approval Workflow",
+    "responseDeadline": "PT1H",
+    "triggerId": "idn:post-provisioning",
+    "triggerName": "Provisioning Completed",
+    "type": "WORKFLOW",
+    "workflowConfig": {
+      "workflowId": "d2ee1374-a66b-4184-a6a3-42fdfb982013"
+    }
+  },
+  "self": {
+    "id": "d2ee1374-a66b-4184-a6a3-42fdfb982013",
+    "name": "SIEM Provisioning Approval Workflow",
+    "type": "TRIGGER_SUBSCRIPTION"
+  },
+  "version": 1
+}

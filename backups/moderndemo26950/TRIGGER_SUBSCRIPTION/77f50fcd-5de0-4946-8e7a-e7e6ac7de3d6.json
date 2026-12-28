@@ -1,0 +1,23 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "description": "Managed by Workflows",
+    "enabled": true,
+    "id": "77f50fcd-5de0-4946-8e7a-e7e6ac7de3d6",
+    "name": "Lifecycle Event - Email manager for all native changes",
+    "responseDeadline": "PT1H",
+    "triggerId": "idn:native-change-account-updated",
+    "triggerName": "Native Change Account Updated",
+    "type": "WORKFLOW",
+    "workflowConfig": {
+      "workflowId": "77f50fcd-5de0-4946-8e7a-e7e6ac7de3d6"
+    }
+  },
+  "self": {
+    "id": "77f50fcd-5de0-4946-8e7a-e7e6ac7de3d6",
+    "name": "Lifecycle Event - Email manager for all native changes",
+    "type": "TRIGGER_SUBSCRIPTION"
+  },
+  "version": 1
+}

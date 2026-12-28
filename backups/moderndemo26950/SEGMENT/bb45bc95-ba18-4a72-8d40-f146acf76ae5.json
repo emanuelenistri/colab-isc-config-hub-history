@@ -1,0 +1,30 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "active": false,
+    "created": "2026-11-19T14:20:14.773262Z",
+    "description": "Finance Department",
+    "id": "bb45bc95-ba18-4a72-8d40-f146acf76ae5",
+    "modified": "2026-11-19T14:20:14.773264Z",
+    "name": "Finance Department",
+    "owner": null,
+    "visibilityCriteria": {
+      "expression": {
+        "attribute": "department",
+        "children": null,
+        "operator": "EQUALS",
+        "value": {
+          "type": "STRING",
+          "value": "Finance"
+        }
+      }
+    }
+  },
+  "self": {
+    "id": "bb45bc95-ba18-4a72-8d40-f146acf76ae5",
+    "name": "Finance Department",
+    "type": "SEGMENT"
+  },
+  "version": 1
+}

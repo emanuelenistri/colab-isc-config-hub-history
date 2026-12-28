@@ -1,0 +1,28 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "connectionCount": 0,
+    "connections": null,
+    "created": null,
+    "description": "This group is responsible for managing the compliance of SODs violations.",
+    "id": "295a67cf-ecc0-461c-b655-041ed5f4b38a",
+    "memberCount": 0,
+    "members": null,
+    "modified": null,
+    "name": "SODs Governance Group",
+    "owner": {
+      "displayName": null,
+      "emailAddress": null,
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    }
+  },
+  "self": {
+    "id": "295a67cf-ecc0-461c-b655-041ed5f4b38a",
+    "name": "SODs Governance Group",
+    "type": "GOVERNANCE_GROUP"
+  },
+  "version": 1
+}

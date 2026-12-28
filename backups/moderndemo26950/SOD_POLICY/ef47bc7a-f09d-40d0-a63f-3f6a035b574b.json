@@ -1,0 +1,51 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "allowedControls": [],
+    "approvalGuidance": null,
+    "compensatingControls": "Accountants with Administrative rights must have MFA and be a part of a regular review of access (certification). Additionally, privileged credentials must be accessed through our PAM provider.",
+    "conflictingAccessCriteria": null,
+    "correctionAdvice": "When no longer appropriate, please revoke the administrative credentials from the individual.",
+    "created": "2026-11-19T14:20:22Z",
+    "creatorId": "a4f714820a314f059aaf77cfc366c52b",
+    "creatorRef": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "SailPoint Support",
+      "type": "IDENTITY"
+    },
+    "description": "Admin Accountants",
+    "externalPolicyReference": "https://my.sharepointonline.com/references/myurl",
+    "id": "ef47bc7a-f09d-40d0-a63f-3f6a035b574b",
+    "level": null,
+    "modified": "2026-11-19T14:20:22Z",
+    "modifierId": null,
+    "name": "Admin Accountants",
+    "ownerRef": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "policyQuery": "attributes.department:\"Accounting\" AND @access(name:\"WindowsAdministration\")",
+    "preventSetting": null,
+    "scheduled": false,
+    "secondaryOwnerRefs": [],
+    "state": "ENFORCED",
+    "tags": [
+      "CUSTOM123",
+      "INTERNALCONTROLS",
+      "SOX"
+    ],
+    "type": "GENERAL",
+    "violationOwnerAssignmentConfig": {
+      "assignmentRule": "MANAGER",
+      "ownerRef": null
+    }
+  },
+  "self": {
+    "id": "ef47bc7a-f09d-40d0-a63f-3f6a035b574b",
+    "name": "Admin Accountants",
+    "type": "SOD_POLICY"
+  },
+  "version": 1
+}

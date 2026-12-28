@@ -1,0 +1,83 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": "2026-11-19T14:20:12.947539985Z",
+    "creator": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "slpt.support",
+      "type": "IDENTITY"
+    },
+    "definition": {
+      "start": "HTTP Request",
+      "steps": {
+        "HTTP Request": {
+          "actionId": "sp:http",
+          "attributes": {
+            "authenticationType": "OAuth",
+            "method": "get",
+            "oAuthClientId": null,
+            "oAuthClientSecret": "",
+            "oAuthTokenUrl": "https://moderndemo26950.api.identitynow-demo.com/oauth/token",
+            "requestContentType": "json",
+            "url": "https://moderndemo26950.api.identitynow-demo.com/v3/certifications",
+            "urlParams": "filters:phase eq \"ACTIVE\" and completed eq false"
+          },
+          "description": "Get current certification reviewers for any certifications that are still active.",
+          "nextStep": "Send Email",
+          "type": "action",
+          "versionNumber": 2
+        },
+        "Send Email": {
+          "actionId": "sp:send-email",
+          "attributes": {
+            "body": "Please log into SailPoint IdentityNow and review your pending certification decisions.",
+            "context": {},
+            "from": "",
+            "recipientEmailList.$": "$.hTTPRequest.body[1,2,3,4,5,6,7,8,9].reviewer.email",
+            "replyTo": "no-reply@sailpoint.com",
+            "subject": "Campaign decision reminder"
+          },
+          "description": "Send Notification email to handle certification decisions that are outstanding.  Supports sending to 10 people.",
+          "nextStep": "success",
+          "type": "action",
+          "versionNumber": 2
+        },
+        "success": {
+          "type": "success"
+        }
+      }
+    },
+    "description": "This campaign reminder will send a notification to outstanding reviewers every day at 6am. This covers up to the first 10 reviewers. This workflow can be duplicated to support as many reviewers as needed. NOTE: the HTTP Request step requires manual OAuth configuration in the ISC Automation UI post-deploy (oAuthClientId + oAuthClientSecret) before enabling.",
+    "enabled": false,
+    "id": "92874765-334d-4ac4-a37e-cc41a49f481f",
+    "modified": "2026-11-19T14:20:12.947539985Z",
+    "modifiedBy": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "slpt.support",
+      "type": "IDENTITY"
+    },
+    "name": "Campaign Reminder v2",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "trigger": {
+      "attributes": {
+        "cronString": "0 * * * *",
+        "frequency": "cronSchedule",
+        "id": "idn:cron-schedule",
+        "integrationId": null,
+        "timeZone": "US/Eastern"
+      },
+      "type": "SCHEDULED"
+    }
+  },
+  "self": {
+    "id": "92874765-334d-4ac4-a37e-cc41a49f481f",
+    "name": "Campaign Reminder v2",
+    "type": "WORKFLOW"
+  },
+  "version": 1
+}

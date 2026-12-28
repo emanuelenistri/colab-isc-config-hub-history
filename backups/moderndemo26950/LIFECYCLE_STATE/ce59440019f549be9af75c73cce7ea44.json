@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessActionConfiguration": {
+      "removeAllAccessEnabled": false
+    },
+    "accessProfileIds": [],
+    "accessProfileRefs": null,
+    "accountActionRefs": [],
+    "accountActions": [],
+    "created": "2026-11-20T18:47:42.953Z",
+    "description": null,
+    "emailNotificationOption": {
+      "emailAddressList": [],
+      "notifyAllAdmins": false,
+      "notifyManagers": false,
+      "notifySpecificUsers": false
+    },
+    "enabled": false,
+    "id": "ce59440019f549be9af75c73cce7ea44",
+    "identityCount": 0,
+    "identityProfileRef": {
+      "id": "ba334bd7cef2477585d398ea89a50a05",
+      "name": "Nexus Prod",
+      "type": "IDENTITY_PROFILE"
+    },
+    "identityState": "ACTIVE",
+    "modified": "2026-11-20T18:47:42.953Z",
+    "name": "Joiner",
+    "priority": 70,
+    "technicalName": "joiner"
+  },
+  "self": {
+    "id": "ce59440019f549be9af75c73cce7ea44",
+    "name": "Joiner",
+    "type": "LIFECYCLE_STATE"
+  },
+  "version": 1
+}

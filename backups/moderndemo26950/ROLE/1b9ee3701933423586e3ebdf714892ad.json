@@ -1,0 +1,61 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessModelMetadata": {
+      "attributes": []
+    },
+    "accessProfiles": [
+      {
+        "id": "5653d4b6ad344113bfa93219eb03f20f",
+        "name": "Dufry M365 - Frontline Worker",
+        "type": "ACCESS_PROFILE"
+      },
+      {
+        "id": "6919733a0ebc41e394c0cc6b664e6cd6",
+        "name": "Dufry AD - Store Operations",
+        "type": "ACCESS_PROFILE"
+      }
+    ],
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:04:02.273029Z",
+    "description": "Everything a store associate needs on day one.",
+    "dimensionRefs": null,
+    "dimensional": false,
+    "dimensions": [],
+    "enabled": true,
+    "entitlements": [],
+    "id": "1b9ee3701933423586e3ebdf714892ad",
+    "legacyMembershipInfo": null,
+    "membership": null,
+    "modified": "2026-11-20T21:04:02.273029Z",
+    "name": "Dufry Store Associate",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "requestable": true,
+    "revocationRequestConfig": {
+      "approvalSchemes": []
+    },
+    "segmentRefs": [],
+    "segments": []
+  },
+  "self": {
+    "id": "1b9ee3701933423586e3ebdf714892ad",
+    "name": "Dufry Store Associate",
+    "type": "ROLE"
+  },
+  "version": 1
+}

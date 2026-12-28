@@ -1,0 +1,950 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accountCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "connectorAttributes": {
+      "aggregationPartitioned": false,
+      "aggregationType": "account",
+      "appTemplateData": "{ 'whiteListedAttributes': ['authenticationMethod','grant_type','saml_headers_to_exclude','oauth_headers_to_exclude','oauth_body_attrs_to_exclude','deltaAggregationEnabled','deleteStatus','timeoutInSeconds','enableStatus','lockStatus','enableHasMore','partitionAggregationEnabled','numPartitionThreads','createAccountWithEntReq','throwBeforeAfterRuleException','throwProvAfterRuleException','throwProvBeforeRuleException','updateAttrWithChangePassword','isGetObjectRequiredForPTA','possibleHttpErrors','objectNotFoundErrorMsg','authenticationFailedErrorMsg','expiredPasswordErrorMsg','disableCookies','fixedPlanMultivaluedAttribute','httpCookieSpecsStandard','supportsDeltaAgg','isDevelopmentMode','throttleEnabled','skipEncodingDecodingUrl','skipGetObjectInCreate','propagateCookieForRule','deltaAggregation','addRemoveEntInSingleReq','enableHasMore','trustAllCerts','allowAllHosts','encrypted','ServerTimeZone','dateEvalFormat','lastAggregationDate_account','retryableErrors'] }",
+      "authenticationMethod": "No Auth",
+      "clientCertAuthEnabled": false,
+      "cloudCacheUpdate": 1798443339803,
+      "cloudDisplayName": "GAMMA - WS",
+      "connectionParameters": [
+        {
+          "afterRule": "DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters",
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n         <DATA-INPUT>\r\n            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n            <IN-OPERATION-ID>G</IN-OPERATION-ID>\r\n            <IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n</soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Get Object",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "resMappingObj": {
+            "AccountStatus": "//DATA-INPUT/IN-DUMMY2/text()",
+            "City": "//DATA-INPUT/IN-CITY/text()",
+            "Company": "//DATA-INPUT/IN-COMPANY/text()",
+            "CostCenter": "//DATA-INPUT/IN-COST-CENTER/text()",
+            "CountryCode": "//DATA-INPUT/IN-COUNTRY-CODE/text()",
+            "Department": "//DATA-INPUT/IN-DEPARTMENT/text()",
+            "Email": "//DATA-INPUT/IN-EMAIL/text()",
+            "EmployeeNumber": "//DATA-INPUT/IN-EMPLOYEE-NUMBER/text()",
+            "FirstName": "//DATA-INPUT/IN-FIRST-NAME/text()",
+            "HfmCompanyCode": "//DATA-INPUT/IN-HFM-COMPANY-CODE/text()",
+            "IIQDisabled": "//DATA-INPUT/IN-DUMMY2/text()",
+            "JobCode": "//DATA-INPUT/IN-JOB-CODE/text()",
+            "JobTitle": "//DATA-INPUT/IN-JOB-TITLE/text()",
+            "LastName": "//DATA-INPUT/IN-LAST-NAME/text()",
+            "LineManagerEmail": "//DATA-INPUT/IN-LINE-MANAGER-EMAIL/text()",
+            "LineManagerName": "//DATA-INPUT/IN-LINE-MANAGER-NAME/text()",
+            "LocationCode": "//DATA-INPUT/IN-LOCATION-CODE/text()",
+            "LocationName": "//DATA-INPUT/IN-LOCATION-NAME/text()",
+            "ManagerJobCode": "//DATA-INPUT/IN-MANAGER-JOB-CODE/text()",
+            "ManagerUserId": "//DATA-INPUT/IN-MANAGER-USER-ID/text()",
+            "StartDate": "//DATA-INPUT/IN-START-DATE/text()",
+            "TerminationDate": "//DATA-INPUT/IN-TERMINATION-DATE/text()",
+            "UserId": "//DATA-INPUT/IN-USER-ID/text()"
+          },
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "7",
+          "uniqueNameForEndPoint": "GetObject"
+        },
+        {
+          "afterRule": "Rule-WebServiceAfterOperationRule-DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters",
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n         <DATA-INPUT>\r\n            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n            <IN-OPERATION-ID>G</IN-OPERATION-ID>\r\n            <IN-USER-ID>$response.UserId$</IN-USER-ID>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n</soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Get Object",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "parentEndpointName": "Account Aggregation",
+          "resMappingObj": {
+            "AccountStatus": "DATA-INPUT/IN-DUMMY2",
+            "City": "DATA-INPUT/IN-CITY",
+            "Company": "DATA-INPUT/IN-COMPANY",
+            "CostCenter": "DATA-INPUT/IN-COST-CENTER",
+            "CountryCode": "DATA-INPUT/IN-COUNTRY-CODE",
+            "Department": "DATA-INPUT/IN-DEPARTMENT",
+            "Email": "DATA-INPUT/IN-EMAIL",
+            "EmployeeNumber": "DATA-INPUT/IN-EMPLOYEE-NUMBER",
+            "FirstName": "DATA-INPUT/IN-FIRST-NAME",
+            "HfmCompanyCode": "DATA-INPUT/IN-HFM-COMPANY-CODE",
+            "IIQDisabled": "DATA-INPUT/IN-DUMMY2",
+            "JobCode": "DATA-INPUT/IN-JOB-CODE",
+            "JobTitle": "DATA-INPUT/IN-JOB-TITLE",
+            "LastName": "DATA-INPUT/IN-LAST-NAME",
+            "LineManagerEmail": "DATA-INPUT/IN-LINE-MANAGER-EMAIL",
+            "LineManagerName": "DATA-INPUT/IN-LINE-MANAGER-NAME",
+            "LocationCode": "DATA-INPUT/IN-LOCATION-CODE",
+            "LocationName": "DATA-INPUT/IN-LOCATION-NAME",
+            "ManagerJobCode": "DATA-INPUT/IN-MANAGER-JOB-CODE",
+            "ManagerUserId": "DATA-INPUT/IN-MANAGER-USER-ID",
+            "StartDate": "DATA-INPUT/IN-START-DATE",
+            "TerminationDate": "DATA-INPUT/IN-TERMINATION-DATE"
+          },
+          "responseCode": [
+            "2*"
+          ],
+          "rootPath": "//demo.invalid:demo.invalid",
+          "sequenceNumberForEndpoint": "6",
+          "uniqueNameForEndPoint": "GetObjectAccountAggregation",
+          "xpathNamespaces": {
+            "SOAP-ENV": "http://www.w3.org/2003/05/soap-envelope",
+            "m": "urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N"
+          }
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "&lt;soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\"&gt;\r\n   &lt;soap:Header/&gt;\r\n   &lt;soap:Body&gt;\r\n      &lt;urn:CR11040N&gt;\r\n         &lt;DATA-INPUT&gt;\r\n            &lt;IN-CONNECTION-USER&gt;USERIAM&lt;/IN-CONNECTION-USER&gt;\r\n            &lt;IN-CONNECTION-PASSWORD&gt;tp6SuJ6Skp6gzc)Nyv99&lt;/IN-CONNECTION-PASSWORD&gt;\r\n            &lt;IN-OPERATION-ID&gt;G&lt;/IN-OPERATION-ID&gt;\r\n            &lt;IN-USER-ID&gt;pablom&lt;/IN-USER-ID&gt;\r\n         &lt;/DATA-INPUT&gt;\r\n      &lt;/urn:CR11040N&gt;\r\n   &lt;/soap:Body&gt;\r\n&lt;/soap:Envelope&gt;"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Test Connection",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "2",
+          "uniqueNameForEndPoint": "Test Connection"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n         <DATA-INPUT>\r\n            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n\t    <IN-OPERATION-ID>M</IN-OPERATION-ID>\r\n\t    <IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n            <IN-COMPANY>$plan.Company$</IN-COMPANY>\r\n            <IN-COST-CENTER>$plan.CostCenter$</IN-COST-CENTER>\r\n            <IN-COUNTRY-CODE>$plan.CountryCode$</IN-COUNTRY-CODE>\r\n            <IN-DEPARTMENT>$plan.Department$</IN-DEPARTMENT>\r\n            <IN-EMAIL>$plan.Email$</IN-EMAIL>\r\n            <IN-EMPLOYEE-NUMBER>$plan.EmployeeNumber$</IN-EMPLOYEE-NUMBER>\r\n            <IN-FIRST-NAME>$plan.FirstName$</IN-FIRST-NAME>\r\n            <IN-HFM-COMPANY-CODE>$plan.HfmCompanyCode$</IN-HFM-COMPANY-CODE>\r\n            <IN-JOB-CODE>$plan.JobCode$</IN-JOB-CODE>\r\n            <IN-JOB-TITLE>$plan.JobTitle$</IN-JOB-TITLE>\r\n            <IN-LAST-NAME>$plan.LastName$</IN-LAST-NAME>\r\n\t    <IN-LOCATION-CODE>$plan.LocationCode$</IN-LOCATION-CODE>\r\n            <IN-LOCATION-NAME>$plan.LocationName$</IN-LOCATION-NAME>\r\n            <IN-LINE-MANAGER-EMAIL>$plan.LineManagerEmail$</IN-LINE-MANAGER-EMAIL>\r\n            <IN-LINE-MANAGER-NAME>$plan.LineManagerName$</IN-LINE-MANAGER-NAME>\r\n            <IN-MANAGER-JOB-CODE>$plan.ManagerJobCode$</IN-MANAGER-JOB-CODE>\r\n            <IN-MANAGER-USER-ID>$plan.ManagerUserId$</IN-MANAGER-USER-ID>\r\n\t    <IN-CITY>$plan.City$</IN-CITY>\r\n            <IN-START-DATE>$plan.StartDate$</IN-START-DATE>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n </soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Update Account",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "3",
+          "uniqueNameForEndPoint": "Modify Account"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n         <DATA-INPUT>\r\n            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n\t    <IN-OPERATION-ID>S</IN-OPERATION-ID>\r\n\t    <IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n            <IN-COMPANY>$plan.Company$</IN-COMPANY>\r\n            <IN-COST-CENTER>$plan.CostCenter$</IN-COST-CENTER>\r\n            <IN-COUNTRY-CODE>$plan.CountryCode$</IN-COUNTRY-CODE>\r\n            <IN-DEPARTMENT>$plan.Department$</IN-DEPARTMENT>\r\n            <IN-EMAIL>$plan.Email$</IN-EMAIL>\r\n            <IN-EMPLOYEE-NUMBER>$plan.EmployeeNumber$</IN-EMPLOYEE-NUMBER>\r\n            <IN-FIRST-NAME>$plan.FirstName$</IN-FIRST-NAME>\r\n            <IN-HFM-COMPANY-CODE>$plan.HfmCompanyCode$</IN-HFM-COMPANY-CODE>\r\n            <IN-JOB-CODE>$plan.JobCode$</IN-JOB-CODE>\r\n            <IN-JOB-TITLE>$plan.JobTitle$</IN-JOB-TITLE>\r\n            <IN-LAST-NAME>$plan.LastName$</IN-LAST-NAME>\r\n            <IN-LOCATION-CODE>$plan.LocationCode$</IN-LOCATION-CODE>\r\n            <IN-LOCATION-NAME>$plan.LocationName$</IN-LOCATION-NAME>\r\n            <IN-LINE-MANAGER-EMAIL>$plan.LineManagerEmail$</IN-LINE-MANAGER-EMAIL>\r\n            <IN-LINE-MANAGER-NAME>$plan.LineManagerName$</IN-LINE-MANAGER-NAME>\r\n            <IN-MANAGER-JOB-CODE>$plan.ManagerJobCode$</IN-MANAGER-JOB-CODE>\r\n           <IN-MANAGER-USER-ID>$plan.ManagerUserId$</IN-MANAGER-USER-ID>\r\n            <IN-CITY>$plan.City$</IN-CITY>\r\n            <IN-START-DATE>$plan.StartDate$</IN-START-DATE>\r\n             </DATA-INPUT>\r\n    </urn:CR11040N>\r\n   </soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Create Account",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "resMappingObj": {
+            "City": "//DATA-INPUT/IN-CITY/text()",
+            "Company": "//DATA-INPUT/IN-COMPANY/text()",
+            "CostCenter": "//DATA-INPUT/IN-COST-CENTER/text()",
+            "CountryCode": "//DATA-INPUT/IN-COUNTRY-CODE/text()",
+            "Department": "//DATA-INPUT/IN-DEPARTMENT/text()",
+            "Email": "//DATA-INPUT/IN-EMAIL/text()",
+            "EmployeeNumber": "//DATA-INPUT/IN-EMPLOYEE-NUMBER/text()",
+            "FirstName": "//DATA-INPUT/IN-FIRST-NAME/text()",
+            "HfmCompanyCode": "//DATA-INPUT/IN-HFM-COMPANY-CODE/text()",
+            "JobCode": "//DATA-INPUT/IN-JOB-CODE/text()",
+            "JobTitle": "//DATA-INPUT/IN-JOB-TITLE/text()",
+            "LastName": "//DATA-INPUT/IN-LAST-NAME/text()",
+            "LineManagerEmail": "//DATA-INPUT/IN-LINE-MANAGER-EMAIL/text()",
+            "LineManagerName": "//DATA-INPUT/IN-LINE-MANAGER-NAME/text()",
+            "LocationCode": "//DATA-INPUT/IN-LOCATION-CODE/text()",
+            "LocationName": "//DATA-INPUT/IN-LOCATION-NAME/text()",
+            "ManagerJobCode": "//DATA-INPUT/IN-MANAGER-JOB-CODE/text()",
+            "ManagerUserId": "//DATA-INPUT/IN-MANAGER-USER-ID/text()",
+            "StartDate": "//DATA-INPUT/IN-START-DATE/text()",
+            "TerminationDate": "//DATA-INPUT/IN-TERMINATION-DATE/text()",
+            "UserId": "//DATA-INPUT/IN-USER-ID/text()"
+          },
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "1",
+          "uniqueNameForEndPoint": "Create Account"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n         <DATA-INPUT>\r\n<IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n<IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n<IN-OPERATION-ID>D</IN-OPERATION-ID>\r\n<IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n<IN-TERMINATION-DATE>$plan.TerminationDate$</IN-TERMINATION-DATE>\r\n<IN-COUNTRY-CODE>$plan.CountryCode$</IN-COUNTRY-CODE>\r\n<IN-JOB-CODE>$plan.JobCode$</IN-JOB-CODE>\r\n<IN-LOCATION-CODE>$plan.LocationCode$</IN-LOCATION-CODE>\r\n<IN-LINE-MANAGER-EMAIL>$plan.LineManagerEmail$</IN-LINE-MANAGER-EMAIL>\r\n<IN-LINE-MANAGER-NAME>$plan.LineManagerName$</IN-LINE-MANAGER-NAME>\r\n<IN-MANAGER-JOB-CODE>$plan.ManagerJobCode$</IN-MANAGER-JOB-CODE>\r\n<IN-MANAGER-USER-ID>$plan.ManagerUserId$</IN-MANAGER-USER-ID>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n   </soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Delete Account",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "4",
+          "uniqueNameForEndPoint": "Delete Account"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n        <DATA-INPUT>\r\n\t            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n\t            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n\t            <IN-OPERATION-ID>0</IN-OPERATION-ID>\r\n\t            <IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n   </soap:Body>\r\n</soap:Envelope>\r\n"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Disable Account",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "9",
+          "uniqueNameForEndPoint": "DisableAccount"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n        <DATA-INPUT>\r\n\t            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n\t            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n\t            <IN-OPERATION-ID>1</IN-OPERATION-ID>\r\n\t            <IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n   </soap:Body>\r\n</soap:Envelope>\r\n"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Enable Account",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "8",
+          "uniqueNameForEndPoint": "EnableAccount"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11045N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11045N>\r\n         <DATA-INPUT>\r\n            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n            <IN-IAM-TRASACCTION-ID></IN-IAM-TRASACCTION-ID>\r\n            <IN-IAM-USER-GIVES-ORDER></IN-IAM-USER-GIVES-ORDER>\r\n            <IN-OPERATION-ID>A</IN-OPERATION-ID>\r\n<IN-LAST-USER-ID>$request.IN-LAST-USER-ID$</IN-LAST-USER-ID>\r\n            <IN-DUMMY1></IN-DUMMY1>\r\n            <IN-DUMMY2></IN-DUMMY2>\r\n            <IN-DUMMY3></IN-DUMMY3>\r\n            <IN-DUMMY4></IN-DUMMY4>\r\n            <IN-DUMMY5></IN-DUMMY5>\r\n         </DATA-INPUT>\r\n      </urn:CR11045N>\r\n   </soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Account Aggregation",
+          "paginationSteps": "TERMINATE_IF $response.OUT-CONTINUE$ != \"S\"\r\n$request.IN-LAST-USER-ID$ = $response.OUT-LAST-USER-ID$\r\n",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "resMappingObj": {
+            "UserId": "OUT-USER-ID"
+          },
+          "responseCode": [
+            "2*"
+          ],
+          "rootPath": "//demo.invalid:demo.invalid/DATA-OUTPUT/OUT-ARRAY-USERSs/OUT-ARRAY-USERS\r\n",
+          "sequenceNumberForEndpoint": "5",
+          "uniqueNameForEndPoint": "Account Aggregation",
+          "xpathNamespaces": {
+            "SOAP-ENV": "http://www.w3.org/2003/05/soap-envelope",
+            "m": "urn:com-softwareag-entirex-rpc:SISTEM21-CR11045N"
+          }
+        }
+      ],
+      "connectionType": "direct",
+      "connectorName": "Web Services",
+      "createAccountWithEntReq": false,
+      "deleteThresholdPercentage": 10,
+      "deltaAggregationEnabled": "false",
+      "enableHasMore": "true",
+      "enableProvisioningFeature": true,
+      "encrypted": "accesstoken,refresh_token,oauth_token_info,client_secret,private_key,private_key_password,clientCertificate,clientKeySpec,resourceOwnerPassword,custom_auth_token_info",
+      "fixedPlanMultivaluedAttribute": "true",
+      "genericWebServiceBaseUrl": "https://demo.invalid",
+      "healthCheckTimeout": 30,
+      "healthy": false,
+      "httpCookieSpecsStandard": "true",
+      "isGetObjectRequiredForPTA": true,
+      "labels": [
+        "standard"
+      ],
+      "lastAggregationDate_account": "2026-11-11T04:31:18Z",
+      "nativeChangeDetectionAttributeScope": "entitlements",
+      "nativeChangeDetectionEnabled": false,
+      "noPermissions": "false",
+      "oAuthJwtHeader": {
+        "alg": "RS256",
+        "key": "alg",
+        "value": "RS256"
+      },
+      "oAuthJwtPayload": {
+        "exp": "15f"
+      },
+      "operations": "Create, Modify, Delete, Enable, Disable, Unlock",
+      "possibleHttpErrors": {
+        "errorMessages": [
+          "Incomplete operation, ends with some error"
+        ]
+      },
+      "since": "2026-11-20T19:32:15.172Z",
+      "status": "SOURCE_STATE_FAILURE_SOURCE",
+      "supportsDeltaAgg": "true",
+      "sysDescriptions": {},
+      "templateApplication": "Web Services",
+      "throwProvAfterRuleException": true,
+      "throwProvBeforeRuleException": true,
+      "version": "v2"
+    },
+    "connectorClass": "sailpoint.connector.webservices.WebServicesConnector",
+    "connectorScriptName": "web-services-angularsc",
+    "correlationConfigDetails": {
+      "attributeAssignments": [
+        {
+          "complex": false,
+          "filterString": null,
+          "ignoreCase": false,
+          "matchMode": null,
+          "operation": "EQ",
+          "property": "name",
+          "sequence": 1,
+          "value": "UserId"
+        }
+      ],
+      "id": "34c30203d2a2476f831e7c0bc65fd435",
+      "name": "9897258395f54dde8fe34b69f5b94b3b Account Correlation Config"
+    },
+    "crossTenantConnectorAttributes": {
+      "connectionParameters": [
+        {
+          "afterRule": "DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters",
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n         <DATA-INPUT>\r\n            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n            <IN-OPERATION-ID>G</IN-OPERATION-ID>\r\n            <IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n</soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Get Object",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "resMappingObj": {
+            "AccountStatus": "//DATA-INPUT/IN-DUMMY2/text()",
+            "City": "//DATA-INPUT/IN-CITY/text()",
+            "Company": "//DATA-INPUT/IN-COMPANY/text()",
+            "CostCenter": "//DATA-INPUT/IN-COST-CENTER/text()",
+            "CountryCode": "//DATA-INPUT/IN-COUNTRY-CODE/text()",
+            "Department": "//DATA-INPUT/IN-DEPARTMENT/text()",
+            "Email": "//DATA-INPUT/IN-EMAIL/text()",
+            "EmployeeNumber": "//DATA-INPUT/IN-EMPLOYEE-NUMBER/text()",
+            "FirstName": "//DATA-INPUT/IN-FIRST-NAME/text()",
+            "HfmCompanyCode": "//DATA-INPUT/IN-HFM-COMPANY-CODE/text()",
+            "IIQDisabled": "//DATA-INPUT/IN-DUMMY2/text()",
+            "JobCode": "//DATA-INPUT/IN-JOB-CODE/text()",
+            "JobTitle": "//DATA-INPUT/IN-JOB-TITLE/text()",
+            "LastName": "//DATA-INPUT/IN-LAST-NAME/text()",
+            "LineManagerEmail": "//DATA-INPUT/IN-LINE-MANAGER-EMAIL/text()",
+            "LineManagerName": "//DATA-INPUT/IN-LINE-MANAGER-NAME/text()",
+            "LocationCode": "//DATA-INPUT/IN-LOCATION-CODE/text()",
+            "LocationName": "//DATA-INPUT/IN-LOCATION-NAME/text()",
+            "ManagerJobCode": "//DATA-INPUT/IN-MANAGER-JOB-CODE/text()",
+            "ManagerUserId": "//DATA-INPUT/IN-MANAGER-USER-ID/text()",
+            "StartDate": "//DATA-INPUT/IN-START-DATE/text()",
+            "TerminationDate": "//DATA-INPUT/IN-TERMINATION-DATE/text()",
+            "UserId": "//DATA-INPUT/IN-USER-ID/text()"
+          },
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "7",
+          "uniqueNameForEndPoint": "GetObject"
+        },
+        {
+          "afterRule": "Rule-WebServiceAfterOperationRule-DUFRY-Rule-WebServiceAfterOperationRule-EscapeSpecialCharacters",
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n         <DATA-INPUT>\r\n            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n            <IN-OPERATION-ID>G</IN-OPERATION-ID>\r\n            <IN-USER-ID>$response.UserId$</IN-USER-ID>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n</soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Get Object",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "parentEndpointName": "Account Aggregation",
+          "resMappingObj": {
+            "AccountStatus": "DATA-INPUT/IN-DUMMY2",
+            "City": "DATA-INPUT/IN-CITY",
+            "Company": "DATA-INPUT/IN-COMPANY",
+            "CostCenter": "DATA-INPUT/IN-COST-CENTER",
+            "CountryCode": "DATA-INPUT/IN-COUNTRY-CODE",
+            "Department": "DATA-INPUT/IN-DEPARTMENT",
+            "Email": "DATA-INPUT/IN-EMAIL",
+            "EmployeeNumber": "DATA-INPUT/IN-EMPLOYEE-NUMBER",
+            "FirstName": "DATA-INPUT/IN-FIRST-NAME",
+            "HfmCompanyCode": "DATA-INPUT/IN-HFM-COMPANY-CODE",
+            "IIQDisabled": "DATA-INPUT/IN-DUMMY2",
+            "JobCode": "DATA-INPUT/IN-JOB-CODE",
+            "JobTitle": "DATA-INPUT/IN-JOB-TITLE",
+            "LastName": "DATA-INPUT/IN-LAST-NAME",
+            "LineManagerEmail": "DATA-INPUT/IN-LINE-MANAGER-EMAIL",
+            "LineManagerName": "DATA-INPUT/IN-LINE-MANAGER-NAME",
+            "LocationCode": "DATA-INPUT/IN-LOCATION-CODE",
+            "LocationName": "DATA-INPUT/IN-LOCATION-NAME",
+            "ManagerJobCode": "DATA-INPUT/IN-MANAGER-JOB-CODE",
+            "ManagerUserId": "DATA-INPUT/IN-MANAGER-USER-ID",
+            "StartDate": "DATA-INPUT/IN-START-DATE",
+            "TerminationDate": "DATA-INPUT/IN-TERMINATION-DATE"
+          },
+          "responseCode": [
+            "2*"
+          ],
+          "rootPath": "//demo.invalid:demo.invalid",
+          "sequenceNumberForEndpoint": "6",
+          "uniqueNameForEndPoint": "GetObjectAccountAggregation",
+          "xpathNamespaces": {
+            "SOAP-ENV": "http://www.w3.org/2003/05/soap-envelope",
+            "m": "urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N"
+          }
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "&lt;soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\"&gt;\r\n   &lt;soap:Header/&gt;\r\n   &lt;soap:Body&gt;\r\n      &lt;urn:CR11040N&gt;\r\n         &lt;DATA-INPUT&gt;\r\n            &lt;IN-CONNECTION-USER&gt;USERIAM&lt;/IN-CONNECTION-USER&gt;\r\n            &lt;IN-CONNECTION-PASSWORD&gt;tp6SuJ6Skp6gzc)Nyv99&lt;/IN-CONNECTION-PASSWORD&gt;\r\n            &lt;IN-OPERATION-ID&gt;G&lt;/IN-OPERATION-ID&gt;\r\n            &lt;IN-USER-ID&gt;pablom&lt;/IN-USER-ID&gt;\r\n         &lt;/DATA-INPUT&gt;\r\n      &lt;/urn:CR11040N&gt;\r\n   &lt;/soap:Body&gt;\r\n&lt;/soap:Envelope&gt;"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Test Connection",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "2",
+          "uniqueNameForEndPoint": "Test Connection"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n         <DATA-INPUT>\r\n            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n\t    <IN-OPERATION-ID>M</IN-OPERATION-ID>\r\n\t    <IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n            <IN-COMPANY>$plan.Company$</IN-COMPANY>\r\n            <IN-COST-CENTER>$plan.CostCenter$</IN-COST-CENTER>\r\n            <IN-COUNTRY-CODE>$plan.CountryCode$</IN-COUNTRY-CODE>\r\n            <IN-DEPARTMENT>$plan.Department$</IN-DEPARTMENT>\r\n            <IN-EMAIL>$plan.Email$</IN-EMAIL>\r\n            <IN-EMPLOYEE-NUMBER>$plan.EmployeeNumber$</IN-EMPLOYEE-NUMBER>\r\n            <IN-FIRST-NAME>$plan.FirstName$</IN-FIRST-NAME>\r\n            <IN-HFM-COMPANY-CODE>$plan.HfmCompanyCode$</IN-HFM-COMPANY-CODE>\r\n            <IN-JOB-CODE>$plan.JobCode$</IN-JOB-CODE>\r\n            <IN-JOB-TITLE>$plan.JobTitle$</IN-JOB-TITLE>\r\n            <IN-LAST-NAME>$plan.LastName$</IN-LAST-NAME>\r\n\t    <IN-LOCATION-CODE>$plan.LocationCode$</IN-LOCATION-CODE>\r\n            <IN-LOCATION-NAME>$plan.LocationName$</IN-LOCATION-NAME>\r\n            <IN-LINE-MANAGER-EMAIL>$plan.LineManagerEmail$</IN-LINE-MANAGER-EMAIL>\r\n            <IN-LINE-MANAGER-NAME>$plan.LineManagerName$</IN-LINE-MANAGER-NAME>\r\n            <IN-MANAGER-JOB-CODE>$plan.ManagerJobCode$</IN-MANAGER-JOB-CODE>\r\n            <IN-MANAGER-USER-ID>$plan.ManagerUserId$</IN-MANAGER-USER-ID>\r\n\t    <IN-CITY>$plan.City$</IN-CITY>\r\n            <IN-START-DATE>$plan.StartDate$</IN-START-DATE>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n </soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Update Account",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "3",
+          "uniqueNameForEndPoint": "Modify Account"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n         <DATA-INPUT>\r\n            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n\t    <IN-OPERATION-ID>S</IN-OPERATION-ID>\r\n\t    <IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n            <IN-COMPANY>$plan.Company$</IN-COMPANY>\r\n            <IN-COST-CENTER>$plan.CostCenter$</IN-COST-CENTER>\r\n            <IN-COUNTRY-CODE>$plan.CountryCode$</IN-COUNTRY-CODE>\r\n            <IN-DEPARTMENT>$plan.Department$</IN-DEPARTMENT>\r\n            <IN-EMAIL>$plan.Email$</IN-EMAIL>\r\n            <IN-EMPLOYEE-NUMBER>$plan.EmployeeNumber$</IN-EMPLOYEE-NUMBER>\r\n            <IN-FIRST-NAME>$plan.FirstName$</IN-FIRST-NAME>\r\n            <IN-HFM-COMPANY-CODE>$plan.HfmCompanyCode$</IN-HFM-COMPANY-CODE>\r\n            <IN-JOB-CODE>$plan.JobCode$</IN-JOB-CODE>\r\n            <IN-JOB-TITLE>$plan.JobTitle$</IN-JOB-TITLE>\r\n            <IN-LAST-NAME>$plan.LastName$</IN-LAST-NAME>\r\n            <IN-LOCATION-CODE>$plan.LocationCode$</IN-LOCATION-CODE>\r\n            <IN-LOCATION-NAME>$plan.LocationName$</IN-LOCATION-NAME>\r\n            <IN-LINE-MANAGER-EMAIL>$plan.LineManagerEmail$</IN-LINE-MANAGER-EMAIL>\r\n            <IN-LINE-MANAGER-NAME>$plan.LineManagerName$</IN-LINE-MANAGER-NAME>\r\n            <IN-MANAGER-JOB-CODE>$plan.ManagerJobCode$</IN-MANAGER-JOB-CODE>\r\n           <IN-MANAGER-USER-ID>$plan.ManagerUserId$</IN-MANAGER-USER-ID>\r\n            <IN-CITY>$plan.City$</IN-CITY>\r\n            <IN-START-DATE>$plan.StartDate$</IN-START-DATE>\r\n             </DATA-INPUT>\r\n    </urn:CR11040N>\r\n   </soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Create Account",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "resMappingObj": {
+            "City": "//DATA-INPUT/IN-CITY/text()",
+            "Company": "//DATA-INPUT/IN-COMPANY/text()",
+            "CostCenter": "//DATA-INPUT/IN-COST-CENTER/text()",
+            "CountryCode": "//DATA-INPUT/IN-COUNTRY-CODE/text()",
+            "Department": "//DATA-INPUT/IN-DEPARTMENT/text()",
+            "Email": "//DATA-INPUT/IN-EMAIL/text()",
+            "EmployeeNumber": "//DATA-INPUT/IN-EMPLOYEE-NUMBER/text()",
+            "FirstName": "//DATA-INPUT/IN-FIRST-NAME/text()",
+            "HfmCompanyCode": "//DATA-INPUT/IN-HFM-COMPANY-CODE/text()",
+            "JobCode": "//DATA-INPUT/IN-JOB-CODE/text()",
+            "JobTitle": "//DATA-INPUT/IN-JOB-TITLE/text()",
+            "LastName": "//DATA-INPUT/IN-LAST-NAME/text()",
+            "LineManagerEmail": "//DATA-INPUT/IN-LINE-MANAGER-EMAIL/text()",
+            "LineManagerName": "//DATA-INPUT/IN-LINE-MANAGER-NAME/text()",
+            "LocationCode": "//DATA-INPUT/IN-LOCATION-CODE/text()",
+            "LocationName": "//DATA-INPUT/IN-LOCATION-NAME/text()",
+            "ManagerJobCode": "//DATA-INPUT/IN-MANAGER-JOB-CODE/text()",
+            "ManagerUserId": "//DATA-INPUT/IN-MANAGER-USER-ID/text()",
+            "StartDate": "//DATA-INPUT/IN-START-DATE/text()",
+            "TerminationDate": "//DATA-INPUT/IN-TERMINATION-DATE/text()",
+            "UserId": "//DATA-INPUT/IN-USER-ID/text()"
+          },
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "1",
+          "uniqueNameForEndPoint": "Create Account"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n         <DATA-INPUT>\r\n<IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n<IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n<IN-OPERATION-ID>D</IN-OPERATION-ID>\r\n<IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n<IN-TERMINATION-DATE>$plan.TerminationDate$</IN-TERMINATION-DATE>\r\n<IN-COUNTRY-CODE>$plan.CountryCode$</IN-COUNTRY-CODE>\r\n<IN-JOB-CODE>$plan.JobCode$</IN-JOB-CODE>\r\n<IN-LOCATION-CODE>$plan.LocationCode$</IN-LOCATION-CODE>\r\n<IN-LINE-MANAGER-EMAIL>$plan.LineManagerEmail$</IN-LINE-MANAGER-EMAIL>\r\n<IN-LINE-MANAGER-NAME>$plan.LineManagerName$</IN-LINE-MANAGER-NAME>\r\n<IN-MANAGER-JOB-CODE>$plan.ManagerJobCode$</IN-MANAGER-JOB-CODE>\r\n<IN-MANAGER-USER-ID>$plan.ManagerUserId$</IN-MANAGER-USER-ID>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n   </soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Delete Account",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "4",
+          "uniqueNameForEndPoint": "Delete Account"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n        <DATA-INPUT>\r\n\t            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n\t            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n\t            <IN-OPERATION-ID>0</IN-OPERATION-ID>\r\n\t            <IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n   </soap:Body>\r\n</soap:Envelope>\r\n"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Disable Account",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "9",
+          "uniqueNameForEndPoint": "DisableAccount"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11040N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11040N>\r\n        <DATA-INPUT>\r\n\t            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n\t            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n\t            <IN-OPERATION-ID>1</IN-OPERATION-ID>\r\n\t            <IN-USER-ID>$plan.nativeIdentity$</IN-USER-ID>\r\n         </DATA-INPUT>\r\n      </urn:CR11040N>\r\n   </soap:Body>\r\n</soap:Envelope>\r\n"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Accept": "application/soap+xml",
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Enable Account",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "responseCode": [
+            "2*"
+          ],
+          "sequenceNumberForEndpoint": "8",
+          "uniqueNameForEndPoint": "EnableAccount"
+        },
+        {
+          "body": {
+            "bodyFormat": "raw",
+            "jsonBody": "<soap:Envelope xmlns:soap=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:urn=\"urn:com-softwareag-entirex-rpc:SISTEM21-CR11045N\">\r\n   <soap:Header/>\r\n   <soap:Body>\r\n      <urn:CR11045N>\r\n         <DATA-INPUT>\r\n            <IN-CONNECTION-USER>USERIAM</IN-CONNECTION-USER>\r\n            <IN-CONNECTION-PASSWORD>tp6SuJ6Skp6gzc)Nyv99</IN-CONNECTION-PASSWORD>\r\n            <IN-IAM-TRASACCTION-ID></IN-IAM-TRASACCTION-ID>\r\n            <IN-IAM-USER-GIVES-ORDER></IN-IAM-USER-GIVES-ORDER>\r\n            <IN-OPERATION-ID>A</IN-OPERATION-ID>\r\n<IN-LAST-USER-ID>$request.IN-LAST-USER-ID$</IN-LAST-USER-ID>\r\n            <IN-DUMMY1></IN-DUMMY1>\r\n            <IN-DUMMY2></IN-DUMMY2>\r\n            <IN-DUMMY3></IN-DUMMY3>\r\n            <IN-DUMMY4></IN-DUMMY4>\r\n            <IN-DUMMY5></IN-DUMMY5>\r\n         </DATA-INPUT>\r\n      </urn:CR11045N>\r\n   </soap:Body>\r\n</soap:Envelope>"
+          },
+          "contextUrl": "https://demo.invalid",
+          "curlEnabled": false,
+          "header": {
+            "Content-Type": "application/soap+xml;charset=UTF-8"
+          },
+          "httpMethodType": "POST",
+          "operationType": "Account Aggregation",
+          "paginationSteps": "TERMINATE_IF $response.OUT-CONTINUE$ != \"S\"\r\n$request.IN-LAST-USER-ID$ = $response.OUT-LAST-USER-ID$\r\n",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "resMappingObj": {
+            "UserId": "OUT-USER-ID"
+          },
+          "responseCode": [
+            "2*"
+          ],
+          "rootPath": "//demo.invalid:demo.invalid/DATA-OUTPUT/OUT-ARRAY-USERSs/OUT-ARRAY-USERS\r\n",
+          "sequenceNumberForEndpoint": "5",
+          "uniqueNameForEndPoint": "Account Aggregation",
+          "xpathNamespaces": {
+            "SOAP-ENV": "http://www.w3.org/2003/05/soap-envelope",
+            "m": "urn:com-softwareag-entirex-rpc:SISTEM21-CR11045N"
+          }
+        }
+      ]
+    },
+    "deleteThreshold": 10,
+    "description": "GAMMA - WS",
+    "features": [
+      "DIRECT_PERMISSIONS",
+      "DISCOVER_SCHEMA",
+      "ENABLE",
+      "PROVISIONING",
+      "SEARCH",
+      "SYNC_PROVISIONING",
+      "UNLOCK"
+    ],
+    "id": "9897258395f54dde8fe34b69f5b94b3b",
+    "managementWorkgroup": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "name": "GAMMA - WS",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "slpt.services",
+      "type": "IDENTITY"
+    },
+    "passwordPolicies": null,
+    "provisionAsCsv": false,
+    "provisioningPolicies": [],
+    "schemas": [
+      {
+        "attributes": [
+          {
+            "description": "AccountStatus",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "AccountStatus",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "City",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "City",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Company",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Company",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Control de paginacion",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "OUT-CONTINUE",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "CostCenter",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "CostCenter",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "CountryCode",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "CountryCode",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Department",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Department",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Email",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Email",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "EmployeeNumber",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "EmployeeNumber",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "FirstName",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "FirstName",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "HfmCompanyCode",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "HfmCompanyCode",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "JobCode",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "JobCode",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "JobTitle",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "JobTitle",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "LastName",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "LastName",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "LineManagerEmail",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "LineManagerEmail",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "LineManagerName",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "LineManagerName",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "LocationCode",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "LocationCode",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "LocationName",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "LocationName",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "ManagerJobCode",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "ManagerJobCode",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "ManagerUserId",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "ManagerUserId",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "StartDate",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "StartDate",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "TerminationDate",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "TerminationDate",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Ultimo usuario procesado",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "OUT-LAST-USER-ID",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "UserId",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "UserId",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-11-20T18:44:02.133Z",
+        "displayAttribute": "UserId",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "48a27bba40d94ead9b8c21f8fe3b12d2",
+        "identityAttribute": "UserId",
+        "includePermissions": false,
+        "modified": "2026-11-20T18:44:55.477Z",
+        "name": "account",
+        "nativeObjectType": "user"
+      }
+    ],
+    "type": "Web Services"
+  },
+  "self": {
+    "id": "9897258395f54dde8fe34b69f5b94b3b",
+    "name": "GAMMA - WS",
+    "type": "SOURCE"
+  },
+  "version": 1
+}

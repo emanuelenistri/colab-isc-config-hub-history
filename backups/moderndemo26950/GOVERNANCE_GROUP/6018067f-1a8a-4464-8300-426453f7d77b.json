@@ -1,0 +1,28 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "connectionCount": 0,
+    "connections": null,
+    "created": null,
+    "description": "Approvers of Sensitive Data",
+    "id": "6018067f-1a8a-4464-8300-426453f7d77b",
+    "memberCount": 0,
+    "members": null,
+    "modified": null,
+    "name": "Sensitive Data Approvers",
+    "owner": {
+      "displayName": null,
+      "emailAddress": null,
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    }
+  },
+  "self": {
+    "id": "6018067f-1a8a-4464-8300-426453f7d77b",
+    "name": "Sensitive Data Approvers",
+    "type": "GOVERNANCE_GROUP"
+  },
+  "version": 1
+}

@@ -1,0 +1,30 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "active": true,
+    "created": "2026-11-19T14:20:14.774555Z",
+    "description": "Access for all Employees",
+    "id": "356338eb-aaf0-4a9f-b972-8d777be6b4eb",
+    "modified": "2026-11-19T14:20:14.774556Z",
+    "name": "All Employees",
+    "owner": null,
+    "visibilityCriteria": {
+      "expression": {
+        "attribute": "cloudLifecycleState",
+        "children": null,
+        "operator": "EQUALS",
+        "value": {
+          "type": "STRING",
+          "value": "active"
+        }
+      }
+    }
+  },
+  "self": {
+    "id": "356338eb-aaf0-4a9f-b972-8d777be6b4eb",
+    "name": "All Employees",
+    "type": "SEGMENT"
+  },
+  "version": 1
+}

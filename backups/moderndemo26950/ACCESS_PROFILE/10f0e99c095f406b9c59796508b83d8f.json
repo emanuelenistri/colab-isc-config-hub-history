@@ -1,0 +1,56 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:03:45.761057Z",
+    "description": "Request and review access in SAP GRC.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "7d5e641e262b37aea64bc24752be0749",
+        "name": "GRC_ACCESS_REVIEWER",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "8f332f498e213ba2aa3adbadea1856ef",
+        "name": "GRC_ACCESS_REQUESTER",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "10f0e99c095f406b9c59796508b83d8f",
+    "modified": "2026-11-20T21:03:45.82935Z",
+    "name": "Dufry SAP GRC - Access Governance",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "d973ebba2c0d49bab1531ab3c34011c1",
+      "name": "SAP GRC_DF",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "10f0e99c095f406b9c59796508b83d8f",
+    "name": "Dufry SAP GRC - Access Governance",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

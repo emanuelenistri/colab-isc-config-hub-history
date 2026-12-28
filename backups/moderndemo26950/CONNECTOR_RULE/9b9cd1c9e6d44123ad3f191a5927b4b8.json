@@ -1,0 +1,61 @@
+{
+  "jwsHeader": "eyJhbGciOiJFUzI1NiJ9",
+  "jwsSignature": "KjR_0pczY_DIBVtH5MF1ddek4GJQs-afVvCFEBrfW_enL-lX6Be8TgnoFEYa_15CjY3Z1rYN07OccflS4LvDgw",
+  "object": {
+    "attributes": {
+      "beaconBits": {
+        "sourceFunctionalType": "BuildMap",
+        "sourceKeys": [
+          "advertisements-promotions"
+        ],
+        "sourceRuleKey": "Rule/AOA-Rule-CustomizationRule-AandP"
+      },
+      "sourceVersion": "1.0"
+    },
+    "created": "2026-11-20T18:42:35.664Z",
+    "description": "Migrated from IIQ Rule/AOA-Rule-CustomizationRule-AandP.",
+    "id": "9b9cd1c9e6d44123ad3f191a5927b4b8",
+    "modified": "2026-11-20T18:42:35.664Z",
+    "name": "Rule-JDBCBuildMap-AOA-Rule-CustomizationRule-AandP",
+    "signature": {
+      "input": [
+        {
+          "description": "JDBC result set",
+          "name": "result",
+          "type": "java.lang.Object"
+        },
+        {
+          "description": "logger",
+          "name": "log",
+          "type": "java.lang.Object"
+        },
+        {
+          "description": "schema",
+          "name": "schema",
+          "type": "java.lang.Object"
+        },
+        {
+          "description": "source",
+          "name": "application",
+          "type": "java.lang.Object"
+        }
+      ],
+      "output": {
+        "description": "attribute map",
+        "name": "map",
+        "type": "java.lang.Object"
+      }
+    },
+    "sourceCode": {
+      "script": "import java.util.HashMap;\nimport sailpoint.connector.JDBCConnector;\nimport sailpoint.object.ResourceObject;\n\nHashMap map = JDBCConnector.buildMapFromResultSet(result, schema);\ntry {\n    String accountStatus = (String) map.get(\"Status_id\");\n\n    if (null != accountStatus) {\n\n    if (accountStatus.equals(\"2\")) {\n        map.put(\"IIQDisabled\", true);\n    } else {\n        map.put(\"IIQDisabled\", false);\n    }\n\n    }\n\n    return map;\n} catch (Exception e) {\n    log.error(\"Rule-JDBCBuildMap-AOA-Rule-CustomizationRule-AandP: \" + e.getMessage());\n    throw e;\n}\n",
+      "version": "1.0"
+    },
+    "type": "JDBCBuildMap"
+  },
+  "self": {
+    "id": "9b9cd1c9e6d44123ad3f191a5927b4b8",
+    "name": "Rule-JDBCBuildMap-AOA-Rule-CustomizationRule-AandP",
+    "type": "CONNECTOR_RULE"
+  },
+  "version": 1
+}

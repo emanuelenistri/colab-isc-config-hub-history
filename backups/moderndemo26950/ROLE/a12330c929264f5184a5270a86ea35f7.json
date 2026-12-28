@@ -1,0 +1,66 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessModelMetadata": {
+      "attributes": []
+    },
+    "accessProfiles": [
+      {
+        "id": "4072905b831245c2a53a23ba387655c5",
+        "name": "Dufry M365 - Standard Employee",
+        "type": "ACCESS_PROFILE"
+      },
+      {
+        "id": "786dcfe6d66c403688aad58b91d8d13c",
+        "name": "Dufry PIM - Catalog Editor",
+        "type": "ACCESS_PROFILE"
+      },
+      {
+        "id": "7cf38a7cbe3f48b6ac071110110132c3",
+        "name": "Dufry Promotions - Campaign Manager",
+        "type": "ACCESS_PROFILE"
+      }
+    ],
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:04:18.039739Z",
+    "description": "Catalog and promotions management with standard Microsoft 365.",
+    "dimensionRefs": null,
+    "dimensional": false,
+    "dimensions": [],
+    "enabled": true,
+    "entitlements": [],
+    "id": "a12330c929264f5184a5270a86ea35f7",
+    "legacyMembershipInfo": null,
+    "membership": null,
+    "modified": "2026-11-20T21:04:18.039739Z",
+    "name": "Dufry Merchandising Manager",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "requestable": true,
+    "revocationRequestConfig": {
+      "approvalSchemes": []
+    },
+    "segmentRefs": [],
+    "segments": []
+  },
+  "self": {
+    "id": "a12330c929264f5184a5270a86ea35f7",
+    "name": "Dufry Merchandising Manager",
+    "type": "ROLE"
+  },
+  "version": 1
+}

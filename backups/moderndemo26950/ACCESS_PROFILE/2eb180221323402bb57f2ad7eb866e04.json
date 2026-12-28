@@ -1,0 +1,56 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:03:09.478412Z",
+    "description": "Server administration and remote access for IT operations.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "43cec0b3bd8e3e3eb50f2b65155e9ad0",
+        "name": "EXAMPLE\\GG-IT-SERVERADMINS",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "b7733ddcbff93175a6d043e67f281d88",
+        "name": "EXAMPLE\\GG-VPN-REMOTE-ACCESS",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "2eb180221323402bb57f2ad7eb866e04",
+    "modified": "2026-11-20T21:03:09.54186Z",
+    "name": "Dufry AD - IT Server Administration",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "a627bb6378694dddadd0a5b216f7608d",
+      "name": "Active Directory_DF",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "2eb180221323402bb57f2ad7eb866e04",
+    "name": "Dufry AD - IT Server Administration",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

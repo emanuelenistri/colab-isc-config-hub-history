@@ -1,0 +1,23 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": null,
+    "id": "5d9efb33-29d8-42ac-ab4e-fe8e4bb3edd0",
+    "modified": null,
+    "name": "AWS",
+    "taggedObjects": [
+      {
+        "id": "b558e5e7-ae13-4934-be59-75a4b59249b2",
+        "name": "AWS QA and Production",
+        "type": "SOD_POLICY"
+      }
+    ]
+  },
+  "self": {
+    "id": "5d9efb33-29d8-42ac-ab4e-fe8e4bb3edd0",
+    "name": "AWS",
+    "type": "TAG"
+  },
+  "version": 1
+}

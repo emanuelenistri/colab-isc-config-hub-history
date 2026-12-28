@@ -1,0 +1,35 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "ignoreErrors": true,
+      "values": [
+        {
+          "attributes": {
+            "attributeName": "FirstName",
+            "sourceName": "SSFF-TEST_Auth_DF"
+          },
+          "type": "accountAttribute"
+        },
+        {
+          "attributes": {
+            "attributeName": "PreferredName",
+            "sourceName": "SSFF-TEST_Auth_DF"
+          },
+          "type": "accountAttribute"
+        }
+      ]
+    },
+    "id": "853f277b-82d1-4b0c-aa2d-b34522232c4e",
+    "internal": false,
+    "name": "SSFF-TEST firstname",
+    "type": "firstValid"
+  },
+  "self": {
+    "id": "853f277b-82d1-4b0c-aa2d-b34522232c4e",
+    "name": "SSFF-TEST firstname",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

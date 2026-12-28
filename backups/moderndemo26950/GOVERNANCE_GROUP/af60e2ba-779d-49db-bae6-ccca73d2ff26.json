@@ -1,0 +1,28 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "connectionCount": 0,
+    "connections": null,
+    "created": null,
+    "description": "HR Approvers",
+    "id": "af60e2ba-779d-49db-bae6-ccca73d2ff26",
+    "memberCount": 0,
+    "members": null,
+    "modified": null,
+    "name": "HR Approvers",
+    "owner": {
+      "displayName": null,
+      "emailAddress": null,
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    }
+  },
+  "self": {
+    "id": "af60e2ba-779d-49db-bae6-ccca73d2ff26",
+    "name": "HR Approvers",
+    "type": "GOVERNANCE_GROUP"
+  },
+  "version": 1
+}

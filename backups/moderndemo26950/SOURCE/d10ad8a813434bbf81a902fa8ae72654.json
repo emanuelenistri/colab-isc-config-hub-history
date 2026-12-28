@@ -1,0 +1,663 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accountCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "connectorAttributes": {
+      "BasisVersion": "752",
+      "access_request_priority": "012",
+      "access_request_type_mapping": {
+        "Create Account": "001",
+        "Disable Account": "004",
+        "Enable Account": "005",
+        "Update Account": "002"
+      },
+      "aggregationPartitioned": false,
+      "aggregationType": "account",
+      "beaconRemediatedRules": [
+        {
+          "iscTarget": "connectorRule:resourceObject",
+          "name": "CustomizationRule"
+        }
+      ],
+      "buildMapRule": "Rule-BuildMap-Dufry_Rule_SAP_GRC_CustomizationRule",
+      "clientLanguage": "EN",
+      "clientNumber": "700",
+      "cloudCacheUpdate": 1798443492135,
+      "cloudDisplayName": "SAP GRC",
+      "connectionType": "direct",
+      "connectorClass": "sailpoint.connector.SAPGRCConnector",
+      "connectorName": "SAP GRC",
+      "deleteThresholdPercentage": 10,
+      "enableAdditionalSettings": false,
+      "enableProvisioningFeature": true,
+      "encrypted": "grc_password",
+      "grc_mitigation_search_keyword": "Mitigation Control",
+      "grc_request_detail_url": "https://demo.invalid/sap/bc/srt/rfc/sap/grac_request_details_ws/700/grac_request_details_ws_sn/grac_request_details_ws_bn",
+      "grc_risk_analysis_url": "https://<SAP GRC Host Name>/sap/bc/srt/rfc/sap/grac_risk_analysis_wout_no_ws<WebService Binding URL>",
+      "grc_role_details": "https://grc-dev.sap.dufry.com/sap/bc/srt/rfc/sap/grac_role_details_ws/700/grac_role_details_ws_sn/grac_role_details_ws_bn",
+      "grc_search_roles": "https://grc-dev.sap.dufry.com/sap/bc/srt/rfc/sap/grac_search_roles_ws/700/grac_search_roles_ws_sn/grac_search_roles_ws_bn",
+      "grc_user_access_url": "https://demo.invalid/sap/bc/srt/rfc/sap/grac_user_acces_ws/700/grac_user_acces_ws_sn/grac_user_acces_ws_bn",
+      "grc_user_id": "Demo_User",
+      "healthCheckTimeout": 30,
+      "healthy": false,
+      "host": "demo.invalid",
+      "integrationMode": "Access Management",
+      "isPartialProvisioningEnabled": true,
+      "jco.client.snc_mode": false,
+      "jco.client.snc_qop": "1",
+      "jco.client.trace": "3",
+      "nativeChangeDetectionAttributeScope": "entitlements",
+      "nativeChangeDetectionEnabled": false,
+      "noPermissions": "true",
+      "operations": "Create, Modify, Delete, Enable, Disable",
+      "prov_actions_mapping_for_role": {
+        "Assign": "006",
+        "Remove": "009"
+      },
+      "prov_actions_mapping_for_system": {
+        "Create User": "Demo_User",
+        "Disable User": "Demo_User",
+        "Enable User": "Demo_User",
+        "Update User": "Demo_User"
+      },
+      "removeRolesOnDisable": true,
+      "since": "2026-11-20T19:32:18.547Z",
+      "skipSystemItem": "false",
+      "spFMName": "RFC_READ_TABLE",
+      "status": "SOURCE_STATE_FAILURE_SOURCE",
+      "sysDescriptions": {},
+      "systemID": "00",
+      "templateApplication": "SAP GRC"
+    },
+    "connectorClass": "sailpoint.connector.SAPGRCConnector",
+    "connectorScriptName": "sap-grc-angularsc",
+    "correlationConfigDetails": {
+      "attributeAssignments": [
+        {
+          "complex": false,
+          "filterString": null,
+          "ignoreCase": false,
+          "matchMode": null,
+          "operation": "EQ",
+          "property": "email",
+          "sequence": 1,
+          "value": "Email"
+        }
+      ],
+      "id": "f391f5a42fc04396a53280b8dac3efdd",
+      "name": "d10ad8a813434bbf81a902fa8ae72654 Account Correlation Config"
+    },
+    "crossTenantConnectorAttributes": {},
+    "deleteThreshold": 10,
+    "description": "SAP GRC",
+    "features": [
+      "ENABLE",
+      "MANAGER_LOOKUP",
+      "PROVISIONING",
+      "SYNC_PROVISIONING"
+    ],
+    "id": "d10ad8a813434bbf81a902fa8ae72654",
+    "managementWorkgroup": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "name": "SAP GRC",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "slpt.services",
+      "type": "IDENTITY"
+    },
+    "passwordPolicies": null,
+    "provisionAsCsv": false,
+    "provisioningPolicies": [
+      {
+        "description": null,
+        "fields": [
+          {
+            "attributes": {
+              "cloudMaxUniqueChecks": "50",
+              "cloudRequired": "true",
+              "template": "$(firstname)$(uniqueCounter)"
+            },
+            "isMultiValued": false,
+            "isRequired": true,
+            "name": "User ID",
+            "transform": {
+              "attributes": {
+                "name": "Create Unique Account ID"
+              },
+              "type": "rule"
+            },
+            "type": "string"
+          },
+          {
+            "attributes": {
+              "cloudRequired": "true"
+            },
+            "isMultiValued": false,
+            "isRequired": true,
+            "name": "Email",
+            "transform": {
+              "attributes": {
+                "name": "email"
+              },
+              "type": "identityAttribute"
+            },
+            "type": "string"
+          },
+          {
+            "attributes": {
+              "cloudRequired": "true"
+            },
+            "isMultiValued": false,
+            "isRequired": true,
+            "name": "First Name",
+            "transform": {
+              "attributes": {
+                "name": "firstname"
+              },
+              "type": "identityAttribute"
+            },
+            "type": "string"
+          },
+          {
+            "attributes": {
+              "cloudRequired": "true"
+            },
+            "isMultiValued": false,
+            "isRequired": true,
+            "name": "Last Name",
+            "transform": {
+              "attributes": {
+                "name": "lastname"
+              },
+              "type": "identityAttribute"
+            },
+            "type": "string"
+          },
+          {
+            "attributes": {
+              "cloudRequired": "true"
+            },
+            "isMultiValued": false,
+            "isRequired": true,
+            "name": "System",
+            "transform": {
+              "attributes": {
+                "value": ""
+              },
+              "type": "static"
+            },
+            "type": "string"
+          },
+          {
+            "attributes": {},
+            "isMultiValued": false,
+            "isRequired": false,
+            "name": "Manager ID",
+            "transform": {
+              "attributes": {
+                "name": "manager"
+              },
+              "type": "identityAttribute"
+            },
+            "type": "string"
+          }
+        ],
+        "name": "Create",
+        "usageType": "CREATE"
+      }
+    ],
+    "schemas": [
+      {
+        "attributes": [
+          {
+            "description": "Building",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Building",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Communication method for the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Communication type",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Cost Center",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Cost Center",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Department of the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Department",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Email of the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Email",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "First name of the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "First Name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Id of the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "User ID",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Last name of the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Last Name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Manager Id of the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Manager ID",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Roles assigned to a user",
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "Roles",
+            "nativeName": null,
+            "schema": {
+              "id": "4d0387d40e004521a70874dfda451a1e",
+              "name": "group",
+              "type": "CONNECTOR_SCHEMA"
+            },
+            "type": "STRING"
+          },
+          {
+            "description": "Room Number",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Room Number",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "System ID of the connector/source with highest sequence (priority) maintained in the data source configuration from SPRO.",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "System",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Telephone number of the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Phone",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Type of the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "User Type",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "User Status (per connector)",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "Status",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "User group assigned to a user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "User Group",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Valid from date of the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "Valid From",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Valid to date of the user",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "Valid To",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Alias",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Company",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Function",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Functional Area",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Personnel Number",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "SNC Name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "Parameters",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-11-20T18:44:22.625Z",
+        "displayAttribute": "User ID",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "9cbab79e36bf4fe0ba54102747087e6e",
+        "identityAttribute": "User ID",
+        "includePermissions": false,
+        "modified": "2026-11-20T18:45:02.814Z",
+        "name": "account",
+        "nativeObjectType": "account"
+      },
+      {
+        "attributes": [
+          {
+            "description": "Business Process to which role belongs",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Business Process",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Name of the role",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role Name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Owner of the role",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role Owner",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Role Status",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role Status",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Role description",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role Desc",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Role landscape",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Landscape",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Role type description",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role Type Desc",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Role universally unique identifier",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role UUID",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Roles associated with the Composite or Business role",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "Associated Child Roles",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Sub Process to which role belongs",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Sub Process",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "System to which role belongs",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "System",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "Type of the role",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role Type",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-11-20T18:44:22.625Z",
+        "displayAttribute": "Role UUID",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "4d0387d40e004521a70874dfda451a1e",
+        "identityAttribute": "Role UUID",
+        "includePermissions": false,
+        "modified": "2026-11-20T18:44:42.017Z",
+        "name": "group",
+        "nativeObjectType": "Role"
+      }
+    ],
+    "type": "SAP GRC"
+  },
+  "self": {
+    "id": "d10ad8a813434bbf81a902fa8ae72654",
+    "name": "SAP GRC",
+    "type": "SOURCE"
+  },
+  "version": 1
+}

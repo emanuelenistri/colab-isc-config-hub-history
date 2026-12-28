@@ -1,0 +1,23 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": null,
+    "id": "a695a509-1f96-41d7-b6e3-2531d0d88785",
+    "modified": null,
+    "name": "CUSTOM123",
+    "taggedObjects": [
+      {
+        "id": "ef47bc7a-f09d-40d0-a63f-3f6a035b574b",
+        "name": "Admin Accountants",
+        "type": "SOD_POLICY"
+      }
+    ]
+  },
+  "self": {
+    "id": "a695a509-1f96-41d7-b6e3-2531d0d88785",
+    "name": "CUSTOM123",
+    "type": "TAG"
+  },
+  "version": 1
+}

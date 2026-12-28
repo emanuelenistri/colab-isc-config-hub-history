@@ -1,0 +1,24 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "description": "Managed by Workflows",
+    "enabled": true,
+    "filter": "$[?(@.changes[?(@.attribute == 'cloudLifecycleState' && @.newValue == 'active')])]",
+    "id": "4d17d6df-f4e2-48dc-b447-6aaf69c5d83a",
+    "name": "Lifecycle Event - Manual Send Email manager joiner",
+    "responseDeadline": "PT1H",
+    "triggerId": "idn:identity-attributes-changed",
+    "triggerName": "Identity Attributes Changed",
+    "type": "WORKFLOW",
+    "workflowConfig": {
+      "workflowId": "4d17d6df-f4e2-48dc-b447-6aaf69c5d83a"
+    }
+  },
+  "self": {
+    "id": "4d17d6df-f4e2-48dc-b447-6aaf69c5d83a",
+    "name": "Lifecycle Event - Manual Send Email manager joiner",
+    "type": "TRIGGER_SUBSCRIPTION"
+  },
+  "version": 1
+}

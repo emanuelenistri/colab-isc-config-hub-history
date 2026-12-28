@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "approvalReminderAndEscalationConfig": {
+      "daysBetweenReminders": null,
+      "daysUntilEscalation": null,
+      "fallbackApprover": null,
+      "maxReminders": null
+    },
+    "approvalsMustBeExternal": false,
+    "autoApprovalEnabled": false,
+    "entitlementRequestConfig": {
+      "allowEntitlementRequest": true,
+      "deniedCommentsRequired": false,
+      "grantRequestApprovalSchemes": [
+        "sourceOwner"
+      ],
+      "requestCommentsRequired": false
+    },
+    "fallbackAccessDurationInDays": null,
+    "govGroupVisibilityEnabled": false,
+    "reauthorizationEnabled": false,
+    "requestOnBehalfOfConfig": {
+      "allowRequestOnBehalfOfAnyoneByAnyone": true,
+      "allowRequestOnBehalfOfEmployeeByManager": true
+    },
+    "sodConfig": {
+      "blockRequestOnARMViolations": false,
+      "blockRequestOnISCViolations": false,
+      "blockRequestOnSAPGRCViolations": false
+    }
+  },
+  "self": {
+    "id": "f6c3ff73f7ed48709214556aebcc607f",
+    "name": "AccessRequestConfiguration",
+    "type": "ACCESS_REQUEST_CONFIG"
+  },
+  "version": 1
+}

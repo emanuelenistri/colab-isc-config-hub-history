@@ -1,0 +1,58 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accountCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "connectorAttributes": {
+      "assumeRoleDurationInSeconds": "900",
+      "assumeRoleSessionName": "vH1SMLyLnswQ76Df1PvIeuoFJgw8FfK9FP49orlp",
+      "authMethod": "IAM User",
+      "cloudCacheUpdate": 1726110278054,
+      "cloudDisplayName": "AWS SM Provider",
+      "connectionType": "direct",
+      "connectorName": "AWS Secrets Manager",
+      "enableProvisioningFeature": true,
+      "encrypted": "secretAccessKey",
+      "isCredentialCachingEnabled": false,
+      "keyId": "AKIA5FNO7R6SRPHDB4TP",
+      "providerClass": "com.sailpoint.credential.provider.impl.AWSSecretsManagerCredentialProvider",
+      "region": "us-east-1",
+      "roleARN": "arn:aws:iam::904994459557:role/privilege-pag-qa",
+      "since": "2026-11-19T13:49:41.267Z",
+      "templateApplication": "AWS Secrets Manager"
+    },
+    "connectorClass": "sailpoint.credentials.provider.impl.AWSSecretsManagerProvider",
+    "connectorScriptName": "aws-secrets-manager",
+    "correlationConfigDetails": {
+      "attributeAssignments": null,
+      "id": null,
+      "name": null
+    },
+    "crossTenantConnectorAttributes": {},
+    "deleteThreshold": null,
+    "description": "Closed preview PTA credentials provider",
+    "features": [],
+    "id": "cb26c867d04145199cc512c986feee09",
+    "managementWorkgroup": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "name": "AWS SM Provider",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "passwordPolicies": null,
+    "provisionAsCsv": false,
+    "provisioningPolicies": [],
+    "schemas": [],
+    "type": "AWS Secrets Manager"
+  },
+  "self": {
+    "id": "cb26c867d04145199cc512c986feee09",
+    "name": "AWS SM Provider",
+    "type": "SOURCE"
+  },
+  "version": 1
+}

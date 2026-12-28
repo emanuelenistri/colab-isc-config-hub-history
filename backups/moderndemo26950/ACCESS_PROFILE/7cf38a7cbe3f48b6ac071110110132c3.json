@@ -1,0 +1,56 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:03:56.663132Z",
+    "description": "Edit campaigns and view promotion analytics.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "492030388597320b8552a52e547feb08",
+        "name": "PROMO_CAMPAIGN_EDITOR",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "5947cf07694830b3a8b315f8133bc6a1",
+        "name": "PROMO_ANALYTICS_REPORTER",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "7cf38a7cbe3f48b6ac071110110132c3",
+    "modified": "2026-11-20T21:03:56.722682Z",
+    "name": "Dufry Promotions - Campaign Manager",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "5cdaeb8893ac427a9d5012916449f0f0",
+      "name": "Advertisements & Promotions_DF",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "7cf38a7cbe3f48b6ac071110110132c3",
+    "name": "Dufry Promotions - Campaign Manager",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

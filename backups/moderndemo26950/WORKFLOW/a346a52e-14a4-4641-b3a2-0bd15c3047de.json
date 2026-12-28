@@ -1,0 +1,79 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": "2026-11-19T14:20:12.977217856Z",
+    "creator": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "slpt.support",
+      "type": "IDENTITY"
+    },
+    "definition": {
+      "start": "IsJobTitleChange",
+      "steps": {
+        "Get Identity History": {
+          "actionId": "sp:get-identity-history",
+          "attributes": {
+            "eventTypes": null,
+            "from.$": null,
+            "id.$": "$.trigger.identity.id"
+          },
+          "description": null,
+          "nextStep": "Send Email",
+          "type": "action"
+        },
+        "IsJobTitleChange": {
+          "choiceList": [
+            {
+              "comparator": "StringEquals",
+              "nextStep": "Get Identity History",
+              "variableA.$": "$.changes[?(@.attribute=='jobTitle')].attribute",
+              "variableB": "jobTitle"
+            }
+          ],
+          "defaultStep": "success",
+          "type": "choice"
+        },
+        "Send Email": {
+          "actionId": "sp:send-email",
+          "attributes": {
+            "body": null,
+            "recipientId.$": null
+          },
+          "type": "action"
+        },
+        "success": {
+          "type": "success"
+        }
+      }
+    },
+    "description": "Workflow when an identity moves within an organization to another team, changing managers, etc.\n\nSend access history to new manager.",
+    "enabled": false,
+    "id": "a346a52e-14a4-4641-b3a2-0bd15c3047de",
+    "modified": "2026-11-19T14:20:12.977217856Z",
+    "modifiedBy": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "slpt.support",
+      "type": "IDENTITY"
+    },
+    "name": "Workflow Mover Access History",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "trigger": {
+      "attributes": {
+        "id": "idn:identity-attributes-changed",
+        "integrationId": null
+      },
+      "type": "EVENT"
+    }
+  },
+  "self": {
+    "id": "a346a52e-14a4-4641-b3a2-0bd15c3047de",
+    "name": "Workflow Mover Access History",
+    "type": "WORKFLOW"
+  },
+  "version": 1
+}

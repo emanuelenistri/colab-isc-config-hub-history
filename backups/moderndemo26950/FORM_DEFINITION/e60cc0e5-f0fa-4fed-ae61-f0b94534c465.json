@@ -1,0 +1,96 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": "2026-12-21T14:44:37.787941222Z",
+    "description": "Form to request a new Entra ID Service Principal",
+    "formConditions": [],
+    "formElements": [
+      {
+        "config": {
+          "alignment": "LEFT",
+          "description": "",
+          "formElements": [
+            {
+              "config": {
+                "default": "",
+                "description": "",
+                "helpText": "Please provide the display name of your application",
+                "label": "Display Name",
+                "placeholder": "",
+                "required": true
+              },
+              "elementType": "TEXT",
+              "id": "1592516669338",
+              "key": "displayName",
+              "validations": [
+                {
+                  "validationType": "REQUIRED"
+                }
+              ]
+            },
+            {
+              "config": {
+                "default": "",
+                "description": "",
+                "helpText": "The description of the application",
+                "label": "Description",
+                "placeholder": "",
+                "required": false,
+                "resize": true,
+                "rows": 2
+              },
+              "elementType": "TEXTAREA",
+              "id": "1079175539627",
+              "key": "description",
+              "validations": []
+            }
+          ],
+          "label": "Service Principal Information",
+          "labelStyle": "h2",
+          "showLabel": true
+        },
+        "elementType": "SECTION",
+        "id": "1320579512092",
+        "validations": []
+      }
+    ],
+    "formInput": [],
+    "id": "e60cc0e5-f0fa-4fed-ae61-f0b94534c465",
+    "modified": "2026-12-21T14:44:37.787941222Z",
+    "name": "Entra ID - New Service Principal",
+    "owner": {
+      "id": "4a7719d7a8b54553bb8decd3e0b75bac",
+      "name": "Jerry.Bennett",
+      "type": "IDENTITY"
+    },
+    "usedBy": [
+      {
+        "id": "81282551-2a37-4d8f-9c74-37a38d468d3d",
+        "name": "",
+        "type": "SOURCE_SUBTYPE"
+      },
+      {
+        "id": "93f682b2-bde4-460f-92b5-577c726f8d42",
+        "name": "",
+        "type": "SOURCE_SUBTYPE"
+      },
+      {
+        "id": "f611874e-f18c-4ec1-af58-13e82a56d849",
+        "name": "",
+        "type": "SOURCE_SUBTYPE"
+      },
+      {
+        "id": "f88f7f3b-73b8-4b20-b759-56c926cc472a",
+        "name": "",
+        "type": "SOURCE_SUBTYPE"
+      }
+    ]
+  },
+  "self": {
+    "id": "e60cc0e5-f0fa-4fed-ae61-f0b94534c465",
+    "name": "Entra ID - New Service Principal",
+    "type": "FORM_DEFINITION"
+  },
+  "version": 1
+}

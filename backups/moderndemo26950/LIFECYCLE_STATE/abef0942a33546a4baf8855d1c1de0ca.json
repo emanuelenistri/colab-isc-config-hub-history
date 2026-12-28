@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessActionConfiguration": {
+      "removeAllAccessEnabled": false
+    },
+    "accessProfileIds": [],
+    "accessProfileRefs": null,
+    "accountActionRefs": [],
+    "accountActions": [],
+    "created": "2026-11-20T18:47:43.476Z",
+    "description": null,
+    "emailNotificationOption": {
+      "emailAddressList": [],
+      "notifyAllAdmins": false,
+      "notifyManagers": false,
+      "notifySpecificUsers": false
+    },
+    "enabled": false,
+    "id": "abef0942a33546a4baf8855d1c1de0ca",
+    "identityCount": 0,
+    "identityProfileRef": {
+      "id": "ba334bd7cef2477585d398ea89a50a05",
+      "name": "Nexus Prod",
+      "type": "IDENTITY_PROFILE"
+    },
+    "identityState": "INACTIVE_LONG_TERM",
+    "modified": "2026-11-20T18:47:43.476Z",
+    "name": "Leaver - Manual",
+    "priority": 80,
+    "technicalName": "leaver_manual"
+  },
+  "self": {
+    "id": "abef0942a33546a4baf8855d1c1de0ca",
+    "name": "Leaver - Manual",
+    "type": "LIFECYCLE_STATE"
+  },
+  "version": 1
+}

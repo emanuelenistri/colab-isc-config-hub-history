@@ -1,0 +1,30 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "active": true,
+    "created": "2026-11-19T14:20:14.774514Z",
+    "description": "Employees based in Austin",
+    "id": "7ef6cce4-2526-4f7d-b648-24171c08fa6c",
+    "modified": "2026-11-19T14:20:14.774515Z",
+    "name": "Austin Employees",
+    "owner": null,
+    "visibilityCriteria": {
+      "expression": {
+        "attribute": "city",
+        "children": null,
+        "operator": "EQUALS",
+        "value": {
+          "type": "STRING",
+          "value": "Austin"
+        }
+      }
+    }
+  },
+  "self": {
+    "id": "7ef6cce4-2526-4f7d-b648-24171c08fa6c",
+    "name": "Austin Employees",
+    "type": "SEGMENT"
+  },
+  "version": 1
+}

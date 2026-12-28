@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessActionConfiguration": {
+      "removeAllAccessEnabled": false
+    },
+    "accessProfileIds": [],
+    "accessProfileRefs": null,
+    "accountActionRefs": [],
+    "accountActions": [],
+    "created": "2026-11-20T18:47:49.750Z",
+    "description": null,
+    "emailNotificationOption": {
+      "emailAddressList": [],
+      "notifyAllAdmins": false,
+      "notifyManagers": false,
+      "notifySpecificUsers": false
+    },
+    "enabled": false,
+    "id": "a3aab800b5de4f01bc5eec94a66b91a1",
+    "identityCount": 0,
+    "identityProfileRef": {
+      "id": "c59820db9d6a40d286099538400d072f",
+      "name": "SSFF-TEST",
+      "type": "IDENTITY_PROFILE"
+    },
+    "identityState": "ACTIVE",
+    "modified": "2026-11-20T18:47:49.750Z",
+    "name": "Mover - Country",
+    "priority": 110,
+    "technicalName": "mover_country"
+  },
+  "self": {
+    "id": "a3aab800b5de4f01bc5eec94a66b91a1",
+    "name": "Mover - Country",
+    "type": "LIFECYCLE_STATE"
+  },
+  "version": 1
+}

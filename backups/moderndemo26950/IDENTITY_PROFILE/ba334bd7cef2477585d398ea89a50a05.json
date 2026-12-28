@@ -1,0 +1,431 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "authoritativeSource": {
+      "id": "b97b449715194a48b10f80d44e840774",
+      "name": "Nexus Prod_Auth_DF",
+      "type": "SOURCE"
+    },
+    "created": "2026-11-20T18:45:44.604Z",
+    "description": "Generated from IIQ Identity ObjectConfig.",
+    "hasTimeBasedAttr": false,
+    "id": "ba334bd7cef2477585d398ea89a50a05",
+    "identityAttributeConfig": {
+      "attributeTransforms": [
+        {
+          "identityAttributeName": "businessUnit",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "BusinessUnit",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "businessUnitCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "businessUnitCode",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "ccountry2Iso",
+          "transformDefinition": {
+            "attributes": {
+              "id": "Nexus Prod country2Iso"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "ccountry3Iso",
+          "transformDefinition": {
+            "attributes": {
+              "id": "Nexus Prod country3Iso"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "cloudLifecycleState",
+          "transformDefinition": {
+            "attributes": {
+              "id": "Nexus Prod lifecycle"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "company",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Company",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "companyCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "companyCode",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "companyCountry",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Country",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "costCenterCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "CostCenterID",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "country",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Country",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "department",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Department",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "departmentCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "departmentCode",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "displayName",
+          "transformDefinition": {
+            "attributes": {
+              "id": "Nexus Prod displayName"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "division",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Division",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "divisionCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "divisionCode",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "email",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PrimaryEmailAddress",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "employeeId",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Userid",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "employeeNumber",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PersonID",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "firstname",
+          "transformDefinition": {
+            "attributes": {
+              "id": "Nexus Prod firstname",
+              "input": {
+                "attributes": {
+                  "attributeName": "PreferredName",
+                  "sourceId": "b97b449715194a48b10f80d44e840774",
+                  "sourceName": "Nexus Prod_Auth_DF"
+                },
+                "type": "accountAttribute"
+              }
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "hireDate",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "startDate",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "hrStatus",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "EmployeeStatus",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "jobCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "legacyJobCode",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "jobTitle",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "JobTitle",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "lastname",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "LastName",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "location",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Location",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "locationCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "locationCode",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "manager",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "ManagerID",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "middleName",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "MiddleName",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "mobile",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Cell",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "personIdExt",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "legacySystemID",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "telephoneNumber",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "BusinessPhone",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "terminationDate",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Termination Date",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "timezone",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "timeZone",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "uid",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PersonID",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "usernameAD",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Username",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "usernameAzAD",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PrimaryEmailAddress",
+              "sourceId": "b97b449715194a48b10f80d44e840774",
+              "sourceName": "Nexus Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        }
+      ],
+      "enabled": true
+    },
+    "identityCount": 20,
+    "identityExceptionReportReference": null,
+    "identityRefreshRequired": false,
+    "modified": "2026-11-20T21:50:22.066Z",
+    "name": "Nexus Prod",
+    "owner": {
+      "id": "68cd6c98a2ff471db962dfa2b9dfab0e",
+      "name": "ivan.miron",
+      "type": "IDENTITY"
+    },
+    "priority": 40
+  },
+  "self": {
+    "id": "ba334bd7cef2477585d398ea89a50a05",
+    "name": "Nexus Prod",
+    "type": "IDENTITY_PROFILE"
+  },
+  "version": 1
+}

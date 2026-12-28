@@ -1,0 +1,148 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "authoritativeSource": {
+      "id": "ab02aec847264d43b080267bb0d57853",
+      "name": "ISC Admins",
+      "type": "SOURCE"
+    },
+    "created": "2026-11-19T13:47:40.356Z",
+    "description": null,
+    "hasTimeBasedAttr": false,
+    "id": "76a59c881db841bd9012212a540ec932",
+    "identityAttributeConfig": {
+      "attributeTransforms": [
+        {
+          "identityAttributeName": "displayName",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "name",
+              "sourceId": "ab02aec847264d43b080267bb0d57853",
+              "sourceName": "ISC Admins"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "email",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "e-mail",
+              "sourceId": "ab02aec847264d43b080267bb0d57853",
+              "sourceName": "ISC Admins"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "firstname",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "givenName",
+              "sourceId": "ab02aec847264d43b080267bb0d57853",
+              "sourceName": "ISC Admins"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "lastname",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "familyName",
+              "sourceId": "ab02aec847264d43b080267bb0d57853",
+              "sourceName": "ISC Admins"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "manager",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "manager",
+              "sourceId": "ab02aec847264d43b080267bb0d57853",
+              "sourceName": "ISC Admins"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "personalEmail",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "e-mail",
+              "sourceId": "ab02aec847264d43b080267bb0d57853",
+              "sourceName": "ISC Admins"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "phone",
+          "transformDefinition": {
+            "attributes": {
+              "id": "E.164 Phone Format",
+              "input": {
+                "attributes": {
+                  "attributeName": "phone",
+                  "sourceId": "ab02aec847264d43b080267bb0d57853",
+                  "sourceName": "ISC Admins"
+                },
+                "type": "accountAttribute"
+              }
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "uid",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "name",
+              "sourceId": "ab02aec847264d43b080267bb0d57853",
+              "sourceName": "ISC Admins"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "workPhone",
+          "transformDefinition": {
+            "attributes": {
+              "id": "E.164 Phone Format",
+              "input": {
+                "attributes": {
+                  "attributeName": "phone",
+                  "sourceId": "ab02aec847264d43b080267bb0d57853",
+                  "sourceName": "ISC Admins"
+                },
+                "type": "accountAttribute"
+              }
+            },
+            "type": "reference"
+          }
+        }
+      ],
+      "enabled": true
+    },
+    "identityCount": 17,
+    "identityExceptionReportReference": null,
+    "identityRefreshRequired": true,
+    "modified": "2026-11-19T13:47:40.752Z",
+    "name": "ISC Admins",
+    "owner": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "SailPoint Support",
+      "type": "IDENTITY"
+    },
+    "priority": 10
+  },
+  "self": {
+    "id": "76a59c881db841bd9012212a540ec932",
+    "name": "ISC Admins",
+    "type": "IDENTITY_PROFILE"
+  },
+  "version": 1
+}

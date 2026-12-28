@@ -1,0 +1,23 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": null,
+    "id": "f323a29c-fccd-4d93-8756-6e15ff87cc47",
+    "modified": null,
+    "name": "INTERNALCONTROLS",
+    "taggedObjects": [
+      {
+        "id": "ef47bc7a-f09d-40d0-a63f-3f6a035b574b",
+        "name": "Admin Accountants",
+        "type": "SOD_POLICY"
+      }
+    ]
+  },
+  "self": {
+    "id": "f323a29c-fccd-4d93-8756-6e15ff87cc47",
+    "name": "INTERNALCONTROLS",
+    "type": "TAG"
+  },
+  "version": 1
+}

@@ -1,0 +1,75 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "allowedControls": [],
+    "approvalGuidance": null,
+    "compensatingControls": "Please contact your AWS Admin.",
+    "conflictingAccessCriteria": {
+      "leftCriteria": {
+        "criteriaList": [
+          {
+            "id": "a71fa2828ce13c6782fef1909ccf99eb",
+            "name": "QAAccessRead",
+            "type": "ENTITLEMENT"
+          }
+        ],
+        "name": "AWS QA Access"
+      },
+      "rightCriteria": {
+        "criteriaList": [
+          {
+            "id": "0b179952ce4b32c69f3ee94d46c583c2",
+            "name": "ProductDevAccessRead",
+            "type": "ENTITLEMENT"
+          },
+          {
+            "id": "851be0e292343825b31093cfe71f01c6",
+            "name": "StagingAccessAdmin",
+            "type": "ENTITLEMENT"
+          }
+        ],
+        "name": "AWS Production Access"
+      }
+    },
+    "correctionAdvice": "If you are in the QA team, please request access specific to the QA team.",
+    "created": "2026-11-19T14:20:22Z",
+    "creatorId": "a4f714820a314f059aaf77cfc366c52b",
+    "creatorRef": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "SailPoint Support",
+      "type": "IDENTITY"
+    },
+    "description": "This Policy is to enforce least privilege to our QA team.",
+    "externalPolicyReference": "",
+    "id": "b558e5e7-ae13-4934-be59-75a4b59249b2",
+    "level": "HIGH",
+    "modified": "2026-11-19T14:20:22Z",
+    "modifierId": null,
+    "name": "AWS QA and Production",
+    "ownerRef": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "policyQuery": "@access(id:a71fa2828ce13c6782fef1909ccf99eb) AND @access(id:0b179952ce4b32c69f3ee94d46c583c2 OR id:851be0e292343825b31093cfe71f01c6)",
+    "preventSetting": null,
+    "scheduled": false,
+    "secondaryOwnerRefs": [],
+    "state": "ENFORCED",
+    "tags": [
+      "AWS"
+    ],
+    "type": "CONFLICTING_ACCESS_BASED",
+    "violationOwnerAssignmentConfig": {
+      "assignmentRule": null,
+      "ownerRef": null
+    }
+  },
+  "self": {
+    "id": "b558e5e7-ae13-4934-be59-75a4b59249b2",
+    "name": "AWS QA and Production",
+    "type": "SOD_POLICY"
+  },
+  "version": 1
+}

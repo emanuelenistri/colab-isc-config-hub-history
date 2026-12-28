@@ -1,0 +1,286 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accountCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "connectorAttributes": {
+      "cloudDisplayName": "Akeneo PIM_DF",
+      "columnNames": [
+        "IIQDisabled",
+        "Role_id",
+        "firstname",
+        "lastname",
+        "userID",
+        "username"
+      ],
+      "commentCharacter": "#",
+      "connectionType": "file",
+      "connectorName": "Delimited File",
+      "deleteThresholdPercentage": 10,
+      "delimiter": ",",
+      "enableStatus": "IIQDisabled=false",
+      "filterEmptyRecords": true,
+      "group.columnNames": [
+        "Role_Name",
+        "Role_id"
+      ],
+      "group.mergeRows": false,
+      "hasHeader": true,
+      "healthy": true,
+      "indexColumn": "username",
+      "mergeRows": true,
+      "partitionMode": "disabled",
+      "since": "2026-11-20T18:57:55.072Z",
+      "status": "SOURCE_STATE_HEALTHY",
+      "templateApplication": "DelimitedFile Template"
+    },
+    "connectorClass": "sailpoint.connector.delimitedfile.DelimitedFileConnector",
+    "connectorScriptName": "delimited-file-angularsc",
+    "correlationConfigDetails": {
+      "attributeAssignments": [
+        {
+          "complex": false,
+          "filterString": null,
+          "ignoreCase": false,
+          "matchMode": null,
+          "operation": "EQ",
+          "property": "uid",
+          "sequence": 1,
+          "value": "username"
+        }
+      ],
+      "id": "6b188150c0c8437486db90dd7eaa76a0",
+      "name": "61b71361f41b4cf1a3ba1a834b5d5f1a Account Correlation Config"
+    },
+    "crossTenantConnectorAttributes": {},
+    "deleteThreshold": 10,
+    "description": "Akeneo PIM",
+    "features": [
+      "DIRECT_PERMISSIONS",
+      "DISCOVER_SCHEMA",
+      "ENABLE",
+      "PROVISIONING",
+      "SEARCH",
+      "SYNC_PROVISIONING",
+      "UNLOCK"
+    ],
+    "id": "61b71361f41b4cf1a3ba1a834b5d5f1a",
+    "managementWorkgroup": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "name": "Akeneo PIM_DF",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "slpt.services",
+      "type": "IDENTITY"
+    },
+    "passwordPolicies": null,
+    "provisionAsCsv": true,
+    "provisioningPolicies": [
+      {
+        "description": null,
+        "fields": [
+          {
+            "attributes": {},
+            "isMultiValued": false,
+            "isRequired": false,
+            "name": "IIQDisabled",
+            "transform": {
+              "attributes": {
+                "name": "IIQDisabled.SDesk"
+              },
+              "type": "rule"
+            },
+            "type": "boolean"
+          }
+        ],
+        "name": "IIQDisabled",
+        "usageType": "UPDATE"
+      },
+      {
+        "description": null,
+        "fields": [
+          {
+            "attributes": {},
+            "isMultiValued": false,
+            "isRequired": false,
+            "name": "IIQDisabled",
+            "transform": {
+              "attributes": {
+                "value": "false"
+              },
+              "type": "static"
+            },
+            "type": "boolean"
+          },
+          {
+            "attributes": {},
+            "isMultiValued": false,
+            "isRequired": false,
+            "name": "firstname",
+            "transform": {},
+            "type": "string"
+          },
+          {
+            "attributes": {},
+            "isMultiValued": false,
+            "isRequired": false,
+            "name": "lastname",
+            "transform": {},
+            "type": "string"
+          },
+          {
+            "attributes": {},
+            "isMultiValued": false,
+            "isRequired": false,
+            "name": "userID",
+            "transform": {},
+            "type": "string"
+          },
+          {
+            "attributes": {},
+            "isMultiValued": false,
+            "isRequired": false,
+            "name": "username",
+            "transform": {},
+            "type": "string"
+          }
+        ],
+        "name": "OPCForm",
+        "usageType": "CREATE"
+      }
+    ],
+    "schemas": [
+      {
+        "attributes": [
+          {
+            "description": "Schema key attribute materialized for Role_Name",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role_Name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role_id",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-11-20T18:46:30.046Z",
+        "displayAttribute": "Role_Name",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "aff136d3307f40398c65756b3bc089e1",
+        "identityAttribute": "Role_id",
+        "includePermissions": false,
+        "modified": "2026-11-20T18:46:41.535Z",
+        "name": "group",
+        "nativeObjectType": "group"
+      },
+      {
+        "attributes": [
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "IIQDisabled",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "firstname",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "lastname",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "userID",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "username",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role_id",
+            "nativeName": null,
+            "schema": {
+              "id": "aff136d3307f40398c65756b3bc089e1",
+              "name": "group",
+              "type": "CONNECTOR_SCHEMA"
+            },
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-11-20T18:46:30.046Z",
+        "displayAttribute": "username",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "0b66723b37d94473ac87a6ec7d1ce191",
+        "identityAttribute": "username",
+        "includePermissions": false,
+        "modified": "2026-11-20T18:46:48.224Z",
+        "name": "account",
+        "nativeObjectType": "account"
+      }
+    ],
+    "type": "DelimitedFile"
+  },
+  "self": {
+    "id": "61b71361f41b4cf1a3ba1a834b5d5f1a",
+    "name": "Akeneo PIM_DF",
+    "type": "SOURCE"
+  },
+  "version": 1
+}

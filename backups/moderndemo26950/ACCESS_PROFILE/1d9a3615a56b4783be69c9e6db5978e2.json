@@ -1,0 +1,51 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-19T14:20:23.943486Z",
+    "description": "Access to the headquarters building - exterior doors and common areas. And everywhere else",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "8bcf7804b2543c3b9e1d89b2fe7a46cb",
+        "name": "HQ Access",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "1d9a3615a56b4783be69c9e6db5978e2",
+    "modified": "2026-11-19T14:20:23.943486Z",
+    "name": "HQ Access - Badging",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": false,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "0a994e0329f841bcb8ba20345778f8a5",
+      "name": "Badging",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "1d9a3615a56b4783be69c9e6db5978e2",
+    "name": "HQ Access - Badging",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

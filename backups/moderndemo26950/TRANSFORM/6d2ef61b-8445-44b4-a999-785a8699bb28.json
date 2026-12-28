@@ -1,0 +1,39 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "input": {
+        "attributes": {
+          "attributeName": "Country",
+          "sourceName": "Dufry Connect Prod_Auth_DF"
+        },
+        "type": "accountAttribute"
+      },
+      "table": {
+        "Brazil": "BRA",
+        "Canada": "CAN",
+        "France": "FRA",
+        "Germany": "DEU",
+        "Italy": "ITA",
+        "Mexico": "MEX",
+        "Portugal": "PRT",
+        "Spain": "ESP",
+        "Switzerland": "CHE",
+        "United Kingdom": "GBR",
+        "United States": "USA",
+        "default": ""
+      }
+    },
+    "id": "6d2ef61b-8445-44b4-a999-785a8699bb28",
+    "internal": false,
+    "name": "Dufry Connect Prod country3Iso",
+    "type": "lookup"
+  },
+  "self": {
+    "id": "6d2ef61b-8445-44b4-a999-785a8699bb28",
+    "name": "Dufry Connect Prod country3Iso",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

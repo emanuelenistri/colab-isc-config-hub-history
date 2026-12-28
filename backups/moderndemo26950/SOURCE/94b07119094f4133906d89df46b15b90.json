@@ -1,0 +1,506 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accountCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "connectorAttributes": {
+      "authenticationMethod": "OAuth2Login",
+      "client_id": "88d96a20ac264863890a4d07aafa88fb",
+      "cloudCacheUpdate": 1797864660271,
+      "cloudDisplayName": "SailPoint API Tokens",
+      "connectionParameters": [
+        {
+          "contextUrl": "/oauth-clients/v1?limit=250&offset=0",
+          "httpMethodType": "GET",
+          "operationType": "Account Aggregation",
+          "paginationSteps": "TERMINATE_IF $RECORDS_COUNT$ < $limit$\n$offset$ = $offset$ + $limit$\n$endpoint.fullUrl$ = $application.baseUrl$ + \"/oauth-clients/v1?limit=\" + $limit$ + \"&offset=\" + $offset$",
+          "pagingInitialOffset": 0,
+          "pagingSize": 250,
+          "requestType": "API",
+          "resMappingObj": {
+            "accessTokenValiditySeconds": "accessTokenValiditySeconds",
+            "accessType": "accessType",
+            "businessName": "businessName",
+            "claimsSupported": "claimsSupported",
+            "consentRequired": "consentRequired",
+            "description": "description",
+            "enabled": "enabled",
+            "grantTypes": "grantTypes",
+            "homepageUrl": "homepageUrl",
+            "id": "id",
+            "integrationId": "integrationId",
+            "internal": "internal",
+            "lastUsed": "lastUsed",
+            "metadata": "metadata",
+            "name": "name",
+            "redirectUris": "redirectUris",
+            "refreshTokenValiditySeconds": "refreshTokenValiditySeconds",
+            "scope": "scope",
+            "strongAuthSupported": "strongAuthSupported",
+            "type": "type"
+          },
+          "responseCode": [
+            "200"
+          ],
+          "rootPath": "$",
+          "sequenceNumberForEndpoint": "2",
+          "uniqueNameForEndPoint": "Aggregate OAuth Clients"
+        },
+        {
+          "contextUrl": "/org-config/v1",
+          "httpMethodType": "GET",
+          "operationType": "Test Connection",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "requestType": "API",
+          "responseCode": [
+            "200"
+          ],
+          "sequenceNumberForEndpoint": "1",
+          "uniqueNameForEndPoint": "Test Connection"
+        },
+        {
+          "contextUrl": "/personal-access-tokens/v1?limit=250&offset=0",
+          "httpMethodType": "GET",
+          "operationType": "Account Aggregation",
+          "paginationSteps": "TERMINATE_IF $RECORDS_COUNT$ < $limit$\n$offset$ = $offset$ + $limit$\n$endpoint.fullUrl$ = $application.baseUrl$ + \"/personal-access-tokens/v1?limit=\" + $limit$ + \"&offset=\" + $offset$",
+          "pagingInitialOffset": 0,
+          "pagingSize": 250,
+          "requestType": "API",
+          "resMappingObj": {
+            "accessTokenValiditySeconds": "accessTokenValiditySeconds",
+            "expirationDate": "expirationDate",
+            "id": "id",
+            "integrationId": "integrationId",
+            "lastUsed": "lastUsed",
+            "managed": "managed",
+            "name": "name",
+            "owner.id": "owner.id",
+            "owner.name": "owner.name",
+            "owner.type": "owner.type",
+            "scope": "scope",
+            "sendNotifications": "sendNotifications"
+          },
+          "responseCode": [
+            "200"
+          ],
+          "rootPath": "$",
+          "sequenceNumberForEndpoint": "3",
+          "uniqueNameForEndPoint": "Aggregate PATs"
+        }
+      ],
+      "connectionTimeout": "60",
+      "connectionType": "direct",
+      "connectorName": "Web Services SaaS",
+      "deleteThresholdPercentage": 10,
+      "deltaAggregationEnabled": false,
+      "enableProvisioningFeature": false,
+      "encrypted": "customAuthenticationValue",
+      "entitlementDeltaAggregationEnabled": false,
+      "genericWebServiceBaseUrl": "https://moderndemo26950.api.identitynow-demo.com",
+      "grant_type": "CLIENT_CREDENTIALS",
+      "hasFullAggregationCompleted": true,
+      "healthCheckTimeout": 90,
+      "healthy": true,
+      "idnProxyType": "sp-connect",
+      "since": "2026-12-21T14:51:00.261Z",
+      "source-phase": "standard-setup",
+      "sourceConnected": true,
+      "spConnectorSpecId": "7aa95c2a-6c38-4f39-9bb9-040f11641ee3",
+      "spConnectorSupportsCustomSchemas": true,
+      "status": "SOURCE_STATE_HEALTHY",
+      "supportsDeltaAgg": true,
+      "target-system-name": "SailPoint Identity Security Cloud",
+      "templateApplication": "Web Services SaaS",
+      "token_url": "https://moderndemo26950.api.identitynow-demo.com/oauth/token"
+    },
+    "connectorClass": "",
+    "connectorScriptName": "web-services-saas",
+    "correlationConfigDetails": {
+      "attributeAssignments": null,
+      "id": null,
+      "name": null
+    },
+    "crossTenantConnectorAttributes": {},
+    "deleteThreshold": 10,
+    "description": "Loopback connector for SailPoint OAuth Client API Credentials",
+    "features": [
+      "AUTHENTICATE",
+      "MACHINE_IDENTITY_AGGREGATION",
+      "UNLOCK"
+    ],
+    "id": "94b07119094f4133906d89df46b15b90",
+    "managementWorkgroup": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "name": "SailPoint API Tokens",
+    "owner": {
+      "id": "4a7719d7a8b54553bb8decd3e0b75bac",
+      "name": "Jerry.Bennett",
+      "type": "IDENTITY"
+    },
+    "passwordPolicies": null,
+    "provisionAsCsv": false,
+    "provisioningPolicies": [
+      {
+        "description": null,
+        "fields": [],
+        "name": "OAuth Client",
+        "usageType": "CREATE_MACHINE_ACCOUNT"
+      },
+      {
+        "description": null,
+        "fields": [],
+        "name": "Personal Access Token",
+        "usageType": "CREATE_MACHINE_ACCOUNT"
+      }
+    ],
+    "schemas": [
+      {
+        "attributes": [],
+        "configuration": {},
+        "created": "2026-12-21T14:47:11.001Z",
+        "displayAttribute": "",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "fa2e0d1916454af08dd735bf36a53789",
+        "identityAttribute": "",
+        "includePermissions": false,
+        "modified": "2026-12-21T14:47:11.001Z",
+        "name": "group",
+        "nativeObjectType": "Group"
+      },
+      {
+        "attributes": [
+          {
+            "description": "accessTokenValiditySeconds",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "accessTokenValiditySeconds",
+            "nativeName": null,
+            "schema": null,
+            "type": "INT"
+          },
+          {
+            "description": "accessType",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "accessType",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "businessName",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "businessName",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "claimsSupported",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "claimsSupported",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "consentRequired",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "consentRequired",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "created",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "created",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "description",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "description",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "enabled",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "enabled",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "expirationDate",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "expirationDate",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "grantTypes",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "grantTypes",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "homepageUrl",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "homepageUrl",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "id",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "id",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "integrationId",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "integrationId",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "internal",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "internal",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "lastUsed",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "lastUsed",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "managed",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "managed",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "metadata",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "metadata",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "modified",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "modified",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "name",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "owner.id",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "owner.id",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "owner.name",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "owner.name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "owner.type",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "owner.type",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "redirectUris",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "redirectUris",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "refreshTokenValiditySeconds",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "refreshTokenValiditySeconds",
+            "nativeName": null,
+            "schema": null,
+            "type": "INT"
+          },
+          {
+            "description": "scope",
+            "isEntitlement": true,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "scope",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "sendNotifications",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "sendNotifications",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "strongAuthSupported",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "strongAuthSupported",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "type",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "type",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-12-21T14:47:10.485Z",
+        "displayAttribute": "name",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "5e6ee3eaf20d44deb4505b8774666fbb",
+        "identityAttribute": "id",
+        "includePermissions": false,
+        "modified": "2026-12-21T14:47:10.841Z",
+        "name": "account",
+        "nativeObjectType": "User"
+      }
+    ],
+    "type": "7aa95c2a-6c38-4f39-9bb9-040f11641ee3"
+  },
+  "self": {
+    "id": "94b07119094f4133906d89df46b15b90",
+    "name": "SailPoint API Tokens",
+    "type": "SOURCE"
+  },
+  "version": 1
+}

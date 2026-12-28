@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessActionConfiguration": {
+      "removeAllAccessEnabled": false
+    },
+    "accessProfileIds": [],
+    "accessProfileRefs": null,
+    "accountActionRefs": [],
+    "accountActions": [],
+    "created": "2026-11-20T18:47:38.745Z",
+    "description": null,
+    "emailNotificationOption": {
+      "emailAddressList": [],
+      "notifyAllAdmins": false,
+      "notifyManagers": false,
+      "notifySpecificUsers": false
+    },
+    "enabled": false,
+    "id": "ec2f156bdb0c4dcba30c414ded13c528",
+    "identityCount": 0,
+    "identityProfileRef": {
+      "id": "7474ad93e9644d4299414ead410006b3",
+      "name": "Dufry Connect Prod",
+      "type": "IDENTITY_PROFILE"
+    },
+    "identityState": "INACTIVE_LONG_TERM",
+    "modified": "2026-11-20T18:47:38.745Z",
+    "name": "Leaver",
+    "priority": 90,
+    "technicalName": "leaver"
+  },
+  "self": {
+    "id": "ec2f156bdb0c4dcba30c414ded13c528",
+    "name": "Leaver",
+    "type": "LIFECYCLE_STATE"
+  },
+  "version": 1
+}

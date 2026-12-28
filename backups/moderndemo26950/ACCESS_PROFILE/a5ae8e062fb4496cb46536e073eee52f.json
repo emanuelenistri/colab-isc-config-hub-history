@@ -1,0 +1,51 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-19T14:20:23.88037Z",
+    "description": "Input timecards",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "bb789b38235f330ea30ab20e6f550ef0",
+        "name": "input",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "a5ae8e062fb4496cb46536e073eee52f",
+    "modified": "2026-11-19T14:20:23.88037Z",
+    "name": "Input - TRAKK-WS",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "9b7ec0eb4dd9404ca6ccdd4810bba3d9",
+      "name": "TRAKK-WS",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "a5ae8e062fb4496cb46536e073eee52f",
+    "name": "Input - TRAKK-WS",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

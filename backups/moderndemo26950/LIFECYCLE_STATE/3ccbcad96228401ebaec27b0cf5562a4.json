@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessActionConfiguration": {
+      "removeAllAccessEnabled": false
+    },
+    "accessProfileIds": [],
+    "accessProfileRefs": null,
+    "accountActionRefs": [],
+    "accountActions": [],
+    "created": "2026-11-20T18:47:42.429Z",
+    "description": null,
+    "emailNotificationOption": {
+      "emailAddressList": [],
+      "notifyAllAdmins": false,
+      "notifyManagers": false,
+      "notifySpecificUsers": false
+    },
+    "enabled": false,
+    "id": "3ccbcad96228401ebaec27b0cf5562a4",
+    "identityCount": 0,
+    "identityProfileRef": {
+      "id": "ba334bd7cef2477585d398ea89a50a05",
+      "name": "Nexus Prod",
+      "type": "IDENTITY_PROFILE"
+    },
+    "identityState": "ACTIVE",
+    "modified": "2026-11-20T18:47:42.429Z",
+    "name": "JobCode Change",
+    "priority": 60,
+    "technicalName": "jobcode_change"
+  },
+  "self": {
+    "id": "3ccbcad96228401ebaec27b0cf5562a4",
+    "name": "JobCode Change",
+    "type": "LIFECYCLE_STATE"
+  },
+  "version": 1
+}

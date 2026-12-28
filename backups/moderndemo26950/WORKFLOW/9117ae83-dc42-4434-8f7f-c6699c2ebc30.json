@@ -1,0 +1,73 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": "2026-11-19T14:20:12.952644462Z",
+    "creator": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "slpt.support",
+      "type": "IDENTITY"
+    },
+    "definition": {
+      "start": "Manage ServiceNow Ticket",
+      "steps": {
+        "Manage ServiceNow Ticket": {
+          "actionId": "sp:snow",
+          "attributes": {
+            "action": "create"
+          },
+          "nextStep": "Wait",
+          "type": "action",
+          "versionNumber": 1
+        },
+        "Manage ServiceNow Ticket 1": {
+          "actionId": "sp:snow",
+          "attributes": {
+            "action": "update",
+            "stateUpdate": "7"
+          },
+          "type": "action",
+          "versionNumber": 1
+        },
+        "Wait": {
+          "actionId": "sp:sleep",
+          "attributes": {
+            "duration": "10m",
+            "type": "waitFor"
+          },
+          "nextStep": "Manage ServiceNow Ticket 1",
+          "type": "action",
+          "versionNumber": 1
+        }
+      }
+    },
+    "description": "",
+    "enabled": false,
+    "id": "9117ae83-dc42-4434-8f7f-c6699c2ebc30",
+    "modified": "2026-11-19T14:20:12.952644462Z",
+    "modifiedBy": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "slpt.support",
+      "type": "IDENTITY"
+    },
+    "name": "ServiceNow Sign-off Ticket",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "trigger": {
+      "attributes": {
+        "id": "idn:certification-signed-off",
+        "integrationId": null
+      },
+      "type": "EVENT"
+    }
+  },
+  "self": {
+    "id": "9117ae83-dc42-4434-8f7f-c6699c2ebc30",
+    "name": "ServiceNow Sign-off Ticket",
+    "type": "WORKFLOW"
+  },
+  "version": 1
+}

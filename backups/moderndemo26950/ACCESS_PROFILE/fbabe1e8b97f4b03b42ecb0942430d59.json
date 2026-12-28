@@ -1,0 +1,61 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-19T14:20:23.975845Z",
+    "description": "Grants user access to the PRISM ERP system",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "07d31d068429376a869375200181b18c",
+        "name": "View_Reports",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "8b3467d6e0ad3e8d99c130b5d111164a",
+        "name": "User",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "d22b79c3d75036759d021e1c7dfda8bf",
+        "name": "Internal_Employee",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "fbabe1e8b97f4b03b42ecb0942430d59",
+    "modified": "2026-11-19T14:20:23.975845Z",
+    "name": "ERP Employee Access - PRISM",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "f2052f951c7642b3ab0d840995a0d9f4",
+      "name": "PRISM",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "fbabe1e8b97f4b03b42ecb0942430d59",
+    "name": "ERP Employee Access - PRISM",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

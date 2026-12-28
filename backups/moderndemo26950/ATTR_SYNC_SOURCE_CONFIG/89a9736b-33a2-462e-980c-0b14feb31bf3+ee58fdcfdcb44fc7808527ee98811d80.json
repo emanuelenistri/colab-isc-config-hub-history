@@ -1,0 +1,55 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": [
+      {
+        "displayName": "Job Title",
+        "enabled": true,
+        "name": "jobTitle",
+        "target": "title"
+      },
+      {
+        "displayName": "Personal Phone",
+        "enabled": false,
+        "name": "phone",
+        "target": "telephoneNumber"
+      },
+      {
+        "displayName": "att_display_name",
+        "enabled": false,
+        "name": "displayName",
+        "target": "displayName"
+      },
+      {
+        "displayName": "att_email",
+        "enabled": false,
+        "name": "email",
+        "target": "mail"
+      },
+      {
+        "displayName": "att_first_name",
+        "enabled": true,
+        "name": "firstname",
+        "target": "givenName"
+      },
+      {
+        "displayName": "att_last_name",
+        "enabled": true,
+        "name": "lastname",
+        "target": "sn"
+      }
+    ],
+    "source": {
+      "id": "ee58fdcfdcb44fc7808527ee98811d80",
+      "name": "Active Directory",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "89a9736b-33a2-462e-980c-0b14feb31bf3:ee58fdcfdcb44fc7808527ee98811d80",
+    "name": "Active Directory",
+    "type": "ATTR_SYNC_SOURCE_CONFIG"
+  },
+  "version": 1
+}

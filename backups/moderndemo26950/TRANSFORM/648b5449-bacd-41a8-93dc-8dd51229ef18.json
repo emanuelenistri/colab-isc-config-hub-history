@@ -1,0 +1,44 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "input": {
+        "attributes": {
+          "values": [
+            {
+              "attributes": {
+                "begin": 0,
+                "end": 1,
+                "input": {
+                  "attributes": {
+                    "name": "firstname"
+                  },
+                  "type": "identityAttribute"
+                }
+              },
+              "type": "substring"
+            },
+            {
+              "attributes": {
+                "name": "lastname"
+              },
+              "type": "identityAttribute"
+            }
+          ]
+        },
+        "type": "concat"
+      }
+    },
+    "id": "648b5449-bacd-41a8-93dc-8dd51229ef18",
+    "internal": false,
+    "name": "DeriveFirstInitialLastNameInUpper",
+    "type": "upper"
+  },
+  "self": {
+    "id": "648b5449-bacd-41a8-93dc-8dd51229ef18",
+    "name": "DeriveFirstInitialLastNameInUpper",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

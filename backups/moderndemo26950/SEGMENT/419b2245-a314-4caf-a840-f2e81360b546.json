@@ -1,0 +1,30 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "active": false,
+    "created": "2026-11-19T14:20:14.777496Z",
+    "description": "Isolating DNS Administration visibility",
+    "id": "419b2245-a314-4caf-a840-f2e81360b546",
+    "modified": "2026-11-19T14:20:14.777501Z",
+    "name": "DNS Admin Isolation",
+    "owner": null,
+    "visibilityCriteria": {
+      "expression": {
+        "attribute": "firstname",
+        "children": null,
+        "operator": "EQUALS",
+        "value": {
+          "type": "STRING",
+          "value": "Jerry"
+        }
+      }
+    }
+  },
+  "self": {
+    "id": "419b2245-a314-4caf-a840-f2e81360b546",
+    "name": "DNS Admin Isolation",
+    "type": "SEGMENT"
+  },
+  "version": 1
+}

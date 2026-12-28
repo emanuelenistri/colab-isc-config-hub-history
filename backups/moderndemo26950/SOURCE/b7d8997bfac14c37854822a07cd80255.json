@@ -1,0 +1,589 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accountCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "connectorAttributes": {
+      "authenticationMethod": "OAuthLogin",
+      "cloudCacheUpdate": 1797881493349,
+      "cloudDisplayName": "Entro",
+      "connectionParameters": [
+        {
+          "contextUrl": "/v1/identity-now/nhi-permissions",
+          "header": {
+            "Authorization": "ent_3/qt52rQ9IVgoQX6q7mi4JHMxnsOmy4ETAnifzJU8QgaAGOc9akrbo1nIEvDQO5h0D1vhwljcrpo8dtIXrOLKD7E4GmV2LGV6wgCTa2dscSqcfN1fmyL2+5tumd8GXyP1BNq6Ss30i5snkGQb1zGVFrOVpEvVBBJpLEgSrWFuc8vV3/nnG22uRZ9uSevaDWVIOtT1P7//rI="
+          },
+          "httpMethodType": "GET",
+          "operationType": "Group Aggregation-Permission",
+          "paginationSteps": "TERMINATE_IF $response.hasNext$ == FALSE\n$endpoint.fullUrl$ = $response.nextRequestURL$",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "requestType": "API",
+          "resMappingObj": {
+            "accountType": "accountType",
+            "displayName": "displayName",
+            "name": "name"
+          },
+          "responseCode": [
+            "2**"
+          ],
+          "rootPath": "items",
+          "sequenceNumberForEndpoint": "3",
+          "uniqueNameForEndPoint": "get permissions"
+        },
+        {
+          "contextUrl": "/v2/identity-now/nhi?take=1",
+          "header": {
+            "Authorization": "ent_3/qt52rQ9IVgoQX6q7mi4JHMxnsOmy4ETAnifzJU8QgaAGOc9akrbo1nIEvDQO5h0D1vhwljcrpo8dtIXrOLKD7E4GmV2LGV6wgCTa2dscSqcfN1fmyL2+5tumd8GXyP1BNq6Ss30i5snkGQb1zGVFrOVpEvVBBJpLEgSrWFuc8vV3/nnG22uRZ9uSevaDWVIOtT1P7//rI="
+          },
+          "httpMethodType": "GET",
+          "operationType": "Test Connection",
+          "pagingInitialOffset": 0,
+          "pagingSize": 50,
+          "requestType": "API",
+          "resMappingObj": {
+            "accountType": "accountType",
+            "displayName": "displayName",
+            "name": "name"
+          },
+          "responseCode": [
+            "2**"
+          ],
+          "rootPath": "items",
+          "sequenceNumberForEndpoint": "1",
+          "uniqueNameForEndPoint": "Test Connection"
+        },
+        {
+          "contextUrl": "/v2/identity-now/nhi?take=1000",
+          "header": {
+            "Authorization": "ent_3/qt52rQ9IVgoQX6q7mi4JHMxnsOmy4ETAnifzJU8QgaAGOc9akrbo1nIEvDQO5h0D1vhwljcrpo8dtIXrOLKD7E4GmV2LGV6wgCTa2dscSqcfN1fmyL2+5tumd8GXyP1BNq6Ss30i5snkGQb1zGVFrOVpEvVBBJpLEgSrWFuc8vV3/nnG22uRZ9uSevaDWVIOtT1P7//rI="
+          },
+          "httpMethodType": "GET",
+          "operationType": "Account Aggregation",
+          "paginationSteps": "TERMINATE_IF $response.hasNext$ == FALSE\n$endpoint.fullUrl$ = $application.baseUrl$ + \"/v2/identity-now/nhi?take=1000&skip=\" + $response.nextSkipOffset$",
+          "pagingInitialOffset": 0,
+          "pagingSize": 200,
+          "requestType": "API",
+          "resMappingObj": {
+            "LastRotated": "LastRotated",
+            "NHIType": "NHIType",
+            "accountID": "accountID",
+            "accountNamelnEntro": "accountNamelnEntro",
+            "accountType": "accountType",
+            "complianceBreach": "compliance Breach",
+            "creationDate": "creation Date",
+            "displayName": "displayName",
+            "email": "email",
+            "employee Number": "employeeNumber",
+            "entroGuid": "entroGuid",
+            "expiration Date": "expiration Date",
+            "exposed": "exposed",
+            "familyName": "familyName",
+            "givenName": "givenName",
+            "id": "id",
+            "isActive": "isActive",
+            "isProduction": "isProduction",
+            "isldle": "isldle",
+            "manager": "manager",
+            "name": "name",
+            "ownerEmail": "ownerEmail",
+            "ownerName": "ownerName",
+            "permissions": "permissions",
+            "phoneNumber": "phoneNumber",
+            "riskSeverity": "riskSeverity",
+            "secondary Email": "secondary Email",
+            "secondaryPhoneNumber": "secondary Phone Number",
+            "status": "status",
+            "suspiciousActivity": "suspiciousActivity",
+            "tags": "tags"
+          },
+          "responseCode": [
+            "2**"
+          ],
+          "rootPath": "items",
+          "sequenceNumberForEndpoint": "2",
+          "uniqueNameForEndPoint": "Get NHIs"
+        }
+      ],
+      "connectionTimeout": "120",
+      "connectionType": "direct",
+      "connectorName": "Web Services SaaS",
+      "deleteThresholdPercentage": 10,
+      "deltaAggregationEnabled": false,
+      "entitlementDeltaAggregationEnabled": false,
+      "genericWebServiceBaseUrl": "https://eval-api.entro.security",
+      "hasFullAggregationCompleted": true,
+      "healthCheckTimeout": 90,
+      "healthy": false,
+      "idnProxyType": "sp-connect",
+      "recommendationStatus": "ERROR",
+      "since": "2026-12-21T19:31:33.293Z",
+      "sourceConnected": true,
+      "spConnectorSpecId": "7aa95c2a-6c38-4f39-9bb9-040f11641ee3",
+      "spConnectorSupportsCustomSchemas": true,
+      "status": "SOURCE_STATE_FAILURE_SOURCE",
+      "supportsDeltaAgg": true,
+      "templateApplication": "Web Services SaaS"
+    },
+    "connectorClass": "",
+    "connectorScriptName": "web-services-saas",
+    "correlationConfigDetails": {
+      "attributeAssignments": null,
+      "id": null,
+      "name": null
+    },
+    "crossTenantConnectorAttributes": {},
+    "deleteThreshold": 10,
+    "description": "Entro Source",
+    "features": [
+      "AI_AGENT_AGGREGATION",
+      "AUTHENTICATE",
+      "MACHINE_IDENTITY_AGGREGATION",
+      "UNLOCK"
+    ],
+    "id": "b7d8997bfac14c37854822a07cd80255",
+    "managementWorkgroup": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "name": "Entro",
+    "owner": {
+      "id": "4a7719d7a8b54553bb8decd3e0b75bac",
+      "name": "Jerry.Bennett",
+      "type": "IDENTITY"
+    },
+    "passwordPolicies": null,
+    "provisionAsCsv": false,
+    "provisioningPolicies": [],
+    "schemas": [
+      {
+        "attributes": [
+          {
+            "description": "LastRotated",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "LastRotated",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "NHIType",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "NHIType",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "accountID",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "accountID",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "accountNameInEntro",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "accountNameInEntro",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "accountType",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "accountType",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "complianceBreach",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "complianceBreach",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "creationDate",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "creationDate",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "displayName",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "displayName",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "email",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "email",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "employeeNumber",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "employeeNumber",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "entroGuid",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "entroGuid",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "expirationDate",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "expirationDate",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "exposed",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "exposed",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "familyName",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "familyName",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "givenName",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "givenName",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "id",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "id",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "isActive",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "isActive",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "isIdle",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "isIdle",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "isProduction",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "isProduction",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "manager",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "manager",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "name",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "ownerEmail",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "ownerEmail",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "ownerName",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "ownerName",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "permissions",
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "permissions",
+            "nativeName": null,
+            "schema": {
+              "id": "6a625247b22040d3a01485683964d14a",
+              "name": "Permission",
+              "type": "CONNECTOR_SCHEMA"
+            },
+            "type": "STRING"
+          },
+          {
+            "description": "phoneNumber",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "phoneNumber",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "riskSeverity",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "riskSeverity",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "secondaryEmail",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "secondaryEmail",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "secondaryPhoneNumber",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "secondaryPhoneNumber",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "status",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "status",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "suspiciousActivity",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "suspiciousActivity",
+            "nativeName": null,
+            "schema": null,
+            "type": "BOOLEAN"
+          },
+          {
+            "description": "tags",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "tags",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "tokenID",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "tokenID",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-12-21T14:47:42.696Z",
+        "displayAttribute": "displayName",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "cc6331d80bda45529a7bab420a830d85",
+        "identityAttribute": "id",
+        "includePermissions": true,
+        "modified": "2026-12-21T14:47:43.043Z",
+        "name": "account",
+        "nativeObjectType": "User"
+      },
+      {
+        "attributes": [
+          {
+            "description": "accountType",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "accountType",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "displayName",
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "displayName",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": "name",
+            "isEntitlement": true,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          }
+        ],
+        "configuration": {
+          "description": "Permission"
+        },
+        "created": "2026-12-21T14:47:43.317Z",
+        "displayAttribute": "name",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "6a625247b22040d3a01485683964d14a",
+        "identityAttribute": "name",
+        "includePermissions": true,
+        "modified": "2026-12-21T14:47:43.317Z",
+        "name": "Permission",
+        "nativeObjectType": "Permission"
+      }
+    ],
+    "type": "7aa95c2a-6c38-4f39-9bb9-040f11641ee3"
+  },
+  "self": {
+    "id": "b7d8997bfac14c37854822a07cd80255",
+    "name": "Entro",
+    "type": "SOURCE"
+  },
+  "version": 1
+}

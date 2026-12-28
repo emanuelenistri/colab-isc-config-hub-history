@@ -1,0 +1,28 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "connectionCount": 0,
+    "connections": null,
+    "created": null,
+    "description": "Configuration access for Sources",
+    "id": "7aa5e6cc-c36c-458b-b8de-dd0e4e7008e8",
+    "memberCount": 0,
+    "members": null,
+    "modified": null,
+    "name": "Source Owners",
+    "owner": {
+      "displayName": null,
+      "emailAddress": null,
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    }
+  },
+  "self": {
+    "id": "7aa5e6cc-c36c-458b-b8de-dd0e4e7008e8",
+    "name": "Source Owners",
+    "type": "GOVERNANCE_GROUP"
+  },
+  "version": 1
+}

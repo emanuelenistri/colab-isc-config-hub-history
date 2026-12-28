@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessActionConfiguration": {
+      "removeAllAccessEnabled": false
+    },
+    "accessProfileIds": [],
+    "accessProfileRefs": null,
+    "accountActionRefs": [],
+    "accountActions": [],
+    "created": "2026-11-20T18:47:44.505Z",
+    "description": null,
+    "emailNotificationOption": {
+      "emailAddressList": [],
+      "notifyAllAdmins": false,
+      "notifyManagers": false,
+      "notifySpecificUsers": false
+    },
+    "enabled": false,
+    "id": "17bbe54fab2f4489b5e0e212c7539529",
+    "identityCount": 0,
+    "identityProfileRef": {
+      "id": "ba334bd7cef2477585d398ea89a50a05",
+      "name": "Nexus Prod",
+      "type": "IDENTITY_PROFILE"
+    },
+    "identityState": "ACTIVE",
+    "modified": "2026-11-20T18:47:44.505Z",
+    "name": "Manual Joiner Notification",
+    "priority": 100,
+    "technicalName": "manual_joiner_notification"
+  },
+  "self": {
+    "id": "17bbe54fab2f4489b5e0e212c7539529",
+    "name": "Manual Joiner Notification",
+    "type": "LIFECYCLE_STATE"
+  },
+  "version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "connectionCount": 0,
+    "connections": null,
+    "created": null,
+    "description": "Accounting Team Managers",
+    "id": "bd32521a-9438-41a3-8c8c-0a0604847098",
+    "memberCount": 0,
+    "members": null,
+    "modified": null,
+    "name": "Accounting Team Managers",
+    "owner": {
+      "displayName": null,
+      "emailAddress": null,
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    }
+  },
+  "self": {
+    "id": "bd32521a-9438-41a3-8c8c-0a0604847098",
+    "name": "Accounting Team Managers",
+    "type": "GOVERNANCE_GROUP"
+  },
+  "version": 1
+}

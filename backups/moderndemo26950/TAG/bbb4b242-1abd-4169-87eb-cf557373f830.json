@@ -1,0 +1,28 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": null,
+    "id": "bbb4b242-1abd-4169-87eb-cf557373f830",
+    "modified": null,
+    "name": "SOX",
+    "taggedObjects": [
+      {
+        "id": "46dd55b9-6929-46b5-a8bc-9ac05fe9dbac",
+        "name": "Non-IT privileged",
+        "type": "SOD_POLICY"
+      },
+      {
+        "id": "ef47bc7a-f09d-40d0-a63f-3f6a035b574b",
+        "name": "Admin Accountants",
+        "type": "SOD_POLICY"
+      }
+    ]
+  },
+  "self": {
+    "id": "bbb4b242-1abd-4169-87eb-cf557373f830",
+    "name": "SOX",
+    "type": "TAG"
+  },
+  "version": 1
+}

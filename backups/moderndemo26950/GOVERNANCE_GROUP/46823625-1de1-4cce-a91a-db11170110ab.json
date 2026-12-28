@@ -1,0 +1,28 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "connectionCount": 0,
+    "connections": null,
+    "created": null,
+    "description": "Group for reviewing policy violations and exceptions",
+    "id": "46823625-1de1-4cce-a91a-db11170110ab",
+    "memberCount": 0,
+    "members": null,
+    "modified": null,
+    "name": "IT Security",
+    "owner": {
+      "displayName": null,
+      "emailAddress": null,
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    }
+  },
+  "self": {
+    "id": "46823625-1de1-4cce-a91a-db11170110ab",
+    "name": "IT Security",
+    "type": "GOVERNANCE_GROUP"
+  },
+  "version": 1
+}

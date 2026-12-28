@@ -1,0 +1,20 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "inputFormat": "MM/dd/yyyy",
+      "outputFormat": "ISO8601"
+    },
+    "id": "db01a96c-e114-431a-8538-adf18eaaef13",
+    "internal": false,
+    "name": "ISO8601DateFormat",
+    "type": "dateFormat"
+  },
+  "self": {
+    "id": "db01a96c-e114-431a-8538-adf18eaaef13",
+    "name": "ISO8601DateFormat",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

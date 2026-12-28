@@ -1,0 +1,77 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": "2026-11-19T14:20:12.93306986Z",
+    "creator": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "slpt.support",
+      "type": "IDENTITY"
+    },
+    "definition": {
+      "start": "Manage ServiceNow Ticket",
+      "steps": {
+        "Manage ServiceNow Ticket": {
+          "actionId": "sp:snow",
+          "attributes": {
+            "action": "create"
+          },
+          "nextStep": "Wait",
+          "type": "action",
+          "versionNumber": 1
+        },
+        "Manage ServiceNow Ticket 1": {
+          "actionId": "sp:snow",
+          "attributes": {
+            "action": "update",
+            "stateUpdate": "6"
+          },
+          "nextStep": "failure",
+          "type": "action",
+          "versionNumber": 1
+        },
+        "Wait": {
+          "actionId": "sp:sleep",
+          "attributes": {
+            "duration": "20m",
+            "type": "waitFor"
+          },
+          "nextStep": "Manage ServiceNow Ticket 1",
+          "type": "action",
+          "versionNumber": 1
+        },
+        "failure": {
+          "type": "failure"
+        }
+      }
+    },
+    "description": "Creates a ticket on every access request",
+    "enabled": false,
+    "id": "a88d4407-f103-4860-afd3-ab17ef78a271",
+    "modified": "2026-11-19T14:20:12.93306986Z",
+    "modifiedBy": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "slpt.support",
+      "type": "IDENTITY"
+    },
+    "name": "ServiceNow Ticket Generation",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "trigger": {
+      "attributes": {
+        "id": "idn:access-request-post-approval",
+        "integrationId": null
+      },
+      "type": "EVENT"
+    }
+  },
+  "self": {
+    "id": "a88d4407-f103-4860-afd3-ab17ef78a271",
+    "name": "ServiceNow Ticket Generation",
+    "type": "WORKFLOW"
+  },
+  "version": 1
+}

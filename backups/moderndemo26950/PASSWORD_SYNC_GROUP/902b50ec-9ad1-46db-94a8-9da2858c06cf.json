@@ -1,0 +1,31 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "id": "902b50ec-9ad1-46db-94a8-9da2858c06cf",
+    "name": "Default Groups",
+    "passwordPolicy": {
+      "id": "7d6d128e2f1545ee997194100c71b304",
+      "name": "Default Policy",
+      "type": "PASSWORD_POLICY"
+    },
+    "sources": [
+      {
+        "id": "9b7ec0eb4dd9404ca6ccdd4810bba3d9",
+        "name": "TRAKK-WS",
+        "type": "SOURCE"
+      },
+      {
+        "id": "ee58fdcfdcb44fc7808527ee98811d80",
+        "name": "Active Directory",
+        "type": "SOURCE"
+      }
+    ]
+  },
+  "self": {
+    "id": "902b50ec-9ad1-46db-94a8-9da2858c06cf",
+    "name": "Default Groups",
+    "type": "PASSWORD_SYNC_GROUP"
+  },
+  "version": 1
+}

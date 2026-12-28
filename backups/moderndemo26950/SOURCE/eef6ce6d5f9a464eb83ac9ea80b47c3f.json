@@ -1,0 +1,493 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accountCorrelationRule": null,
+    "beforeProvisioningRule": null,
+    "connectorAttributes": {
+      "SQL": "select \r\n\tuserTable.User_id,\r\n\tuserTable.User_Name,\r\n\tuserTable.Type,\r\n\tuserTable.First_Name,\r\n\tuserTable.Last_Name,\r\n\tuserTable.Email_id,\r\n\tuserTable.Address,\r\n\tuserTable.PhoneNumber,\r\n\tuserTable.PostalCode,\r\n\tuserTable.Status_id,\r\n\tuserTable.UPN,\r\n\troleMap.Role_id,\r\n\tcatMap.ID_C_CATEGORY,\r\n\tcompMap.ID_Company\r\nfrom DufryAdmin.dbo.User_Login as userTable\r\nleft join DufryAdmin.dbo.User_Role_Map as roleMap \r\n\ton userTable.User_id=roleMap.User_id\r\nleft join DCIS.dbo.PM_USER_CATEGORY_MAP as catMap \r\n\ton userTable.User_id=catMap.USER_ID\r\n\tand catMap.Map_Status=1\r\nleft join DCIS.dbo.PM_USER_COMPANY_MAP as compMap\r\n\ton userTable.User_id=compMap.User_id\r\n\tand compMap.Map_Status=1\r\nwhere userTable.User_Name not like ''\r\n\tand roleMap.Role_id is not null\r\n\tand roleMap.Application_Type=3 \r\norder by userTable.User_Name;",
+      "aggregationMode": false,
+      "aggregationPartitioned": true,
+      "aggregationType": "account",
+      "appTemplateData": "{ 'whiteListedAttributes':      ['formPath','supportsDeltaAgg','isAdvance','mergeRows','group.mergeRows','isPermissionEnabled','group.isPermissionEnabled','jdbcExceptionBucketing','pool.maxActive','group.aggregationMode','connector_files','group.driverClass','driverClass','keepStats','aggregationMode','compositeDefinition','jdbcCreateProvisioningRule','jdbcModifyProvisioningRule','nativeChangeDetectionAttributeScope','nativeChangeDetectionAttributes','nativeChangeDetectionEnabled','nativeChangeDetectionOperations','partitionMode','provisionRule','templateApplication','sysDescriptions','useStoredProcedureTestConn','useStoredProcedureSqlStmt','useStoredProcedureSqlStmtForGroup','useStoredProcedureGetObject','useStoredProcedureGetObjectGroup','useStoredProcedureDirectPermission','deltaAggregationEnabled','useExecuteQuery','Group.useExecuteQuery','group.mergeColumns','group.indexColumns'] }",
+      "beaconRemediatedRules": [
+        {
+          "iscTarget": "connectorRule:resourceObject",
+          "name": "CustomizationRule"
+        }
+      ],
+      "buildMapRule": "Rule-JDBCBuildMap-AOA-Rule-CustomizationRule-AandP",
+      "category.SQL": "select DCIS.dbo.LT_C_CATEGORIES.ID_C_CATEGORY,DCIS.dbo.LT_C_CATEGORIES.DE_C_CATEGORY_DESC,DCIS.dbo.LT_C_CATEGORIES.DE_C_CATEGORY_SHORT_DESC from DCIS.dbo.LT_C_CATEGORIES where IS_VISIBLE=1;",
+      "category.aggregationMode": false,
+      "category.driverClass": "com.microsoft.sqlserver.jdbc.SQLServerDriver",
+      "category.isPermissionEnabled": false,
+      "category.mergeRows": false,
+      "category.url": "jdbc:demo://demo.invalid",
+      "category.useExecuteQuery": false,
+      "category.useStoredProcedureDelta": false,
+      "category.useStoredProcedureDirectPermission": false,
+      "category.useStoredProcedureGetObject": false,
+      "category.useStoredProcedureSqlStmt": false,
+      "category.user": "Demo_User",
+      "cloudCacheUpdate": 1798443526199,
+      "cloudDisplayName": "Advertisements & Promotions",
+      "company.SQL": "select dcis.dbo.PA_LT_COMPANIES_VW .ID_COMPANY,dcis.dbo.PA_LT_COMPANIES_VW .DE_COMPANY from dcis.dbo.PA_LT_COMPANIES_VW ;",
+      "company.aggregationMode": false,
+      "company.driverClass": "com.microsoft.sqlserver.jdbc.SQLServerDriver",
+      "company.isPermissionEnabled": false,
+      "company.mergeRows": false,
+      "company.url": "jdbc:demo://demo.invalid",
+      "company.useExecuteQuery": false,
+      "company.useStoredProcedureDelta": false,
+      "company.useStoredProcedureDirectPermission": false,
+      "company.useStoredProcedureGetObject": false,
+      "company.useStoredProcedureSqlStmt": false,
+      "company.user": "Demo_User",
+      "connMaxRetry": "3",
+      "connRetryEnable": false,
+      "connWaitTimeForRetry": "2",
+      "connectionType": "direct",
+      "connectorName": "JDBC",
+      "deleteThresholdPercentage": 10,
+      "driverClass": "com.microsoft.sqlserver.jdbc.SQLServerDriver",
+      "enableProvisioningFeature": true,
+      "formPath": "JDBCAttributesForm.xhtml",
+      "getObjectSQL": "select \r\n\tuserTable.User_id,\r\n\tuserTable.User_Name,\r\n\tuserTable.Type,\r\n\tuserTable.First_Name,\r\n\tuserTable.Last_Name,\r\n\tuserTable.Email_id,\r\n\tuserTable.Address,\r\n\tuserTable.PhoneNumber,\r\n\tuserTable.PostalCode,\r\n\tuserTable.Status_id,\r\n\tuserTable.Classification_Id,\r\n\tuserTable.UPN,\r\n\troleMap.Role_id,\r\n\tcatMap.ID_C_CATEGORY,\r\n\tcompMap.ID_Company\r\nfrom DufryAdmin.dbo.User_Login as userTable\r\nleft join DufryAdmin.dbo.User_Role_Map as roleMap \r\n\ton userTable.User_id = roleMap.User_id\r\n\tand roleMap.Application_Type = 3\r\n\tand roleMap.Map_Status = 1\r\nleft join DCIS.dbo.PM_USER_CATEGORY_MAP as catMap \r\n\ton userTable.User_id = catMap.USER_ID\r\n\tand catMap.Map_Status = 1\r\nleft join DCIS.dbo.PM_USER_COMPANY_MAP as compMap\r\n\ton userTable.User_id = compMap.User_id\r\n\tand compMap.Map_Status = 1\r\nwhere userTable.User_Name = '$(identity)'\r\norder by userTable.User_Name;",
+      "group.isPermissionEnabled": false,
+      "group.mergeRows": false,
+      "healthCheckTimeout": 30,
+      "healthy": false,
+      "indexColumns": [
+        "User_Name"
+      ],
+      "isAdvance": "false",
+      "isPermissionEnabled": false,
+      "jdbcExceptionBucketing": true,
+      "labels": [
+        "standard"
+      ],
+      "mergeColumns": [
+        "ID_C_CATEGORY",
+        "ID_Company",
+        "Role_id"
+      ],
+      "mergeRows": true,
+      "nativeChangeDetectionAttributeScope": "entitlements",
+      "nativeChangeDetectionEnabled": false,
+      "noPermissions": "false",
+      "operations": "Create, Modify, Delete, Enable, Disable, Unlock",
+      "partitionMode": true,
+      "partitionStatements": [
+        "select table1.User_id,table1.User_Name,table1.Type,table1.First_Name,table1.Last_Name,table1.Email_id,table1.Address,table1.PhoneNumber,table1.PostalCode,table1.Status_id,table1.UPN,table2.Role_id,table3.ID_C_CATEGORY,table4.ID_Company from (select * from DufryAdmin.dbo.User_Login where DufryAdmin.dbo.User_Login.User_Name not like '' and DufryAdmin.dbo.User_Login.User_id < 1460000000000) as table1 left outer join (select DufryAdmin.dbo.User_Role_Map.Role_id,DufryAdmin.dbo.User_Role_Map.User_id from DufryAdmin.dbo.User_Role_Map where DufryAdmin.dbo.User_Role_Map.Application_Type=3 and DufryAdmin.dbo.User_Role_Map.Map_Status=1) as table2 on table1.User_id=table2.User_id left outer join (select DCIS.dbo.PM_USER_CATEGORY_MAP.ID_C_CATEGORY, DCIS.dbo.PM_USER_CATEGORY_MAP.USER_ID from DCIS.dbo.PM_USER_CATEGORY_MAP where DCIS.dbo.PM_USER_CATEGORY_MAP.Map_Status=1) as table3 on table1.User_id=table3.USER_ID left outer join (select DCIS.dbo.PM_USER_COMPANY_MAP.ID_Company,DCIS.dbo.PM_USER_COMPANY_MAP.User_ID from DCIS.dbo.PM_USER_COMPANY_MAP where DCIS.dbo.PM_USER_COMPANY_MAP.Map_Status=1) as table4 on table1.User_id=table4.User_id where table2.Role_id is not null order by table1.User_Name;",
+        "select table1.User_id,table1.User_Name,table1.Type,table1.First_Name,table1.Last_Name,table1.Email_id,table1.Address,table1.PhoneNumber,table1.PostalCode,table1.Status_id,table1.UPN,table2.Role_id,table3.ID_C_CATEGORY,table4.ID_Company from (select * from DufryAdmin.dbo.User_Login where DufryAdmin.dbo.User_Login.User_Name not like '' and DufryAdmin.dbo.User_Login.User_id >= 1570000000000) as table1 left outer join (select DufryAdmin.dbo.User_Role_Map.Role_id,DufryAdmin.dbo.User_Role_Map.User_id from DufryAdmin.dbo.User_Role_Map where DufryAdmin.dbo.User_Role_Map.Application_Type=3 and DufryAdmin.dbo.User_Role_Map.Map_Status=1) as table2 on table1.User_id=table2.User_id left outer join (select DCIS.dbo.PM_USER_CATEGORY_MAP.ID_C_CATEGORY, DCIS.dbo.PM_USER_CATEGORY_MAP.USER_ID from DCIS.dbo.PM_USER_CATEGORY_MAP where DCIS.dbo.PM_USER_CATEGORY_MAP.Map_Status=1) as table3 on table1.User_id=table3.USER_ID left outer join (select DCIS.dbo.PM_USER_COMPANY_MAP.ID_Company,DCIS.dbo.PM_USER_COMPANY_MAP.User_ID from DCIS.dbo.PM_USER_COMPANY_MAP where DCIS.dbo.PM_USER_COMPANY_MAP.Map_Status=1) as table4 on table1.User_id=table4.User_id where table2.Role_id is not null order by table1.User_Name;",
+        "select table1.User_id,table1.User_Name,table1.Type,table1.First_Name,table1.Last_Name,table1.Email_id,table1.Address,table1.PhoneNumber,table1.PostalCode,table1.Status_id,table1.UPN,table2.Role_id,table3.ID_C_CATEGORY,table4.ID_Company from (select * from DufryAdmin.dbo.User_Login where DufryAdmin.dbo.User_Login.User_Name not like '' and DufryAdmin.dbo.User_Login.user_id >= 1460000000000 and DufryAdmin.dbo.User_Login.user_id < 1520000000000) as table1 left outer join (select DufryAdmin.dbo.User_Role_Map.Role_id,DufryAdmin.dbo.User_Role_Map.User_id from DufryAdmin.dbo.User_Role_Map where DufryAdmin.dbo.User_Role_Map.Application_Type=3 and DufryAdmin.dbo.User_Role_Map.Map_Status=1) as table2 on table1.User_id=table2.User_id left outer join (select DCIS.dbo.PM_USER_CATEGORY_MAP.ID_C_CATEGORY, DCIS.dbo.PM_USER_CATEGORY_MAP.USER_ID from DCIS.dbo.PM_USER_CATEGORY_MAP where DCIS.dbo.PM_USER_CATEGORY_MAP.Map_Status=1) as table3 on table1.User_id=table3.USER_ID left outer join (select DCIS.dbo.PM_USER_COMPANY_MAP.ID_Company,DCIS.dbo.PM_USER_COMPANY_MAP.User_ID from DCIS.dbo.PM_USER_COMPANY_MAP where DCIS.dbo.PM_USER_COMPANY_MAP.Map_Status=1) as table4 on table1.User_id=table4.User_id where table2.Role_id is not null order by table1.User_Name;",
+        "select table1.User_id,table1.User_Name,table1.Type,table1.First_Name,table1.Last_Name,table1.Email_id,table1.Address,table1.PhoneNumber,table1.PostalCode,table1.Status_id,table1.UPN,table2.Role_id,table3.ID_C_CATEGORY,table4.ID_Company from (select * from DufryAdmin.dbo.User_Login where DufryAdmin.dbo.User_Login.User_Name not like '' and DufryAdmin.dbo.User_Login.user_id >= 1520000000000 and DufryAdmin.dbo.User_Login.user_id < 1570000000000) as table1 left outer join (select DufryAdmin.dbo.User_Role_Map.Role_id,DufryAdmin.dbo.User_Role_Map.User_id from DufryAdmin.dbo.User_Role_Map where DufryAdmin.dbo.User_Role_Map.Application_Type=3 and DufryAdmin.dbo.User_Role_Map.Map_Status=1) as table2 on table1.User_id=table2.User_id left outer join (select DCIS.dbo.PM_USER_CATEGORY_MAP.ID_C_CATEGORY, DCIS.dbo.PM_USER_CATEGORY_MAP.USER_ID from DCIS.dbo.PM_USER_CATEGORY_MAP where DCIS.dbo.PM_USER_CATEGORY_MAP.Map_Status=1) as table3 on table1.User_id=table3.USER_ID left outer join (select DCIS.dbo.PM_USER_COMPANY_MAP.ID_Company,DCIS.dbo.PM_USER_COMPANY_MAP.User_ID from DCIS.dbo.PM_USER_COMPANY_MAP where DCIS.dbo.PM_USER_COMPANY_MAP.Map_Status=1) as table4 on table1.User_id=table4.User_id where table2.Role_id is not null order by table1.User_Name;"
+      ],
+      "pool.disablePooling": true,
+      "role.SQL": "select DufryAdmin.dbo.User_Roles.Role_id,DufryAdmin.dbo.User_Roles.Role_Name,DufryAdmin.dbo.User_Roles.Role_Description,DufryAdmin.dbo.User_Roles.IS_VISIBLE from DufryAdmin.dbo.User_Roles where DufryAdmin.dbo.User_Roles.Application_Type='3' and DufryAdmin.dbo.User_Roles.Status_Id='1';",
+      "role.aggregationMode": false,
+      "role.driverClass": "com.microsoft.sqlserver.jdbc.SQLServerDriver",
+      "role.isPermissionEnabled": false,
+      "role.mergeRows": false,
+      "role.url": "jdbc:demo://demo.invalid",
+      "role.useExecuteQuery": false,
+      "role.useStoredProcedureDelta": false,
+      "role.useStoredProcedureDirectPermission": false,
+      "role.useStoredProcedureGetObject": false,
+      "role.useStoredProcedureSqlStmt": false,
+      "role.user": "Demo_User",
+      "since": "2026-11-20T19:32:19.704Z",
+      "status": "SOURCE_STATE_FAILURE_SOURCE",
+      "supportsDeltaAgg": "true",
+      "sysDescriptions": {},
+      "templateApplication": "JDBC Template",
+      "testConnSQL": "select 1;",
+      "url": "jdbc:demo://demo.invalid",
+      "useExecuteQuery": false,
+      "useStoredProcedureDelta": false,
+      "useStoredProcedureDirectPermission": false,
+      "useStoredProcedureGetObject": false,
+      "useStoredProcedurePartition": false,
+      "useStoredProcedureSqlStmt": false,
+      "useStoredProcedureTestConn": false,
+      "user": "Demo_User"
+    },
+    "connectorClass": "sailpoint.connector.JDBCConnector",
+    "connectorScriptName": "jdbc-angularsc",
+    "correlationConfigDetails": {
+      "attributeAssignments": null,
+      "id": null,
+      "name": null
+    },
+    "crossTenantConnectorAttributes": {},
+    "deleteThreshold": 10,
+    "description": "Advertisements & Promotions",
+    "features": [
+      "DIRECT_PERMISSIONS",
+      "DISCOVER_SCHEMA",
+      "ENABLE",
+      "PROVISIONING",
+      "SEARCH",
+      "SYNC_PROVISIONING",
+      "UNLOCK"
+    ],
+    "id": "eef6ce6d5f9a464eb83ac9ea80b47c3f",
+    "managementWorkgroup": null,
+    "managerCorrelationMapping": null,
+    "managerCorrelationRule": null,
+    "name": "Advertisements & Promotions",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "slpt.services",
+      "type": "IDENTITY"
+    },
+    "passwordPolicies": null,
+    "provisionAsCsv": false,
+    "provisioningPolicies": [],
+    "schemas": [
+      {
+        "attributes": [
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Address",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Classification_Id",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Email_id",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "First_Name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Last_Name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "PhoneNumber",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "PostalCode",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Status_id",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Type",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "UPN",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "User_Name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "User_id",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "ID_C_CATEGORY",
+            "nativeName": null,
+            "schema": {
+              "id": "4ba3c21ff90344cc999b3391e1b9d5f5",
+              "name": "category",
+              "type": "CONNECTOR_SCHEMA"
+            },
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "ID_Company",
+            "nativeName": null,
+            "schema": {
+              "id": "cd829ee6607947288c3d4ef595bac1be",
+              "name": "company",
+              "type": "CONNECTOR_SCHEMA"
+            },
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": true,
+            "isGroup": true,
+            "isManaged": false,
+            "isMulti": true,
+            "name": "Role_id",
+            "nativeName": null,
+            "schema": {
+              "id": "8f1817650fbf4dfe98692722facb19e7",
+              "name": "role",
+              "type": "CONNECTOR_SCHEMA"
+            },
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-11-20T18:43:43.753Z",
+        "displayAttribute": "User_Name",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "fca1db0c19444a86b28bb8f8be3a50bb",
+        "identityAttribute": "User_Name",
+        "includePermissions": false,
+        "modified": "2026-11-20T18:44:45.543Z",
+        "name": "account",
+        "nativeObjectType": "account"
+      },
+      {
+        "attributes": [
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "DE_COMPANY",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "ID_COMPANY",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-11-20T18:44:34.548Z",
+        "displayAttribute": "DE_COMPANY",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "cd829ee6607947288c3d4ef595bac1be",
+        "identityAttribute": "ID_COMPANY",
+        "includePermissions": false,
+        "modified": "2026-11-20T18:44:36.132Z",
+        "name": "company",
+        "nativeObjectType": "company"
+      },
+      {
+        "attributes": [
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "DE_C_CATEGORY_DESC",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "DE_C_CATEGORY_SHORT_DESC",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "ID_C_CATEGORY",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-11-20T18:44:34.194Z",
+        "displayAttribute": "DE_C_CATEGORY_DESC",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "4ba3c21ff90344cc999b3391e1b9d5f5",
+        "identityAttribute": "ID_C_CATEGORY",
+        "includePermissions": false,
+        "modified": "2026-11-20T18:44:35.507Z",
+        "name": "category",
+        "nativeObjectType": "category"
+      },
+      {
+        "attributes": [
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "IS_VISIBLE",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role_Description",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role_Name",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          },
+          {
+            "description": null,
+            "isEntitlement": false,
+            "isGroup": false,
+            "isManaged": false,
+            "isMulti": false,
+            "name": "Role_id",
+            "nativeName": null,
+            "schema": null,
+            "type": "STRING"
+          }
+        ],
+        "configuration": {},
+        "created": "2026-11-20T18:44:35.014Z",
+        "displayAttribute": "Role_Name",
+        "features": [],
+        "hierarchyAttribute": null,
+        "id": "8f1817650fbf4dfe98692722facb19e7",
+        "identityAttribute": "Role_id",
+        "includePermissions": false,
+        "modified": "2026-11-20T18:44:36.591Z",
+        "name": "role",
+        "nativeObjectType": "role"
+      }
+    ],
+    "type": "JDBC"
+  },
+  "self": {
+    "id": "eef6ce6d5f9a464eb83ac9ea80b47c3f",
+    "name": "Advertisements & Promotions",
+    "type": "SOURCE"
+  },
+  "version": 1
+}

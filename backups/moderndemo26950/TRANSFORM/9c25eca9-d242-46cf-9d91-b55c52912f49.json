@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "ignoreErrors": true,
+      "values": [
+        "oauth-client",
+        {
+          "attributes": {
+            "ownerId": {
+              "attributes": {
+                "ignoreErrors": true,
+                "values": [
+                  "N/A",
+                  {
+                    "type": "trim"
+                  }
+                ]
+              },
+              "type": "firstValid"
+            },
+            "value": "#if($ownerId == 'N/A')oauth-client#{else}pat#{end}"
+          },
+          "type": "static"
+        }
+      ]
+    },
+    "id": "9c25eca9-d242-46cf-9d91-b55c52912f49",
+    "internal": false,
+    "name": "SailPoint API Tokens - Machine Account Subtype",
+    "type": "firstValid"
+  },
+  "self": {
+    "id": "9c25eca9-d242-46cf-9d91-b55c52912f49",
+    "name": "SailPoint API Tokens - Machine Account Subtype",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

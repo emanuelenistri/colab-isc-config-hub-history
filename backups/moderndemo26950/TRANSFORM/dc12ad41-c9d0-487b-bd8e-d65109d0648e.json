@@ -1,0 +1,29 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "input": {
+        "attributes": {
+          "attributeName": "EmployeeStatus",
+          "sourceName": "Nexus Prod_Auth_DF"
+        },
+        "type": "accountAttribute"
+      },
+      "table": {
+        "Terminated": "true",
+        "default": "false"
+      }
+    },
+    "id": "dc12ad41-c9d0-487b-bd8e-d65109d0648e",
+    "internal": false,
+    "name": "Nexus Prod inactive",
+    "type": "lookup"
+  },
+  "self": {
+    "id": "dc12ad41-c9d0-487b-bd8e-d65109d0648e",
+    "name": "Nexus Prod inactive",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

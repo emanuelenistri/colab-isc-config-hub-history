@@ -1,0 +1,23 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": null,
+    "id": "7613ed36-914f-44a7-a216-6d91e49fb710",
+    "modified": null,
+    "name": "INTERNALCONTROL237",
+    "taggedObjects": [
+      {
+        "id": "46dd55b9-6929-46b5-a8bc-9ac05fe9dbac",
+        "name": "Non-IT privileged",
+        "type": "SOD_POLICY"
+      }
+    ]
+  },
+  "self": {
+    "id": "7613ed36-914f-44a7-a216-6d91e49fb710",
+    "name": "INTERNALCONTROL237",
+    "type": "TAG"
+  },
+  "version": 1
+}

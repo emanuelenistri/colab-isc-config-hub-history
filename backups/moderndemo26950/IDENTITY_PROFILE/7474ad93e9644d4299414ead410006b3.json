@@ -1,0 +1,431 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "authoritativeSource": {
+      "id": "2534e4ea9e4a4097a0bc4e70512d7a57",
+      "name": "Dufry Connect Prod_Auth_DF",
+      "type": "SOURCE"
+    },
+    "created": "2026-11-20T18:45:34.148Z",
+    "description": "Generated from IIQ Identity ObjectConfig.",
+    "hasTimeBasedAttr": false,
+    "id": "7474ad93e9644d4299414ead410006b3",
+    "identityAttributeConfig": {
+      "attributeTransforms": [
+        {
+          "identityAttributeName": "businessUnit",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "BusinessUnit",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "businessUnitCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "businessUnitCode",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "ccountry2Iso",
+          "transformDefinition": {
+            "attributes": {
+              "id": "Dufry Connect Prod country2Iso"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "ccountry3Iso",
+          "transformDefinition": {
+            "attributes": {
+              "id": "Dufry Connect Prod country3Iso"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "cloudLifecycleState",
+          "transformDefinition": {
+            "attributes": {
+              "id": "Dufry Connect Prod lifecycle"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "company",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Company",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "companyCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "companyCode",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "companyCountry",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Country",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "costCenterCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "CostCenterID",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "country",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Country",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "department",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Department",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "departmentCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "departmentCode",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "displayName",
+          "transformDefinition": {
+            "attributes": {
+              "id": "Dufry Connect Prod displayName"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "division",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Division",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "divisionCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "divisionCode",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "email",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PrimaryEmailAddress",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "employeeId",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Userid",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "employeeNumber",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PersonID",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "firstname",
+          "transformDefinition": {
+            "attributes": {
+              "id": "Dufry Connect Prod firstname",
+              "input": {
+                "attributes": {
+                  "attributeName": "PreferredName",
+                  "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+                  "sourceName": "Dufry Connect Prod_Auth_DF"
+                },
+                "type": "accountAttribute"
+              }
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "hireDate",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "startDate",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "hrStatus",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "EmployeeStatus",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "jobCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Job Classification",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "jobTitle",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "JobTitle",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "lastname",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "LastName",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "location",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Location",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "locationCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "locationCode",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "manager",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "ManagerID",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "middleName",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "MiddleName",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "mobile",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Cell",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "personIdExt",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Person ID External",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "telephoneNumber",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "BusinessPhone",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "terminationDate",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Termination Date",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "timezone",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "timeZone",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "uid",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PersonID",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "usernameAD",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Username",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "usernameAzAD",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PrimaryEmailAddress",
+              "sourceId": "2534e4ea9e4a4097a0bc4e70512d7a57",
+              "sourceName": "Dufry Connect Prod_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        }
+      ],
+      "enabled": true
+    },
+    "identityCount": 20,
+    "identityExceptionReportReference": null,
+    "identityRefreshRequired": false,
+    "modified": "2026-11-20T21:50:21.096Z",
+    "name": "Dufry Connect Prod",
+    "owner": {
+      "id": "68cd6c98a2ff471db962dfa2b9dfab0e",
+      "name": "ivan.miron",
+      "type": "IDENTITY"
+    },
+    "priority": 30
+  },
+  "self": {
+    "id": "7474ad93e9644d4299414ead410006b3",
+    "name": "Dufry Connect Prod",
+    "type": "IDENTITY_PROFILE"
+  },
+  "version": 1
+}

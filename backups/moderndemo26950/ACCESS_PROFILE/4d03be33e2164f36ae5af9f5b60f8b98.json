@@ -1,0 +1,51 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:03:15.288745Z",
+    "description": "Finance shared drive access.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "8156ac481b193a60a5652f0993c0a8d5",
+        "name": "EXAMPLE\\GG-FINANCE-SHAREDDRIVE",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "4d03be33e2164f36ae5af9f5b60f8b98",
+    "modified": "2026-11-20T21:03:15.347338Z",
+    "name": "Dufry AD - Finance Shared Drive",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "a627bb6378694dddadd0a5b216f7608d",
+      "name": "Active Directory_DF",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "4d03be33e2164f36ae5af9f5b60f8b98",
+    "name": "Dufry AD - Finance Shared Drive",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

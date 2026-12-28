@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": [
+      {
+        "key": "country",
+        "name": "Country"
+      },
+      {
+        "key": "department",
+        "name": "Department"
+      },
+      {
+        "key": "jobTitle",
+        "name": "Title"
+      },
+      {
+        "key": "location",
+        "name": "Location"
+      },
+      {
+        "key": "manager",
+        "name": "Manager"
+      }
+    ],
+    "modified": "2026-11-19T14:20:15.152Z",
+    "modifiedBy": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "SailPoint Support",
+      "type": "IDENTITY"
+    }
+  },
+  "self": {
+    "id": "9807a2321d6e416687d2cfce0ac79a79",
+    "name": "PublicIdentitiesConfig",
+    "type": "PUBLIC_IDENTITIES_CONFIG"
+  },
+  "version": 1
+}

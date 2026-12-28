@@ -1,0 +1,442 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "authoritativeSource": {
+      "id": "c6229cfc2ace470c868e1d50a41bdcde",
+      "name": "SSFF-TEST_Auth_DF",
+      "type": "SOURCE"
+    },
+    "created": "2026-11-20T18:45:48.135Z",
+    "description": "Generated from IIQ Identity ObjectConfig.",
+    "hasTimeBasedAttr": false,
+    "id": "c59820db9d6a40d286099538400d072f",
+    "identityAttributeConfig": {
+      "attributeTransforms": [
+        {
+          "identityAttributeName": "businessUnit",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "BusinessUnit",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "businessUnitCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "businessUnitCode",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "ccountry2Iso",
+          "transformDefinition": {
+            "attributes": {
+              "id": "SSFF-TEST country2Iso"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "ccountry3Iso",
+          "transformDefinition": {
+            "attributes": {
+              "id": "SSFF-TEST country3Iso"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "cloudLifecycleState",
+          "transformDefinition": {
+            "attributes": {
+              "id": "SSFF-TEST lifecycle"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "company",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Company",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "companyCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "companyCode",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "companyCountry",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Country",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "costCenterCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "CostCenterID",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "country",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Country",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "department",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Department",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "departmentCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "departmentCode",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "displayName",
+          "transformDefinition": {
+            "attributes": {
+              "id": "SSFF-TEST displayName"
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "division",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Division",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "divisionCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "divisionCode",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "email",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PrimaryEmailAddress",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "employeeId",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Userid",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "employeeNumber",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PersonID",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "firstname",
+          "transformDefinition": {
+            "attributes": {
+              "id": "SSFF-TEST firstname",
+              "input": {
+                "attributes": {
+                  "attributeName": "PreferredName",
+                  "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+                  "sourceName": "SSFF-TEST_Auth_DF"
+                },
+                "type": "accountAttribute"
+              }
+            },
+            "type": "reference"
+          }
+        },
+        {
+          "identityAttributeName": "hireDate",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "startDate",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "hrStatus",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "EmployeeStatus",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "identificationNumber",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Userid",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "jobCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Job Classification",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "jobTitle",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "JobTitle",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "lastname",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "LastName",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "location",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Location",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "locationCode",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "locationCode",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "manager",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "ManagerID",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "middleName",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "MiddleName",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "mobile",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Cell",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "personIdExt",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Person ID External",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "telephoneNumber",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "BusinessPhone",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "terminationDate",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Termination Date",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "timezone",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "timeZone",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "uid",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PersonID",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "usernameAD",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "Username",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        },
+        {
+          "identityAttributeName": "usernameAzAD",
+          "transformDefinition": {
+            "attributes": {
+              "attributeName": "PrimaryEmailAddress",
+              "sourceId": "c6229cfc2ace470c868e1d50a41bdcde",
+              "sourceName": "SSFF-TEST_Auth_DF"
+            },
+            "type": "accountAttribute"
+          }
+        }
+      ],
+      "enabled": true
+    },
+    "identityCount": 20,
+    "identityExceptionReportReference": null,
+    "identityRefreshRequired": false,
+    "modified": "2026-11-20T21:50:23.921Z",
+    "name": "SSFF-TEST",
+    "owner": {
+      "id": "68cd6c98a2ff471db962dfa2b9dfab0e",
+      "name": "ivan.miron",
+      "type": "IDENTITY"
+    },
+    "priority": 50
+  },
+  "self": {
+    "id": "c59820db9d6a40d286099538400d072f",
+    "name": "SSFF-TEST",
+    "type": "IDENTITY_PROFILE"
+  },
+  "version": 1
+}

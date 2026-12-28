@@ -1,0 +1,52 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "input": {
+        "attributes": {
+          "input": {
+            "attributes": {
+              "values": [
+                "-",
+                {
+                  "attributes": {
+                    "name": "accountType"
+                  },
+                  "type": "identityAttribute"
+                },
+                {
+                  "attributes": {
+                    "name": "cloudLifecycleState"
+                  },
+                  "type": "identityAttribute"
+                }
+              ]
+            },
+            "type": "concat"
+          }
+        },
+        "type": "lower"
+      },
+      "table": {
+        "active-": "licensed",
+        "active-bot": "light",
+        "active-serviceAccount": "light",
+        "default": "unlicensed",
+        "inactive-": "unlicensed",
+        "loa-": "licensed",
+        "prehire-": "licensed"
+      }
+    },
+    "id": "78e9fec9-0aac-42b9-af17-aaa0cac08492",
+    "internal": false,
+    "name": "DetermineLicense",
+    "type": "lookup"
+  },
+  "self": {
+    "id": "78e9fec9-0aac-42b9-af17-aaa0cac08492",
+    "name": "DetermineLicense",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

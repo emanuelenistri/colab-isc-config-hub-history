@@ -1,0 +1,51 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-19T14:20:23.94297Z",
+    "description": "Basic access to the Airgap system. This will require a ServiceNow ticket for manual fulfillment. The application has no network connectivity.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "696e70010f0f3a04a892cc500b0ab144",
+        "name": "Basic Access",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "3fe7b795ad204450a25e68b0e03a2c8c",
+    "modified": "2026-11-19T14:20:23.94297Z",
+    "name": "Basic Access - Airgap",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": false,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "ee220a09b23a4ccc862a05c4cd85a403",
+      "name": "Airgap",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "3fe7b795ad204450a25e68b0e03a2c8c",
+    "name": "Basic Access - Airgap",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

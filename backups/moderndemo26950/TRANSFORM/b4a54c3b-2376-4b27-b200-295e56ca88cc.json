@@ -1,0 +1,29 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "input": {
+        "attributes": {
+          "attributeName": "EmployeeStatus",
+          "sourceName": "SSFF-TEST_Auth_DF"
+        },
+        "type": "accountAttribute"
+      },
+      "table": {
+        "Terminated": "true",
+        "default": "false"
+      }
+    },
+    "id": "b4a54c3b-2376-4b27-b200-295e56ca88cc",
+    "internal": false,
+    "name": "SSFF-TEST inactive",
+    "type": "lookup"
+  },
+  "self": {
+    "id": "b4a54c3b-2376-4b27-b200-295e56ca88cc",
+    "name": "SSFF-TEST inactive",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

@@ -1,0 +1,50 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "attributes": {
+      "values": [
+        " ",
+        {
+          "attributes": {
+            "attributeName": "LastName",
+            "sourceName": "Nexus Prod_Auth_DF"
+          },
+          "type": "accountAttribute"
+        },
+        {
+          "attributes": {
+            "ignoreErrors": true,
+            "values": [
+              {
+                "attributes": {
+                  "attributeName": "FirstName",
+                  "sourceName": "Nexus Prod_Auth_DF"
+                },
+                "type": "accountAttribute"
+              },
+              {
+                "attributes": {
+                  "attributeName": "PreferredName",
+                  "sourceName": "Nexus Prod_Auth_DF"
+                },
+                "type": "accountAttribute"
+              }
+            ]
+          },
+          "type": "firstValid"
+        }
+      ]
+    },
+    "id": "b61167db-5b23-48d6-b848-39c7b2e3babd",
+    "internal": false,
+    "name": "Nexus Prod displayName",
+    "type": "concat"
+  },
+  "self": {
+    "id": "b61167db-5b23-48d6-b848-39c7b2e3babd",
+    "name": "Nexus Prod displayName",
+    "type": "TRANSFORM"
+  },
+  "version": 1
+}

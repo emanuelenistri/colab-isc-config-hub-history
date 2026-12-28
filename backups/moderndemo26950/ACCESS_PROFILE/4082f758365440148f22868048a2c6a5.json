@@ -1,0 +1,56 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:03:37.228635Z",
+    "description": "ITIL fulfiller and approver in ServiceNow.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "10d834146f903c1d9749ee9bc1b17437",
+        "name": "itil",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "86d9c6b5861d300d80fa9b8229fe255d",
+        "name": "approver_user",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "4082f758365440148f22868048a2c6a5",
+    "modified": "2026-11-20T21:03:37.269473Z",
+    "name": "Dufry ServiceNow - ITIL Fulfiller",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "cd371872c9ec40488c5c1479df0b9f99",
+      "name": "ServiceNowProd_DF",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "4082f758365440148f22868048a2c6a5",
+    "name": "Dufry ServiceNow - ITIL Fulfiller",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

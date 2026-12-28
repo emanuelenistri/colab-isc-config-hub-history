@@ -1,0 +1,56 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-20T21:03:29.324753Z",
+    "description": "Frontline Microsoft 365 licence and managed mobile device.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "52b6a52b973b36a6907f9e8b89c9ed39",
+        "name": "AAD-Intune-Mobile-Devices",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "ebd715d1dad2312593d6ab3b9e327a2a",
+        "name": "AAD-M365-F3-Frontline",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "5653d4b6ad344113bfa93219eb03f20f",
+    "modified": "2026-11-20T21:03:29.380714Z",
+    "name": "Dufry M365 - Frontline Worker",
+    "owner": {
+      "id": "7676a8dca7714754a342dd402a5dea06",
+      "name": "SailPoint Services",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "d33e19df931740e98842d297b581e2eb",
+      "name": "Azure AD_DF",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "5653d4b6ad344113bfa93219eb03f20f",
+    "name": "Dufry M365 - Frontline Worker",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

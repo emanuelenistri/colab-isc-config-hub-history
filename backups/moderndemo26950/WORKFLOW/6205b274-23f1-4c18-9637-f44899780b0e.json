@@ -1,0 +1,84 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "created": "2026-11-19T14:20:13.007443676Z",
+    "creator": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "slpt.support",
+      "type": "IDENTITY"
+    },
+    "definition": {
+      "start": "Compare Strings",
+      "steps": {
+        "Compare Strings": {
+          "choiceList": [
+            {
+              "comparator": "StringEquals",
+              "nextStep": "Create Certification Campaign",
+              "variableA.$": "$.trigger.campaign.status",
+              "variableB": "INCOMPLETE"
+            }
+          ],
+          "defaultStep": "failure",
+          "type": "choice"
+        },
+        "Create Certification Campaign": {
+          "actionId": "sp:create-campaign",
+          "attributes": {
+            "activateUponCreation": true,
+            "description": "Automatically triggered campaign due to uncertified items",
+            "duration": "1w",
+            "emailNotificationEnabled": true,
+            "name": "Escalation for Incomplete Campaign",
+            "recommendationsEnabled": true,
+            "reviewerCertificationType": "IDENTITY",
+            "reviewerId.$": "$.trigger.campaign.campaignOwner.id.manager",
+            "reviewerIdentitiesToCertify.$": "$.trigger.campaign.id",
+            "type": "REVIEWER_IDENTITY",
+            "undecidedAccess": true
+          },
+          "description": null,
+          "nextStep": "success",
+          "type": "action",
+          "versionNumber": 2
+        },
+        "failure": {
+          "failureName": "Failure",
+          "type": "failure"
+        },
+        "success": {
+          "type": "success"
+        }
+      }
+    },
+    "description": "",
+    "enabled": false,
+    "id": "6205b274-23f1-4c18-9637-f44899780b0e",
+    "modified": "2026-11-19T14:20:13.007443676Z",
+    "modifiedBy": {
+      "id": "a4f714820a314f059aaf77cfc366c52b",
+      "name": "slpt.support",
+      "type": "IDENTITY"
+    },
+    "name": "Incomplete Campaign Escalation",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "trigger": {
+      "attributes": {
+        "id": "idn:campaign-ended",
+        "integrationId": null
+      },
+      "type": "EVENT"
+    }
+  },
+  "self": {
+    "id": "6205b274-23f1-4c18-9637-f44899780b0e",
+    "name": "Incomplete Campaign Escalation",
+    "type": "WORKFLOW"
+  },
+  "version": 1
+}

@@ -1,0 +1,61 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-19T14:20:23.942298Z",
+    "description": "Grants report administrator access to the PRISM ERP system.",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "07d31d068429376a869375200181b18c",
+        "name": "View_Reports",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "8acc58cc7f2f3c2f955f1f30e4f3dea6",
+        "name": "Modify_Reports",
+        "type": "ENTITLEMENT"
+      },
+      {
+        "id": "d6a43b6f3cc13a8a9ce8c095cb813685",
+        "name": "Create_Reports",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "7c8f0ebf7f8340f7a9ef759854c90b79",
+    "modified": "2026-11-19T14:20:23.942298Z",
+    "name": "ERP Report Admin - PRISM",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "f2052f951c7642b3ab0d840995a0d9f4",
+      "name": "PRISM",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "7c8f0ebf7f8340f7a9ef759854c90b79",
+    "name": "ERP Report Admin - PRISM",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

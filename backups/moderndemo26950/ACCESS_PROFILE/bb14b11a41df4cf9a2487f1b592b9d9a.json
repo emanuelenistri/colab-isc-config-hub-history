@@ -1,0 +1,51 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessRequestConfig": {
+      "approvalSchemes": [],
+      "commentsRequired": null,
+      "denialCommentsRequired": null,
+      "formDefinitionId": null,
+      "maxPermittedAccessDuration": null,
+      "reauthorizationRequired": false,
+      "requireEndDate": false
+    },
+    "additionalOwners": [],
+    "created": "2026-11-19T14:20:23.889296Z",
+    "description": "Reject timecards",
+    "enabled": true,
+    "entitlements": [
+      {
+        "id": "b2d6cee2dadc3b0b8571d137f326fa4f",
+        "name": "reject",
+        "type": "ENTITLEMENT"
+      }
+    ],
+    "id": "bb14b11a41df4cf9a2487f1b592b9d9a",
+    "modified": "2026-11-19T14:20:23.889296Z",
+    "name": "Reject - TRAKK-WS",
+    "owner": {
+      "id": "c0bf912f9d6c46eea9819568962d832c",
+      "name": "ids-tech-ops.ids-tech-ops",
+      "type": "IDENTITY"
+    },
+    "privilegeLevel": null,
+    "provisioningCriteria": null,
+    "requestable": true,
+    "revocationRequestConfig": null,
+    "segmentRefs": [],
+    "segments": [],
+    "source": {
+      "id": "9b7ec0eb4dd9404ca6ccdd4810bba3d9",
+      "name": "TRAKK-WS",
+      "type": "SOURCE"
+    }
+  },
+  "self": {
+    "id": "bb14b11a41df4cf9a2487f1b592b9d9a",
+    "name": "Reject - TRAKK-WS",
+    "type": "ACCESS_PROFILE"
+  },
+  "version": 1
+}

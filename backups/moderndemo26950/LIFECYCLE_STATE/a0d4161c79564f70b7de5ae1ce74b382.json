@@ -1,0 +1,40 @@
+{
+  "jwsHeader": null,
+  "jwsSignature": null,
+  "object": {
+    "accessActionConfiguration": {
+      "removeAllAccessEnabled": false
+    },
+    "accessProfileIds": [],
+    "accessProfileRefs": null,
+    "accountActionRefs": [],
+    "accountActions": [],
+    "created": "2026-11-20T18:47:45.567Z",
+    "description": null,
+    "emailNotificationOption": {
+      "emailAddressList": [],
+      "notifyAllAdmins": false,
+      "notifyManagers": false,
+      "notifySpecificUsers": false
+    },
+    "enabled": false,
+    "id": "a0d4161c79564f70b7de5ae1ce74b382",
+    "identityCount": 0,
+    "identityProfileRef": {
+      "id": "ba334bd7cef2477585d398ea89a50a05",
+      "name": "Nexus Prod",
+      "type": "IDENTITY_PROFILE"
+    },
+    "identityState": "ACTIVE",
+    "modified": "2026-11-20T18:47:45.567Z",
+    "name": "Mover - Location Code Change",
+    "priority": 120,
+    "technicalName": "mover_location_code"
+  },
+  "self": {
+    "id": "a0d4161c79564f70b7de5ae1ce74b382",
+    "name": "Mover - Location Code Change",
+    "type": "LIFECYCLE_STATE"
+  },
+  "version": 1
+}
